@@ -46,7 +46,7 @@ Every pin socket has its number or label printed beside it in tiny white text (t
 
 ## What That Chip Actually Is
 
-That chip is a **microcontroller**, on the Uno a part called the `ATmega328P`. The word sounds intimidating; the idea isn't. A microcontroller is a tiny, self-contained computer on one chip: a processor, a little memory (32 KB for programs, 2 KB for working data), and the pins that connect it to the outside world. It has no screen, no operating system, and runs exactly one program.
+That chip is a **microcontroller**, on the Uno a part called the `ATmega328P`. The word sounds intimidating; the idea isn't. A microcontroller is a tiny, self-contained computer on one chip: a [processor](https://cs.bradpenney.io/essentials/cpu_and_machine_code/), a little memory (32 KB for programs, 2 KB for working data), and the pins that connect it to the outside world. It has no screen, no operating system, and runs exactly one program.
 
 <figure>
   <img src="/images/electronics/what_is_an_arduino/inside_chip.svg" alt="A 3D microcontroller chip opened to show three blocks inside: a processor that runs the sketch one instruction at a time; 32 kilobytes of flash memory that holds the program and keeps it with the power off; and 2 kilobytes of SRAM for working data, lost when the power goes off. Pins along the bottom edge are its only connection to the outside world." width="760" loading="lazy">

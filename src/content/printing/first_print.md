@@ -21,7 +21,7 @@ Getting that tenth of a millimetre right is what calibration means on a desktop 
 
 ## Question One: What Happens Before the First Layer?
 
-Pressing Print on an A1 mini starts a sequence of preparations before any part appears. All of it is in the **start G-code**, the block of commands Bambu Studio puts at the front of every print file, and Bambu's comments in that file name each step.
+Pressing Print on an A1 mini starts a sequence of preparations before any part appears. All of it is in the **start G-code**, the block of [G-code](/printing/slicing/#from-settings-to-g-code) commands Bambu Studio puts at the front of every print file, and Bambu's comments in that file name each step.
 
 <figure>
   <img src="/images/printing/first_print/startup.svg" alt="Nine steps the A1 mini runs before printing, from its start G-code, in order: heat the bed and nozzle; shake each axis for a vibration check; detect the build plate; wipe the nozzle; level the bed under the first layer; turn on vibration suppression; draw a load line; watch for runout, clogs and tangles; and an extrusion test, if ticked. Heating, levelling and the load line are highlighted." width="760" loading="lazy">

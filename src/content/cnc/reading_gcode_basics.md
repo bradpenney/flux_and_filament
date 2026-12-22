@@ -42,7 +42,7 @@ M5                ; (7)
 7. `M5`: stop the spindle.
 
 :::info[Definition: Modal Command]{open}
-A **modal** command stays in effect on every line after it, until it's explicitly changed. `F300` on line 5 stays active until something sets a new feed rate, which is what happens on line 6.
+A **modal** command stays in effect on every line after it, until it's explicitly changed. `F300` on line 5 stays active until something sets a new feed rate, which is what happens on line 6. The controller is keeping state: what a line does depends on the lines before it, the idea behind a [finite state machine](https://cs.bradpenney.io/efficiency/finite_state_machines/).
 
 So a line without an `F` doesn't mean "no feed rate"; it means "whatever feed rate was set most recently." The same holds for the **motion mode** (`G0`, `G1`, `G2` or `G3`, whichever was last), the units, and the active work coordinate system.
 :::
@@ -156,6 +156,8 @@ Explain why a job typically uses `G0` to rapid to `X0 Y0` at the very start, but
 ## What's Next
 
 Files like the ones in this article come from CAM software. In FreeCAD, that's the CAM workbench (called the Path workbench before FreeCAD 1.0), which turns a model of a part into exactly the G-code you now know how to read.
+
+A 3D printer runs the same language, with one more letter for the extruder. **[Slicing](/printing/slicing/)** shows how a printer's G-code is made from a model.
 
 ## Further Reading
 

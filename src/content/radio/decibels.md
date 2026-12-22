@@ -64,7 +64,7 @@ A station is a chain: transmitter, maybe an amplifier, a feedline, an antenna. I
 Two exam-style examples:
 
 - **An amplifier on a handheld.** A 9 dB amplifier is 3 + 3 + 3 dB, so ×2 × 2 × 2 = ×8. A 2 W handheld becomes 16 W.
-- **A lossy feedline.** A feedline with 6 dB of loss is −3 − 3 dB, so ÷2 ÷ 2 = ÷4. A 100 W transmitter delivers 25 W to the antenna. Three-quarters of the power warms the coax.
+- **A lossy feedline.** A [feedline](/radio/feedlines/) with 6 dB of loss is −3 − 3 dB, so ÷2 ÷ 2 = ÷4. A 100 W transmitter delivers 25 W to the antenna. Three-quarters of the power warms the coax.
 
 The same reasoning runs backward. An amplifier that takes 5 W to 50 W multiplies by 10, so its gain is 10 dB. Going from 1 W to 2 W is 3 dB, and so is going from 100 W to 200 W: the decibel cares only about the ratio. A device marked "Gain = 10 dB" is most likely an amplifier; an antenna's gain is usually quoted in dBi or dBd, covered below.
 

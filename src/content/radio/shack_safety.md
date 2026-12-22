@@ -47,7 +47,7 @@ A station holds three kinds of dangerous energy: the mains wiring, the high volt
 
 ### Why Thirty Volts
 
-The question bank gives **30 V** as the lowest voltage usually considered hazardous. The number makes sense once it's run through Ohm's law with the body figures from the US National Institute for Occupational Safety and Health (NIOSH), as quoted in the Electronics section: skin resistance of about 100,000 Ω when dry and as low as 1,000 Ω when wet, and current thresholds measured for 60 Hz AC.
+The question bank gives **30 V** as the lowest voltage usually considered hazardous. The number makes sense once it's run through [Ohm's law](/electronics/ohms_law/) with the body figures from the US National Institute for Occupational Safety and Health (NIOSH), as quoted in the Electronics section: skin resistance of about 100,000 Ω when dry and as low as 1,000 Ω when wet, and current thresholds measured for 60 Hz AC.
 
 <figure>
   <img src="/images/radio/shack_safety/body_current.svg" alt="Why about 30 volts is where danger starts: current through the body, I equals V divided by R, on a log scale. Through dry skin of about 100,000 ohms, 12 volts drives 0.12 milliamps, 30 volts 0.3, 120 volts 1.2 and 240 volts 2.4. Through wet skin of about 1,000 ohms, 12 volts drives 12 milliamps, below the 16 milliamp let-go limit; 30 volts drives 30 milliamps, above the 20 milliamps that can paralyze breathing; 120 volts drives 120 and 240 volts 240 milliamps, above the 100 milliamp fibrillation threshold. Resistances and thresholds from NIOSH, as quoted in the Electronics section." width="760" loading="lazy">
@@ -70,7 +70,7 @@ The question bank asks two separate questions: the smallest current that can be 
 
 ### Batteries: Low Voltage, Huge Current
 
-A 12 V car starter battery can't push a dangerous current through your skin, but it can deliver **hundreds of amps into a short circuit**. A wrench that bridges its terminals gets red-hot in seconds and can make the battery explode, as [Voltage](/electronics/voltage/#safety-voltage-pushes-current-hurts) in the Electronics section describes. The hazard is burns, fire and flying acid, not shock. Keep metal tools and jewellery away from the terminals. A mobile radio's positive lead gets a fuse close to the battery, so that a cable chafed through to the car's metal body blows the fuse instead of turning the whole cable into a heating element.
+A 12 V car starter battery (six [lead-acid cells](/electronics/batteries/)) can't push a dangerous current through your skin, but it can deliver **hundreds of amps into a short circuit**. A wrench that bridges its terminals gets red-hot in seconds and can make the battery explode, as [Voltage](/electronics/voltage/#safety-voltage-pushes-current-hurts) in the Electronics section describes. The hazard is burns, fire and flying acid, not shock. Keep metal tools and jewellery away from the terminals. A mobile radio's positive lead gets a [fuse](/electronics/open_short_fuses/) close to the battery, so that a cable chafed through to the car's metal body blows the fuse instead of turning the whole cable into a heating element.
 
 ### Interlocks and Stored Charge
 

@@ -146,7 +146,7 @@ Fifteen joules in a millisecond is about 15,000 W. The capacitor doesn't make en
 
 The RC curve has a consequence that matters far beyond flashes. Once a capacitor is charged, current stops: a capacitor in series **blocks steady DC**. On [AC](/electronics/ac_dc/), the supply keeps reversing, so the capacitor charges one way, discharges, and charges the other way, every cycle. Current flows back and forth in the wires on both sides even though no charge ever crosses the dielectric.
 
-The faster the AC, the less each half-cycle has to fill the capacitor before the direction reverses, so the more easily the current passes. A capacitor's opposition to AC falls as the frequency rises, and that frequency-dependent opposition has its own name, **capacitive reactance**. It's what lets a capacitor pass audio between the stages of an amplifier while blocking their DC voltages, and it's one of the two halves of every radio's tuning circuit.
+The faster the AC, the less each half-cycle has to fill the capacitor before the direction reverses, so the more easily the current passes. A capacitor's opposition to AC falls as the frequency rises, and that frequency-dependent opposition has its own name, **capacitive reactance** (worked out in ohms in [Reactance and Impedance](/radio/reactance_and_impedance/), in the Radio section). It's what lets a capacitor pass audio between the stages of an amplifier while blocking their DC voltages, and it's one of the two halves of every radio's tuning circuit.
 
 ## Kinds of Capacitors
 
@@ -185,7 +185,7 @@ Capacitors are among the most common parts on any board, and almost every one is
 - **Timing.** An RC time constant is a built-in clock. Blinking circuits, debounce delays, and the classic `NE555` timer chip ([Package Types](/electronics/package_types/#two-families) shows one) all set their timing with a resistor and a capacitor.
 - **Coupling.** Blocking DC while passing AC lets an audio signal travel from one amplifier stage to the next without carrying the first stage's DC voltage with it.
 - **Energy bursts and backup.** Camera flashes, and supercapacitors that keep a real-time clock running when the power goes out.
-- **Tuning.** A capacitor and a coil together resonate at one frequency, which is how a radio picks one station out of all the others.
+- **Tuning.** A capacitor and a coil together [resonate](/radio/resonance/) at one frequency, which is how a radio picks one station out of all the others.
 
 ## Measuring Capacitance
 

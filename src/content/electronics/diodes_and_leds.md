@@ -75,7 +75,7 @@ In reverse, a diode blocks until the voltage reaches its **reverse breakdown**, 
 
 ## Idea Two: Colour Sets the Voltage
 
-An LED makes light at the junction itself. Each electron that crosses and drops into a hole gives up a fixed amount of energy, and in an LED that energy leaves as a single particle of light, a **photon**. The energy per photon depends on the semiconductor, and the photon's energy *is* its colour: shorter wavelengths (toward blue) carry more energy than longer ones (toward red).
+An LED makes light at the junction itself. Each electron that crosses and drops into a hole gives up a fixed amount of energy, and in an LED that energy leaves as a single particle of light, a **photon**. The energy per photon depends on the semiconductor, and the photon's energy *is* its colour: shorter [wavelengths](/radio/what_is_a_radio_wave/) (toward blue) carry more energy than longer ones (toward red).
 
 The energy of one photon is $$E = hc / \lambda$$, where h is Planck's constant, c the speed of light, and λ the wavelength. Measured in **electron-volts** (the energy one electron gains crossing one volt), that energy turns out to be close to the LED's forward voltage: each electron has to be pushed through at least that many volts to have that much energy to give.
 

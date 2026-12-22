@@ -83,7 +83,7 @@ The station that helps in an emergency is the one that still works when everythi
   <figcaption>No grid power is the normal condition in a real emergency.</figcaption>
 </figure>
 
-- **Power without the grid.** The point of preparing to operate without commercial AC power is to provide communications during an outage. A 12 V battery runs most mobile and base transceivers; solar panels or a generator recharge it.
+- **Power without the grid.** The point of preparing to operate without commercial AC power is to provide communications during an outage. A 12 V [battery](/electronics/batteries/) runs most mobile and base transceivers; solar panels or a generator recharge it.
 - **Batteries for the handheld.** In an emergency, an adequate supply of charged batteries is what keeps a handheld on the air. A radio with a flat battery is no help to anyone.
 - **A portable HF antenna.** For the high-frequency (HF) bands, 3 to 30 MHz, that reach beyond local range, a **dipole or a vertical** is a good choice for an emergency station: simple, light, quick to put up, and easy to make resonant, as [Dipoles and Verticals](/radio/dipoles_and_verticals/) explains. Keep it clear of power lines, which may still be live, or come back to life without warning.
 - **Practice.** Section 48 of the Radiocommunication Regulations explicitly covers simulated emergencies, so exercises are legal and encouraged. Nets and drills are where procedures become habit.

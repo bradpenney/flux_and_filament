@@ -98,7 +98,7 @@ It's the mirror image of the [camera flash](/electronics/capacitors/#the-flash-s
 
 ### Inductors and AC
 
-The same push-back shapes how a coil treats AC. [AC](/electronics/ac_dc/) is a current that never stops changing, so the coil pushes back all the time, and the faster the AC alternates, the faster the current would have to change, and the harder the coil pushes back. An inductor's opposition to AC therefore **rises with frequency**, the opposite of a capacitor's, and it has its own name: **inductive reactance**. A coil passes DC freely and resists high frequencies, which is exactly what a **choke** is for. Paired with a capacitor, whose reactance *falls* with frequency, it forms a tuned circuit that responds strongly at just one frequency, the heart of every radio.
+The same push-back shapes how a coil treats AC. [AC](/electronics/ac_dc/) is a current that never stops changing, so the coil pushes back all the time, and the faster the AC alternates, the faster the current would have to change, and the harder the coil pushes back. An inductor's opposition to AC therefore **rises with frequency**, the opposite of a capacitor's, and it has its own name: **inductive reactance**. A coil passes DC freely and resists high frequencies, which is exactly what a **choke** is for. [Reactance and Impedance](/radio/reactance_and_impedance/), in the Radio section, puts numbers on it. Paired with a capacitor, whose reactance *falls* with frequency, it forms a tuned circuit that responds strongly at just one frequency, the heart of every radio.
 
 | | Capacitor | Inductor |
 |---|---|---|

@@ -33,7 +33,7 @@ Same job, two completely different packages. Neither photo shows what the part *
 
 Every package falls into one of two families, and the difference is entirely about how the part physically attaches to a board.
 
-**Through-hole** parts have long metal legs meant to pass all the way through holes in a circuit board (or a breadboard's holes) and get soldered on the other side, or, on a breadboard, held by the board's internal spring clips. Every part used hands-on anywhere in this section so far has been through-hole, for exactly one reason: it's the only family a breadboard can hold.
+**Through-hole** parts have long metal legs meant to pass all the way through holes in a circuit board (or a breadboard's holes) and get [soldered](/electronics/tools/soldering/) on the other side, or, on a breadboard, held by the board's internal spring clips. Every part used hands-on anywhere in this section so far has been through-hole, for exactly one reason: it's the only family a breadboard can hold.
 
 **Surface-mount device (SMD)** parts have short metal legs, or no legs at all, just flat metal pads, and sit *on top of* a board, soldered to pads on its surface. They're smaller, cheaper to produce in volume, and what almost all modern commercial electronics actually use. No project in this section uses one, deliberately: a breadboard has nothing for a flat pad to grip. (The SOIC, or small-outline integrated circuit, shown below appears in a photo for comparison, not in a build.)
 
