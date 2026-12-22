@@ -20,7 +20,7 @@ The articles build on Circuit Foundations, especially [Ohm's Law and Power](/ele
 Resistors come first, because nearly every circuit in this section has at least one.
 
 :::cards
-- [Resistor Color Codes](/electronics/resistor_color_codes/)
+- [Resistor Colour Codes](/electronics/resistor_color_codes/)
 
   reading a resistor's value and tolerance from its bands
 
@@ -66,4 +66,4 @@ The last two articles cover a part that measures the world, and the physical sha
 
 ## Where to Start
 
-If you're building circuits from this section, start with **[Resistor Color Codes](/electronics/resistor_color_codes/)**: every circuit here uses resistors, and the bands are the first thing to learn to read. If an LED or a transistor is what brought you here, each of those articles stands on its own.
+If you're building circuits from this section, start with **[Resistor Colour Codes](/electronics/resistor_color_codes/)**: every circuit here uses resistors, and the bands are the first thing to learn to read. If an LED or a transistor is what brought you here, each of those articles stands on its own.

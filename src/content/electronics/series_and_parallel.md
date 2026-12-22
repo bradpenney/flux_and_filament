@@ -422,5 +422,5 @@ Meanwhile, build both circuits on a [breadboard](/electronics/tools/breadboards/
 
 **Related Articles**
 
-- [Resistor Color Codes](/electronics/resistor_color_codes/) — decode the 220 Ω resistor used throughout this article's circuits by its painted bands
+- [Resistor Colour Codes](/electronics/resistor_color_codes/) — decode the 220 Ω resistor used throughout this article's circuits by its painted bands
 - [Cells and Batteries](/electronics/batteries/) — series and parallel applied to cells: more voltage, or more capacity

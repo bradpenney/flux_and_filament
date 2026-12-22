@@ -158,7 +158,7 @@ The breadboard appears in every circuit in this section. The next step is puttin
 - [What Is Electricity?](/electronics/what_is_electricity/) — voltage, current, and resistance: the theory behind every circuit you'll build on a breadboard
 - [Series and Parallel Circuits](/electronics/series_and_parallel/) — the two wiring configurations demonstrated on the breadboard in this article
 - [How to Read a Schematic](/electronics/reading_schematics/) — read the circuit diagram first, then build it on the board
-- [Resistor Color Codes](/electronics/resistor_color_codes/) — identify the right resistor by its bands before it goes in the board
+- [Resistor Colour Codes](/electronics/resistor_color_codes/) — identify the right resistor by its bands before it goes in the board
 - [What Is an Arduino?](/electronics/what_is_an_arduino/) — the board pictured throughout this article, and what's actually on it
 - [Digital Pins](/electronics/digital_io/) — the button-and-LED circuit this board is built for, and what a microcontroller does with it
 - [arduino-cli](/electronics/tools/arduino_cli/) — once the circuit is built, compile and upload the code that brings it to life

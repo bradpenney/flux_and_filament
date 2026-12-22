@@ -5,6 +5,11 @@ description: "How a diode passes current one way only, why every LED colour has 
 heading: "Diodes and LEDs"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/diodes_and_leds.apkg
+  cards: 19
+  blurb: "The PN junction as a one-way valve, forward voltage and why colour sets it, sizing an LED resistor, the diode family, and the jobs diodes do: protection, rectification, Zeners, flyback."
+  detail: "14 concept cards and 5 practice problems. They join your *Flux & Filament* deck under *Electronics*, in *Components*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/diodes_and_leds.md by tools/convert.py. -->
@@ -309,6 +314,8 @@ The LEDs' forward voltages differ slightly, and because the wall is so steep, th
 - **Testing**
   Diode-test mode: about 0.6 V one way, OL the other. Low both ways is shorted; OL both ways is open.
 :::
+
+::flashcards
 
 ## What's Next
 

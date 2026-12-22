@@ -1,10 +1,15 @@
 ---
 date: "2026-07-03 09:00"
-title: "Resistor Color Codes: Reading a Resistor's Value"
+title: "Resistor Colour Codes: Reading a Resistor's Value"
 description: "A resistor has no printed numbers — just coloured stripes. Learn what each band means and how to decode any resistor's value and tolerance on sight."
-heading: "Resistor Color Codes"
+heading: "Resistor Colour Codes"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/resistor_color_codes.apkg
+  cards: 13
+  blurb: "Reading a resistor's value and tolerance from its bands: the four-band order, the colour key, gold and silver, which end to start from, five-band precision parts and the E12 series."
+  detail: "9 concept cards and 4 practice problems. They join your *Flux & Filament* deck under *Electronics*, in *Components*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/resistor_color_codes.md by tools/convert.py. -->
@@ -22,7 +27,7 @@ Those stripes are the value, written in a code that has been standard since the 
   <figcaption>A typical parts bin: hundreds of resistors, every value marked only in bands.</figcaption>
 </figure>
 
-## Why Colors Instead of Print
+## Why Colours Instead of Print
 
 A resistor is often only a few millimetres long. Digits printed at that size are hard to read, and a number printed on one side of a cylinder disappears when the part rolls over. A band wrapped all the way round is readable from any angle.
 
@@ -44,7 +49,7 @@ The common resistor has four bands, and each one answers a specific question, al
 
 Put the first two digits together, apply the multiplier, and you have the resistance. `22` with a `×10` multiplier is `220`: the resistor reads **220 Ω**. The tolerance band separately tells you how much to trust that number: **gold** means the true value is guaranteed to be within **±5%** of 220 Ω, so anywhere from 209 Ω to 231 Ω.
 
-## The Color-to-Number Key
+## The Colour-to-Number Key
 
 Ten colours stand for the ten digits, 0 through 9. The same colours, in the third position, mean "multiply by 10 to this power" instead:
 
@@ -63,7 +68,7 @@ Ten colours stand for the ten digits, 0 through 9. The same colours, in the thir
 | Gold | (none) | ×0.1 |
 | Silver | (none) | ×0.01 |
 
-The order of the ten digit colours is the one thing to commit to memory, because it turns every resistor into a number on sight instead of a trip to the chart. A common mnemonic takes the first letter of each word: **B**etter **B**e **R**ight **O**r **Y**our **G**reat **B**ig **V**enture **G**oes **W**est, for **B**lack, **B**rown, **R**ed, **O**range, **Y**ellow, **G**reen, **B**lue, **V**iolet, **G**ray, **W**hite. The two B-words come in the same order as the colours: black (darkest) before brown.
+The order of the ten digit colours is the one thing to commit to memory, because it turns every resistor into a number on sight instead of a trip to the chart. A common mnemonic takes the first letter of each word: **B**etter **B**e **R**ight **O**r **Y**our **G**reat **B**ig **V**enture **G**oes **W**est, for **B**lack, **B**rown, **R**ed, **O**range, **Y**ellow, **G**reen, **B**lue, **V**iolet, **G**rey, **W**hite. The two B-words come in the same order as the colours: black (darkest) before brown.
 
 The **tolerance band** uses a separate, shorter set of colours:
 
@@ -172,6 +177,8 @@ No, it's backwards. Gold can't be a first digit, so a gold band at the end marks
 - **Not Every Value Exists**
   Resistors are manufactured in standardized **E-series** steps (10, 12, 15, 18, 22…). That's why circuits use 220 Ω or 4.7 kΩ rather than round numbers like 250.
 :::
+
+::flashcards
 
 ## What's Next
 

@@ -219,7 +219,7 @@ From there, **[Pull-up and Pull-down Resistors](/electronics/pull_resistors/)** 
 **Related Articles**
 
 - [What Is an Arduino?](/electronics/what_is_an_arduino/) — the board itself, and how to read a sketch's `setup()`/`loop()` structure
-- [Resistor Color Codes](/electronics/resistor_color_codes/) — decode the 220 Ω current-limiting resistor in this article's circuit by its bands
+- [Resistor Colour Codes](/electronics/resistor_color_codes/) — decode the 220 Ω current-limiting resistor in this article's circuit by its bands
 - [Pull-up and Pull-down Resistors](/electronics/pull_resistors/) — giving an input a reliable resting state, the technique behind this article's button
 - [Voltage](/electronics/voltage/) — the quantity a digital pin switches and senses
 - [Ohm's Law and Power](/electronics/ohms_law/) — sizing the current-limiting resistor in front of every LED

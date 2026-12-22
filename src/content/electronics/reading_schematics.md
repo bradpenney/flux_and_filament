@@ -5,6 +5,11 @@ description: "Learn to read electronics schematics: the standard symbols for res
 heading: "How to Read a Schematic"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/reading_schematics.apkg
+  cards: 10
+  blurb: "What a schematic promises, the dozen symbols met first, polarity marks, the dot rule for crossing wires, and tracing current around a complete circuit."
+  detail: "10 concept cards. They join your *Flux & Filament* deck under *Electronics*, in *Reading Circuits*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/reading_schematics.md by tools/convert.py. -->
@@ -142,6 +147,8 @@ Positive terminal → **330 Ω resistor** → **LED** → back to the negative t
 | **Polarity marks** | LED arrows, diode bar, battery long line | The component has a required orientation |
 | **The whole diagram** | Loops from source back to source | The electrical structure, not the physical layout |
 
+::flashcards
+
 ## What's Next
 
 You can now read the language every circuit is documented in. The natural next step is to make one real: take the simple LED circuit above, and build it on a breadboard. [Breadboards](/electronics/tools/breadboards/) turns a schematic into a working circuit without soldering, translating the loop on the page into rows, rails, and jumper wires.
@@ -159,7 +166,7 @@ From here on, every new component comes with a symbol. Keep the reference charts
 
 - [What Is Electricity?](/electronics/what_is_electricity/) — what the components in these symbols actually do to voltage and current
 - [Series and Parallel Circuits](/electronics/series_and_parallel/) — the two wiring patterns you'll trace in every schematic
-- [Resistor Color Codes](/electronics/resistor_color_codes/) — read a real resistor's value once the zig-zag symbol makes sense
+- [Resistor Colour Codes](/electronics/resistor_color_codes/) — read a real resistor's value once the zig-zag symbol makes sense
 - [Digital Pins](/electronics/digital_io/) — read the real schematics of a microcontroller driving an LED and reading a button
 - [Pull-up and Pull-down Resistors](/electronics/pull_resistors/) — the pull-resistor schematics, traced symbol by symbol
 - [Breadboards](/electronics/tools/breadboards/) — turning a schematic into a real, built circuit

@@ -98,7 +98,7 @@ Prefixes appear on real components in compact forms, because a resistor or a cap
 
 - **A letter in place of the decimal point.** A standard from the International Electrotechnical Commission (IEC 60062) prints values with the prefix letter where the decimal point would be: **4K7** is 4.7 kΩ, **1R0** is 1.0 Ω (R standing in for "ohms, no prefix"), and **4n7** is 4.7 nF. A decimal point is easy to lose under a smudge; a letter isn't.
 - **The three-digit capacitor code.** Small ceramic capacitors often carry three digits: the first two are the value and the third is how many zeros follow, all in picofarads. **104** is 10 followed by four zeros, 100,000 pF, which is 100 nF (or 0.1 µF).
-- **Colour bands on resistors** encode the value with a multiplier band instead of a prefix; [Resistor Color Codes](/electronics/resistor_color_codes/) decodes them.
+- **Colour bands on resistors** encode the value with a multiplier band instead of a prefix; [Resistor Colour Codes](/electronics/resistor_color_codes/) decodes them.
 
 ## Safety: A Slipped Decimal Point Is a Real Fault
 
@@ -194,5 +194,5 @@ With the prefixes in hand, **[Voltage](/electronics/voltage/)** starts the deep 
 
 **Related Articles**
 
-- [Resistor Color Codes](/electronics/resistor_color_codes/) — reading a resistor's value from its bands
+- [Resistor Colour Codes](/electronics/resistor_color_codes/) — reading a resistor's value from its bands
 - [Voltage](/electronics/voltage/) and [Current](/electronics/current/) — the units these prefixes are most often attached to

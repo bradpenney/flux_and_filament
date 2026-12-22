@@ -5,12 +5,17 @@ description: "What's inside carbon, metal-film, and wire-wound resistors, what a
 heading: "Resistor Types"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/resistor_types.apkg
+  cards: 13
+  blurb: "Carbon composition, carbon film, metal film, wire-wound and chip resistors, temperature coefficients, then potentiometers, rheostats, trimmers, tapers and tapped resistors."
+  detail: "11 concept cards and 2 practice problems. They join your *Flux & Filament* deck under *Electronics*, in *Components*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/resistor_types.md by tools/convert.py. -->
 
 :::about
-This article is in the **Components** topic. It builds on [Resistance and Conductance](/electronics/resistance/) and [Resistor Color Codes](/electronics/resistor_color_codes/). No other prior knowledge required.
+This article is in the **Components** topic. It builds on [Resistance and Conductance](/electronics/resistance/) and [Resistor Colour Codes](/electronics/resistor_color_codes/). No other prior knowledge required.
 :::
 
 Turn an old stereo's volume knob halfway and you'd expect the music at about half volume. With the right part inside, that's roughly what you get. With the wrong one, the knob is nearly at full volume by the quarter mark, and the rest of its travel barely changes anything. Both parts can be stamped with the same value and look identical from the outside.
@@ -232,6 +237,8 @@ A **25-turn** trimmer. A single-turn part spreads 2 V across about 270° of rota
   Linear or logarithmic (audio). Audio taper makes a volume knob feel even.
 :::
 
+::flashcards
+
 ## What's Next
 
 With the resistor family complete, the next component conducts in one direction only: **[Diodes and LEDs](/electronics/diodes_and_leds/)** covers the one-way valve, why every LED colour needs its own voltage, and how to size an LED's resistor properly.
@@ -251,5 +258,5 @@ With the resistor family complete, the next component conducts in one direction 
 **Related Articles**
 
 - [Resistance and Conductance](/electronics/resistance/) — why heat changes resistance
-- [Resistor Color Codes](/electronics/resistor_color_codes/) — reading a resistor's value and tolerance
+- [Resistor Colour Codes](/electronics/resistor_color_codes/) — reading a resistor's value and tolerance
 - [Metric Prefixes and Units](/electronics/metric_prefixes/) — the short codes printed on surface-mount parts

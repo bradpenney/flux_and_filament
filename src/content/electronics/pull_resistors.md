@@ -184,5 +184,5 @@ To run any of this, [arduino-cli](/electronics/tools/arduino_cli/) compiles and 
 
 - [Digital Pins](/electronics/digital_io/) — INPUT and OUTPUT, and where the floating problem first appears
 - [Ohm's Law and Power](/electronics/ohms_law/) — the law behind choosing a resistor value
-- [Resistor Color Codes](/electronics/resistor_color_codes/) — decode the 10 kΩ pull resistor from this article by its bands
+- [Resistor Colour Codes](/electronics/resistor_color_codes/) — decode the 10 kΩ pull resistor from this article by its bands
 - [Series and Parallel Circuits](/electronics/series_and_parallel/) — current-limiting resistors, the other everyday job a resistor does

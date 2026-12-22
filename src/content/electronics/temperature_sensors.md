@@ -5,6 +5,11 @@ description: "A microcontroller can only measure voltage. Learn how thermistors,
 heading: "Temperature Sensors"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/temperature_sensors.apkg
+  cards: 12
+  blurb: "How a sensor turns heat into something a pin can read: thermistors, analog ICs and digital ICs, the MCP9700A's 10 mV per °C line with its 500 mV offset, and its three pins."
+  detail: "10 concept cards and 2 practice problems. They join your *Flux & Filament* deck under *Electronics*, in *Components*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/temperature_sensors.md by tools/convert.py. -->
@@ -121,6 +126,8 @@ A **digital IC** sensor. The analog IC would work too, but it needs an analog-ca
 - **Three Pins, No Room for Error**
   VDD, GND, and VOUT each have a specific job. Reversing the power pins can destroy the part, so check the pinout before powering it.
 :::
+
+::flashcards
 
 ## What's Next
 

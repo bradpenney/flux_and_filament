@@ -5,6 +5,11 @@ description: "How a vacuum tube works: a heated cathode, a positive plate, and a
 heading: "Vacuum Tubes"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/vacuum_tubes.apkg
+  cards: 12
+  blurb: "Thermionic emission, the vacuum diode, the triode's grid and amplification factor, tetrodes and pentodes, how a tube compares with a FET, why tubes are still made, and their lethal voltages."
+  detail: "12 concept cards. They join your *Flux & Filament* deck under *Electronics*, in *Components*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/vacuum_tubes.md by tools/convert.py. -->
@@ -111,7 +116,7 @@ So why is the 12AX7 still in production? Because there are jobs a tube still doe
 - **Guitar and hi-fi amplifiers**
   **Why it matters:** musicians and audiophiles prize how tube amplifiers sound, especially pushed hard. The 12AX7 stays in production mainly for guitar amplifiers' preamp stages ([12AX7](https://en.wikipedia.org/wiki/12AX7)).
 - **Microwave ovens**
-  **Why it matters:** the magnetron, a tube that turns a strong magnetic field and a high voltage into microwaves, generates a microwave oven's power is a vacuum tube ([Vacuum tube](https://en.wikipedia.org/wiki/Vacuum_tube)), in nearly every kitchen.
+  **Why it matters:** the magnetron that generates a microwave oven's power is a vacuum tube ([Vacuum tube](https://en.wikipedia.org/wiki/Vacuum_tube)), one that turns a high voltage and a strong magnetic field into microwaves. There's one in nearly every kitchen.
 - **History, and old equipment**
   **Why it matters:** radios, televisions, and amplifiers from before the 1960s are tube equipment, and restoring them is a hobby of its own.
 :::
@@ -205,6 +210,8 @@ Give one reason a designer might still choose a tube over a transistor, and two 
 - **Lethal voltages**
   Hundreds of volts, held by capacitors after switch-off. Don't open tube equipment untrained.
 :::
+
+::flashcards
 
 ## What's Next
 

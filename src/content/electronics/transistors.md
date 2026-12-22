@@ -5,6 +5,11 @@ description: "How a transistor lets a tiny current or voltage control a large on
 heading: "Transistors"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/transistors.apkg
+  cards: 16
+  blurb: "Bipolar and field-effect transistors, gain, cutoff, active and saturation, why a switch must be fully on or off, driving loads from a pin with a BJT or a logic-level MOSFET, and amplifiers."
+  detail: "13 concept cards and 3 practice problems. They join your *Flux & Filament* deck under *Electronics*, in *Components*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/transistors.md by tools/convert.py. -->
@@ -252,6 +257,8 @@ On large signals the transistor is being driven out of its linear active region 
 - **Check the pinout**
   Pin order varies between parts, even with the same number.
 :::
+
+::flashcards
 
 ## What's Next
 

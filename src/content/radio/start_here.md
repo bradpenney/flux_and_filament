@@ -256,7 +256,7 @@ Each article stands on its own, but they're written to be read in this order, th
 | 17 | [Cells and Batteries](/electronics/batteries/) | powering a handheld or a portable station, and battery safety | B-003-016 |
 | 18 | [Voltage Regulators](/electronics/voltage_regulators/) | the four stages of a linear power supply, why the regulator needs a heat sink, and linear versus switching supplies (and their noise) | B-003-008, B-003-017 |
 
-Two more are useful whenever you're ready: [How to Read a Schematic](/electronics/reading_schematics/), since radio circuits are drawn the same way, and [Resistor Color Codes](/electronics/resistor_color_codes/), for the exam's colour-band questions (also B-004-006); in the Electronics section it comes just before Resistor Types.
+Two more are useful whenever you're ready: [How to Read a Schematic](/electronics/reading_schematics/), since radio circuits are drawn the same way, and [Resistor Colour Codes](/electronics/resistor_color_codes/), for the exam's colour-band questions (also B-004-006); in the Electronics section it comes just before Resistor Types.
 
 If you'd rather see the whole picture on one page before diving in, [What Is Electricity?](/electronics/what_is_electricity/) is a short overview of the first six.
 

@@ -24,7 +24,7 @@ Everything here comes in any starter kit:
 - An [Arduino](/electronics/what_is_an_arduino/) Uno (or compatible board) and its USB cable
 - A [breadboard](/electronics/tools/breadboards/)
 - One LED (any colour)
-- One 220 Ω resistor: its bands read red-red-brown-gold ([Resistor Color Codes](/electronics/resistor_color_codes/) explains how to read them)
+- One 220 Ω resistor: its bands read red-red-brown-gold ([Resistor Colour Codes](/electronics/resistor_color_codes/) explains how to read them)
 - Two jumper wires
 
 You'll also need `arduino-cli` installed with the AVR core added (the add-on that lets it build code for the Uno's chip, a member of Microchip's AVR family), and your board's **port** (the connection the board shows up as on your computer) and **FQBN** (fully qualified board name, which tells the tool exactly which board it is) to hand. [arduino-cli](/electronics/tools/arduino_cli/) covers both terms and the one-time setup. This article assumes you can already compile (turn a sketch into the chip's instructions) and upload (copy them onto the board).
@@ -197,6 +197,6 @@ You can drive an output and watch it run. The other half of a microcontroller is
 
 - [What Is an Arduino?](/electronics/what_is_an_arduino/) — the board itself, and how to read a sketch's `setup()`/`loop()` structure
 - [Digital Pins](/electronics/digital_io/) — what `pinMode` and `digitalWrite` actually do to a pin
-- [Resistor Color Codes](/electronics/resistor_color_codes/) — confirm the 220 Ω resistor in this circuit by its bands
+- [Resistor Colour Codes](/electronics/resistor_color_codes/) — confirm the 220 Ω resistor in this circuit by its bands
 - [arduino-cli](/electronics/tools/arduino_cli/) — installing the toolchain and uploading sketches from the terminal
 - [Breadboards](/electronics/tools/breadboards/) — how the rows and rails you wired this circuit into connect

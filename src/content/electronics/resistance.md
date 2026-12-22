@@ -114,7 +114,7 @@ The same idea applies to materials. Conductors, Insulators, and Semiconductors c
 
 ## Tolerance: How Close Is Close Enough?
 
-A resistor marked 220 Ω is almost never exactly 220 Ω. Manufacturing can only get so close, so every resistor carries a **tolerance**: a promise that its real value lies within a stated percentage of the marking. [Resistor Color Codes](/electronics/resistor_color_codes/) shows how to read it from the fourth band.
+A resistor marked 220 Ω is almost never exactly 220 Ω. Manufacturing can only get so close, so every resistor carries a **tolerance**: a promise that its real value lies within a stated percentage of the marking. [Resistor Colour Codes](/electronics/resistor_color_codes/) shows how to read it from the fourth band.
 
 A 220 Ω resistor at ±5% can be anywhere from 209 Ω to 231 Ω and still be perfect. Whether that matters depends on the job:
 
@@ -259,5 +259,5 @@ Voltage, current, and resistance are now each defined on their own. **[Ohm's Law
 
 - [Conductors, Insulators, and Semiconductors](/electronics/conductors_and_insulators/) — the collisions that resistance adds up
 - [Current](/electronics/current/) — the flow that resistance limits
-- [Resistor Color Codes](/electronics/resistor_color_codes/) — reading a resistor's value and tolerance from its bands
+- [Resistor Colour Codes](/electronics/resistor_color_codes/) — reading a resistor's value and tolerance from its bands
 - [Series and Parallel Circuits](/electronics/series_and_parallel/) — resistances combined end to end and side by side

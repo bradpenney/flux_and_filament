@@ -5,12 +5,17 @@ description: "Every component has a physical shape called a package. Learn the c
 heading: "Package Types"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/package_types.apkg
+  cards: 13
+  blurb: "Through-hole and surface-mount: TO-92, TO-220 and DIP, SOT-23, SOIC, QFN, TQFP and chip components, why packages differ, and why only through-hole fits a breadboard."
+  detail: "13 concept cards. They join your *Flux & Filament* deck under *Electronics*, in *Components*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/package_types.md by tools/convert.py. -->
 
 :::about
-This article is in the **Components** topic. It generalizes two shapes from earlier articles: the `MCP9700A`'s TO-92 shape from [Temperature Sensors](/electronics/temperature_sensors/) and the resistor bodies from [Resistor Color Codes](/electronics/resistor_color_codes/).
+This article is in the **Components** topic. It generalizes two shapes from earlier articles: the `MCP9700A`'s TO-92 shape from [Temperature Sensors](/electronics/temperature_sensors/) and the resistor bodies from [Resistor Colour Codes](/electronics/resistor_color_codes/).
 :::
 
 A small transistor and the `MCP9700A` temperature sensor do completely different jobs, yet in a parts bin they're hard to tell apart: the same black, three-legged half-cylinder. What a component *does* and what it *looks like* are separate design decisions, and the second one, its **package**, is standardized across thousands of unrelated parts.
@@ -92,7 +97,7 @@ Surface-mount parts are the other family: smaller, flatter, and soldered onto a 
 
 <figure>
   <img src="/images/electronics/pkg_0805.jpg" alt="A tiny black rectangular 0805 SMD resistor with metal end-caps, marked 822, next to nothing for scale." width="380" loading="lazy">
-  <figcaption>An 0805 SMD resistor: no leads, just two solder end-caps. The printed <code>822</code> is the colour code in digits (8, 2, then two zeros), so 8,200 Ω or 8.2 kΩ; see <a href="../resistor_color_codes/">Resistor Color Codes</a>. Photo: <a href="https://commons.wikimedia.org/wiki/File:8.2_kiloohm_SMD_0805_resistor.jpg">oomlout</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</figcaption>
+  <figcaption>An 0805 SMD resistor: no leads, just two solder end-caps. The printed <code>822</code> is the colour code in digits (8, 2, then two zeros), so 8,200 Ω or 8.2 kΩ; see <a href="../resistor_color_codes/">Resistor Colour Codes</a>. Photo: <a href="https://commons.wikimedia.org/wiki/File:8.2_kiloohm_SMD_0805_resistor.jpg">oomlout</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</figcaption>
 </figure>
 
 :::warning[Electrostatic discharge (ESD) can kill a bare IC]
@@ -152,6 +157,8 @@ The Uno is a hobbyist and prototyping board, and DIP is what a breadboard and a 
   Listed on every datasheet cover page and distributor listing. Check it before ordering: electrical specs can be identical across packages that aren't interchangeable.
 :::
 
+::flashcards
+
 ## What's Next
 
 Every component from here on has a package worth a glance before you buy or wire it. [Reading an Analog Sensor](/electronics/analog_input/) puts the `MCP9700A`'s TO-92 package to work.
@@ -161,5 +168,5 @@ Every component from here on has a package worth a glance before you buy or wire
 **Related Articles**
 
 - [Temperature Sensors](/electronics/temperature_sensors/) — the `MCP9700A`'s TO-92 package, in context
-- [Resistor Color Codes](/electronics/resistor_color_codes/) — the through-hole resistor body every band-reading example in this article assumes
+- [Resistor Colour Codes](/electronics/resistor_color_codes/) — the through-hole resistor body every band-reading example in this article assumes
 - [What Is an Arduino?](/electronics/what_is_an_arduino/) — the `ATmega328P`'s DIP package on the board itself
