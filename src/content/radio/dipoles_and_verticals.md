@@ -99,7 +99,7 @@ so the same wire is a different antenna on every band. Hang a dipole 10.6 m up, 
 
 - **On 40 m** (λ = 300 ÷ 7.1 = 42.25 m), 10.6 m is a quarter wavelength. The energy goes mostly straight up, which is [near vertical incidence sky wave (NVIS)](/radio/ionosphere_and_skip/#near-vertical-incidence-sky-wave-nvis): excellent for regional contacts out to a few hundred kilometres, poor for long distance.
 - **On 20 m** (21.13 m), it's half a wavelength, and the pattern peaks at 30°.
-- **On 10 m** (10.56 m), it's a full wavelength. The main lobe drops to 14.5°, with a second lobe at about 49°.
+- **On 10 m** (10.56 m), it's a full wavelength. The main lobe drops to 14.5°, with a second lobe at about 48.6°.
 
 Lower angles matter because of [hop geometry](/radio/ionosphere_and_skip/#how-far-one-hop-goes): the lower the angle a wave leaves at, the farther it lands, so a low takeoff angle means fewer hops, and less loss, to reach another continent. That's why long-distance operators raise their HF antennas as high as they can. On the low bands a wavelength is 80 to 160 m, and few hams can get a horizontal wire even half a wavelength up, which is one reason verticals, with their low-angle radiation and nothing straight up, are popular for distance work on 80 m and 160 m.
 
@@ -234,6 +234,14 @@ sin θ = 21.13 ÷ (4 × 10.6) = 0.50, so θ ≈ **30°**. **20 m**: on 40 m the 
 A dipole radiates equally to both sides. Add a few more rods beside it and it can be made to favour one direction: [Beam Antennas](/radio/beam_antennas/) covers Yagis, quads, and what antenna gain really means.
 
 ## Further Reading
+
+**Sources**
+
+- [Amateur basic questions, ISED](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/downloads) — the full Basic Qualification question bank, the source of this article's exam answers
+- [Dipole antenna, Wikipedia](https://en.wikipedia.org/wiki/Dipole_antenna) — the 73 Ω feed resistance, 2.15 dBi gain, the pattern, and the shortening factor
+- [Monopole antenna, Wikipedia](https://en.wikipedia.org/wiki/Monopole_antenna) — the quarter-wave vertical at half a dipole's impedance, and the 5/8-wave vertical
+- [Loading coil, Wikipedia](https://en.wikipedia.org/wiki/Loading_coil) — how a series coil cancels a short whip's capacitive reactance
+- [Near vertical incidence skywave, Wikipedia](https://en.wikipedia.org/wiki/Near_vertical_incidence_skywave) — why a low horizontal wire sends its energy straight up
 
 **Related Articles**
 

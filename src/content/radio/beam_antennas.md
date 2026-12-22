@@ -176,6 +176,12 @@ That completes Antennas & Feedlines: [the landing page](/radio/antennas_and_feed
 
 ## Further Reading
 
+**Sources**
+
+- [Amateur basic questions, ISED](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/downloads) — the full Basic Qualification question bank, the source of this article's exam answers
+- [Yagi–Uda antenna, Wikipedia](https://en.wikipedia.org/wiki/Yagi%E2%80%93Uda_antenna) — parasitic elements, reflector and director lengths, spacing, and traps
+- [Quad antenna, Wikipedia](https://en.wikipedia.org/wiki/Quad_antenna) — loop elements, and changing polarization by moving the feed point
+
 **Related Articles**
 
 - [Dipoles and Verticals: Length, Pattern, and Polarization](/radio/dipoles_and_verticals/) — the driven element a Yagi starts from

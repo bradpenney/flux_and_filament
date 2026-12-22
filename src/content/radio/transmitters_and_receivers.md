@@ -127,7 +127,7 @@ A signal on 4.450 MHz therefore lands on the IF just as neatly as the station yo
 
 Once the image reaches the IF, nothing downstream can tell it apart from the station you want: the IF filter passes it, the IF amplifier amplifies it, and you hear it. The only place to stop it is **ahead of the mixer**, which gives the RF amplifier's tuned circuits a second job besides gain and low noise: they're the receiver's **image rejection**. A strong station on the image frequency that gets through is heard 910 kHz from where it's really transmitting. On SSB it also arrives with its sideband flipped, so an upper-sideband image needs the receiver's lower-sideband setting to make sense, a useful clue that the signal isn't really on the dial frequency.
 
-The difficulty is that 910 kHz is close. Take a single tuned circuit at 3.54 MHz with a loaded [Q](/radio/resonance/#bandwidth), its sharpness, of 20, an illustrative value: it knocks a 4.450 MHz signal down by only about 19 dB, and the higher the band, the smaller that gap is as a fraction of the frequency. The cure is to choose a higher IF. Many HF receivers convert first to an IF well above the HF bands: with a first IF of, say, 45 MHz, the oscillator sits at 48.54 MHz and the image moves to 93.54 MHz, out in the FM broadcast band, where a simple low-pass filter ahead of the mixer stops it about 49 dB down. A wide filter at a high IF can't give SSB or CW selectivity, though, so these receivers mix a second time, down to a low IF where narrow filters are practical. That's a **dual-conversion** receiver: a high first IF for image rejection, a low second IF for selectivity.
+The difficulty is that 910 kHz is close. Take a single tuned circuit at 3.54 MHz with a loaded [Q](/radio/resonance/#bandwidth), its sharpness, of 20, an illustrative value: it knocks a 4.450 MHz signal down by only about 19 dB, and the higher the band, the smaller that gap is as a fraction of the frequency. The cure is to choose a higher IF. Many HF receivers convert first to an IF well above the HF bands: with a first IF of, say, 45 MHz, the oscillator sits at 48.54 MHz and the image moves to 93.54 MHz, out in the FM broadcast band, where a five-pole low-pass filter cut off at 30 MHz, ahead of the mixer, stops it about 49 dB down. A wide filter at a high IF can't give SSB or CW selectivity, though, so these receivers mix a second time, down to a low IF where narrow filters are practical. That's a **dual-conversion** receiver: a high first IF for image rejection, a low second IF for selectivity.
 
 ### The Noise Between FM Signals
 
@@ -231,6 +231,11 @@ Oscillator: 7.100 + 0.455 = **7.555 MHz**. Image: 7.555 + 0.455 = **8.010 MHz**,
 That completes Radio Fundamentals: [the landing page](/radio/radio_fundamentals/) lists all six articles in order. The signal a transmitter builds has to leave through an antenna and a feedline, the subject of the exam's B-006 section.
 
 ## Further Reading
+
+**Sources**
+
+- [Amateur basic questions, ISED](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/downloads) — the full Basic Qualification question bank, the source of this article's exam answers
+- [Superheterodyne receiver, Wikipedia](https://en.wikipedia.org/wiki/Superheterodyne_receiver) — the mixer, the intermediate frequency, the image twice the IF away, and dual conversion
 
 **Related Articles**
 

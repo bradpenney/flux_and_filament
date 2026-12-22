@@ -48,7 +48,7 @@ The logarithm counts powers of ten. A ratio of 10 is one power of ten, so 10 dB;
 
 ### When the Decibel Has a Reference
 
-A decibel on its own is a ratio. Add a fixed reference and it becomes an amount. The most common is **dBm**, decibels relative to one milliwatt: 0 dBm is 1 mW, +30 dBm is 1 W, and +50 dBm is 100 W. Receivers deal in negative dBm. The S-meter standard of the International Amateur Radio Union (IARU) Region 1, its branch for Europe, Africa and the Middle East, described below, puts S9 on the HF bands at −73 dBm, about 50 billionths of a milliwatt: a strong signal next to the faint one in the opening example.
+A decibel on its own is a ratio. Add a fixed reference and it becomes an amount. The most common is **dBm**, decibels relative to one milliwatt: 0 dBm is 1 mW, +30 dBm is 1 W, and +50 dBm is 100 W. Receivers deal in negative dBm. The [S-meter standard](https://en.wikipedia.org/wiki/S_meter) of the International Amateur Radio Union (IARU) Region 1, its branch for Europe, Africa and the Middle East, described below, puts S9 on the HF bands at −73 dBm, about 50 billionths of a milliwatt: a strong signal next to the faint one in the opening example.
 
 Voltages compare differently. Power goes as the square of voltage, so the decibel for a voltage ratio uses 20 instead of 10: doubling the voltage is 6 dB, because it quadruples the power.
 
@@ -68,7 +68,7 @@ Two exam-style examples:
 
 The same reasoning runs backward. An amplifier that takes 5 W to 50 W multiplies by 10, so its gain is 10 dB. Going from 1 W to 2 W is 3 dB, and so is going from 100 W to 200 W: the decibel cares only about the ratio. A device marked "Gain = 10 dB" is most likely an amplifier; an antenna's gain is usually quoted in dBi or dBd, covered below.
 
-The Canadian rules use the same idea. RBR-4, ISED's standard for operating an amateur station, says in section 10.1 an amplifier installed at an amateur station "shall not be capable of exceeding by more than 3 dB" the power limits for your qualification: it may be built to reach no more than twice the limit, as [What You May Transmit](/radio/what_you_may_transmit/#how-strong-power) explains.
+The Canadian rules use the same idea. [RBR-4](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/regulations-reference-rbr/rbr-4-standards-operation-radio-stations-amateur-radio-service), ISED's standard for operating an amateur station, says in section 10.1 an amplifier installed at an amateur station "shall not be capable of exceeding by more than 3 dB" the power limits for your qualification: it may be built to reach no more than twice the limit, as [What You May Transmit](/radio/what_you_may_transmit/#how-strong-power) explains.
 
 ::dbcalc
 
@@ -108,7 +108,7 @@ An antenna can't create power, but it can concentrate it in some directions at t
 
 ## Common Misconceptions
 
-- **"10 dB is ten times louder."** It's ten times the *power*. Your ear judges it as roughly twice as loud.
+- **"10 dB is ten times louder."** It's ten times the *power*. Your ear judges it as [roughly twice as loud](https://en.wikipedia.org/wiki/Sone).
 - **"A decibel is a unit of power."** A plain dB is a ratio. Only with a reference, such as dBm, does it become an amount.
 - **"Doubling from 100 W to 200 W gains more than doubling from 1 W to 2 W."** Both are 3 dB.
 - **"Antenna gain adds power."** It redirects power; what's gained in one direction is lost in others.
@@ -186,6 +186,13 @@ About **2.0 dB** (dBd): 4.1 − 2.15 ≈ 1.95.
 Decibels measure how much of a signal survives a chain. The next question is why parts of that chain treat different frequencies differently: [Reactance and Impedance](/radio/reactance_and_impedance/) puts numbers on how coils and capacitors respond to each frequency.
 
 ## Further Reading
+
+**Sources**
+
+- [Amateur basic questions, ISED](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/downloads) — the full Basic Qualification question bank, the source of this article's exam answers
+- [Decibel, Wikipedia](https://en.wikipedia.org/wiki/Decibel) — the 10 log and 20 log definitions, and why a doubling is 3.01 dB
+- [S meter, Wikipedia](https://en.wikipedia.org/wiki/S_meter) — the IARU Region 1 recommendation: 6 dB per S-unit and S9 at −73 dBm on HF
+- [RBR-4, ISED](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/regulations-reference-rbr/rbr-4-standards-operation-radio-stations-amateur-radio-service) — section 10.1, the 3 dB limit on an amplifier's capability
 
 **Related Articles**
 

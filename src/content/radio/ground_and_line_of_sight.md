@@ -53,7 +53,7 @@ The radio horizon extends a little beyond the visible horizon, because of **norm
   <figcaption>A little extra range from the troposphere, and a lot from height.</figcaption>
 </figure>
 
-A standard engineering approximation treats that bending as if the Earth were four-thirds its real size. With antenna heights *h*₁ and *h*₂ in metres:
+A [standard engineering approximation](https://en.wikipedia.org/wiki/Line-of-sight_propagation) treats that bending as if the Earth were four-thirds its real size. With antenna heights *h*₁ and *h*₂ in metres:
 
 $$
 d\ (\text{km}) \approx 4.12 \left(\sqrt{h_1} + \sqrt{h_2}\right)
@@ -168,6 +168,14 @@ Moving your 2 m handheld less than a metre makes the signal vanish. Why?
 The third path, the sky wave, is what carries HF signals across oceans. [The Ionosphere and Skip](/radio/ionosphere_and_skip/) covers how the sun builds the layer that returns them, and how far each hop goes.
 
 ## Further Reading
+
+**Sources**
+
+- [Amateur basic questions, ISED](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/downloads) — the full Basic Qualification question bank, the source of this article's exam answers
+- [Ground wave, Wikipedia](https://en.wikipedia.org/wiki/Ground_wave) — why it follows the Earth, favours vertical polarization, and fades with frequency
+- [Line-of-sight propagation, Wikipedia](https://en.wikipedia.org/wiki/Line-of-sight_propagation) — the 4/3 Earth radius and the 4.12 √h radio-horizon formula
+- [Tropospheric propagation, Wikipedia](https://en.wikipedia.org/wiki/Tropospheric_propagation) — temperature inversions and ducting
+- [Multipath propagation, Wikipedia](https://en.wikipedia.org/wiki/Multipath_propagation) — fading and distortion from signals arriving by more than one path
 
 **Related Articles**
 

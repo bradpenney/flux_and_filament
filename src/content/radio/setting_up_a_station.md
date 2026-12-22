@@ -70,7 +70,7 @@ The chain carries the signal; the operator shapes it, first at the microphone an
 Most amateur microphones are one of two types:
 
 - **Dynamic:** a diaphragm moves a coil in a magnetic field, which generates the audio voltage. Its internal parts are **like a loudspeaker's**, run in reverse: the same coil-and-magnet principle covered in [Magnetism and Electromagnetism](/electronics/magnetism/).
-- **Electret:** a permanently charged capacitor whose plate moves with the sound. It needs a small bias voltage, usually supplied by the transceiver through the microphone connector.
+- **Electret:** a permanently charged capacitor whose plate moves with the sound. The charge needs no supply, but the tiny amplifier built into the capsule does: a little DC, usually from the transceiver through the microphone connector.
 
 Microphones differ in output level, and voices differ in loudness, so **the microphone gain has to be set before you use a microphone with a transceiver for the first time**. Most radios do this against their automatic level control (ALC) meter, ideally into a dummy load. Too much gain overmodulates the transmitter and causes the splatter described in [Modulation](/radio/modulation/#when-modulation-goes-wrong).
 
@@ -200,6 +200,14 @@ A neighbour's electric fence puts a regular tick-tick-tick on 80 m. Which receiv
 A station full of power supplies and transmitters needs rules about who touches what. [Shack Safety](/radio/shack_safety/) covers keeping others off your transmitter, the shock hazards inside the equipment, and what to do if someone is caught on a live circuit.
 
 ## Further Reading
+
+**Sources**
+
+- [Amateur basic questions, ISED](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/downloads) — the full Basic Qualification question bank, the source of this article's exam answers
+- [Electret microphone, Wikipedia](https://en.wikipedia.org/wiki/Electret_microphone) — the permanently charged capacitor, and the built-in amplifier it powers
+- [Antenna tuner, Wikipedia](https://en.wikipedia.org/wiki/Antenna_tuner) — what a tuner matches, and what it leaves mismatched
+
+**Related Articles**
 
 - [SWR and Matching: Standing Waves, Tuners, and Transformers](/radio/swr_and_matching/) — the SWR meter and the antenna tuner in depth
 - [Curing Interference: Filters, Ferrites, and Neighbours](/radio/curing_interference/) — how the low-pass filter works, and the other filters

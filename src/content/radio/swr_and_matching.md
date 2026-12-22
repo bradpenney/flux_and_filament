@@ -83,7 +83,7 @@ Between two purely resistive impedances, the most power reaches the load when th
 
 ### The Antenna Tuner
 
-An **antenna tuner** matches a transceiver to a mismatched antenna system by **adding capacitive or inductive reactance** (the frequency-dependent opposition of capacitors and coils), cancelling the antenna's own reactance and transforming its resistance. The simplest form is the L-network: one inductor and one capacitor, both adjustable.
+An **antenna tuner** matches a transceiver to a mismatched antenna system by **adding capacitive or inductive reactance** (the frequency-dependent opposition of capacitors and coils), cancelling the antenna's own reactance and transforming its resistance. The simplest is the L-network, most often one inductor and one capacitor, both adjustable.
 
 <figure>
   <img src="/images/radio/schematics/l_network.svg" alt="An L-network antenna tuner: from the transceiver's 50 ohm output, a variable inductor in series, then a variable capacitor from the junction to ground, then on to the feedline and antenna." width="560" loading="lazy">
@@ -190,6 +190,12 @@ Why put an antenna tuner at the feed point instead of beside the radio?
 A match depends on what the antenna presents at its feed point, and that depends on its length and shape. [Dipoles and Verticals](/radio/dipoles_and_verticals/) covers the two basic antennas: how long to cut them, where they radiate, and what their feed impedances are.
 
 ## Further Reading
+
+**Sources**
+
+- [Amateur basic questions, ISED](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/downloads) — the full Basic Qualification question bank, the source of this article's exam answers
+- [Standing wave ratio, Wikipedia](https://en.wikipedia.org/wiki/Standing_wave_ratio) — the definition, the reflection coefficient, and SWR as a ratio of resistances
+- [Antenna tuner, Wikipedia](https://en.wikipedia.org/wiki/Antenna_tuner) — matching networks, and why tuning at the antenna loses least
 
 **Related Articles**
 

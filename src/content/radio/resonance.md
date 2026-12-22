@@ -170,6 +170,12 @@ Resonance completes this topic's circuit ideas. The next step is what a transmit
 
 ## Further Reading
 
+**Sources**
+
+- [Amateur basic questions, ISED](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/downloads) — the full Basic Qualification question bank, the source of this article's exam answers
+- [LC circuit, Wikipedia](https://en.wikipedia.org/wiki/LC_circuit) — the resonant frequency, and why series and parallel circuits behave oppositely
+- [Q factor, Wikipedia](https://en.wikipedia.org/wiki/Q_factor) — Q for series and parallel circuits, and bandwidth as f ÷ Q
+
 **Related Articles**
 
 - [Reactance and Impedance: How Coils and Capacitors Treat Each Frequency](/radio/reactance_and_impedance/) — the two reactances that resonance balances
