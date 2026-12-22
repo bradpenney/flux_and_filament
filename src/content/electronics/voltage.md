@@ -5,6 +5,11 @@ description: "What a volt actually is: energy per coulomb of charge, always meas
 heading: "Voltage"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/voltage.apkg
+  cards: 13
+  blurb: "Voltage as energy per coulomb, measured between two points; why the bird on the wire is safe, capacity versus voltage, cells in series, ground, EMF, and measuring in parallel."
+  detail: "11 concept cards and 2 practice problems. They join your *Flux & Filament* deck under *Electronics*, in *Circuit Foundations*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/voltage.md by tools/convert.py. -->
@@ -249,6 +254,8 @@ Only the **battery's 9 V**: it's the voltage the source produces by separating c
 - **Measure it in parallel**
   Probes on either side of the component. The meter barely disturbs the circuit.
 :::
+
+::flashcards
 
 ## What's Next
 

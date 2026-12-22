@@ -5,6 +5,11 @@ description: "What an amp is: coulombs of charge per second, counted at one poin
 heading: "Current"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/current.apkg
+  cards: 13
+  blurb: "Current as coulombs per second, never used up around a loop; junctions, conventional direction, capacity as current × time, measuring in series, and the currents that hurt."
+  detail: "10 concept cards and 3 practice problems. They join your *Flux & Filament* deck under *Electronics*, in *Circuit Foundations*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/current.md by tools/convert.py. -->
@@ -235,6 +240,8 @@ The red lead was still in the current jack, where the meter has almost no resist
 - **Current is what hurts**
   1 mA is barely felt; about 20 mA can paralyze breathing; 100 mA can stop the heart's rhythm. Respect component limits too.
 :::
+
+::flashcards
 
 ## What's Next
 

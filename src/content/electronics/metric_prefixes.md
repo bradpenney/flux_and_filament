@@ -5,6 +5,11 @@ description: "How metric prefixes work in electronics: milli, micro, nano, pico,
 heading: "Metric Prefixes and Units"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/metric_prefixes.apkg
+  cards: 13
+  blurb: "The prefixes from giga to pico in steps of 1,000, converting by sliding the decimal point, why case matters, engineering notation, and part markings like 4K7 and 104."
+  detail: "9 concept cards and 4 practice problems. They join your *Flux & Filament* deck under *Electronics*, in *Circuit Foundations*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/metric_prefixes.md by tools/convert.py. -->
@@ -169,6 +174,8 @@ Microfarads to picofarads is two steps down (µ to n to p), a factor of a millio
 - **Part markings**
   4K7 = 4.7 kΩ; 104 on a capacitor = 100 nF.
 :::
+
+::flashcards
 
 ## What's Next
 

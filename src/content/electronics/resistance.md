@@ -5,6 +5,11 @@ description: "Why a wire's material, length, thickness, and temperature set its 
 heading: "Resistance and Conductance"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/resistance.apkg
+  cards: 14
+  blurb: "The four things that set a wire's resistance, R = ρL/A, wire gauge and the warm extension cord, conductance in siemens, tolerance and the E-series, and measuring unpowered."
+  detail: "11 concept cards and 3 practice problems. They join your *Flux & Filament* deck under *Electronics*, in *Circuit Foundations*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/resistance.md by tools/convert.py. -->
@@ -229,6 +234,8 @@ The meter's test current flows through both paths. Their conductances add: $$1/2
 - **Measuring**
   Unpowered, and out of the circuit. Parallel paths always read low.
 :::
+
+::flashcards
 
 ## What's Next
 

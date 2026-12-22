@@ -5,6 +5,11 @@ description: "Why copper, silver, and gold conduct electricity and glass doesn't
 heading: "Conductors, Insulators, and Semiconductors"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/conductors_and_insulators.apkg
+  cards: 15
+  blurb: "Valence electrons, the electron sea, the two questions that make a good conductor, why heat raises a metal's resistance and lowers silicon's, and why wire is copper and contacts are gold."
+  detail: "14 concept cards and 1 practice problem. They join your *Flux & Filament* deck under *Electronics*, in *Circuit Foundations*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/conductors_and_insulators.md by tools/convert.py. -->
@@ -266,6 +271,8 @@ At a contact, the surface matters more than the bulk metal. Copper's surface oxi
 - **Temperature**
   Metals: heat means more collisions, so resistance rises. Semiconductors: heat frees electrons, so resistance falls.
 :::
+
+::flashcards
 
 ## What's Next
 
