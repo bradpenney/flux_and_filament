@@ -1,0 +1,50 @@
+---
+// The Chart Table: every bench calculator on one page. On a ship it is where
+// the navigator works out the sums. Each calculator also lives in the article
+// that teaches its method; this page finds that article from the content, so
+// a calculator added to an article appears here without an edit.
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Calculators from '../components/Calculators.astro';
+import { SECTIONS, type SectionKey } from '../data/sections';
+import { CALCS, CALC_INFO } from '../plugins/calcs.mjs';
+
+type Key = keyof typeof CALCS;
+const pages = await getCollection('pages');
+const found = (Object.keys(CALCS) as Key[]).map((key) => {
+  if (!(key in CALC_INFO)) throw new Error(`chart-table: ${key} is in CALCS but has no entry in CALC_INFO (src/plugins/calcs.mjs)`);
+  const homes = pages.filter((p) => new RegExp(`^::${key}\\s*$`, 'm').test(p.body ?? ''));
+  if (homes.length === 0) throw new Error(`chart-table: no article uses ::${key}; put it in the article that teaches its method`);
+  const home = homes[0];
+  return { key, ...CALC_INFO[key], html: CALCS[key], section: home.data.section as SectionKey, url: `/${home.id}/`, article: home.data.heading };
+});
+// grouped by section, in the site's section order
+const groups = (Object.keys(SECTIONS) as SectionKey[])
+  .map((s) => ({ key: s, calcs: found.filter((c) => c.section === s) }))
+  .filter((g) => g.calcs.length);
+---
+<Base title="The Chart Table | Flux & Filament" description="Every calculator on Flux & Filament on one page, from LED resistors to antenna lengths, each beside the article that explains it.">
+  <div class="voyage-page chart-table">
+    <h1>The Chart Table</h1>
+    <p class="lede">On a ship, the chart table is where the navigator works out the sums. These are the bench's: every calculator on the site, ready to use. Each one also sits in the article that teaches its method, linked under it, for when the answer needs explaining.</p>
+    <nav class="table-index" aria-label="Calculators on this page">
+      <ul>
+        {found.map((c) => <li><a href={`#${c.key}`}>{c.name}</a></li>)}
+      </ul>
+    </nav>
+    {groups.map((g) => (
+      <section style={`--section: ${SECTIONS[g.key].colour}`}>
+        <h2>{SECTIONS[g.key].name}</h2>
+        {g.calcs.map((c) => (
+          <div class="table-entry" id={c.key}>
+            <h3>{c.name}</h3>
+            <p class="table-does">{c.does}</p>
+            <Fragment set:html={c.html} />
+            <p class="table-from">The method: <a href={c.url}>{c.article}</a></p>
+          </div>
+        ))}
+      </section>
+    ))}
+  </div>
+  <Calculators />
+</Base>

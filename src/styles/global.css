@@ -585,3 +585,14 @@ details.callout-question details.callout { margin: 0.8rem 0 0; background: var(-
 .used-by-group { padding-left: 0.7rem; border-left: 3px solid var(--mark, var(--ink)); }
 .used-by-section { font-family: var(--sans); font-weight: 600; margin-right: 0.5rem; }
 @media print { .used-by { display: none; } }
+
+/* ---------- the chart table ---------- */
+
+.table-index ul { list-style: none; padding: 0; margin: 1.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; font-size: var(--s-1); }
+.chart-table section { margin: 3rem 0 0; }
+.chart-table h2 { font-size: var(--s3); font-style: italic; font-weight: 500; margin: 0 0 1rem; padding-bottom: 0.3rem; border-bottom: 2px solid var(--section); }
+.table-entry { margin: 0 0 2.6rem; scroll-margin-top: 1.5rem; }
+.table-entry h3 { font-size: var(--s1); margin: 0 0 0.3rem; }
+.table-does { margin: 0; color: var(--ink-soft); }
+.table-entry .calc { margin: 1rem 0 0.6rem; }
+.table-from { font-size: var(--s-1); margin: 0; }

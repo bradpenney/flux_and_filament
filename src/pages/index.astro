@@ -6,12 +6,16 @@ import chart from '../assets/chart.svg?raw';
 import chartTall from '../assets/chart-tall.svg?raw'; // a phone shows this one
 import { SECTIONS, type SectionKey } from '../data/sections';
 import { STRUCTURE, VOYAGES, count } from '../data/structure';
+import { CALC_INFO } from '../plugins/calcs.mjs';
 // the sections by name, from sections.json, so a new one is named here without an edit
 // in running text: 'amateur radio', '3D printing'; all-capital words (CNC, 3D) keep their capitals
 const prose = (n: string) => (n === 'Radio' ? 'amateur radio' : n.split(' ').map((w) => (/^[A-Z0-9]+$/.test(w) ? w : w.toLowerCase())).join(' '));
 const names = Object.values(SECTIONS).map((s) => prose(s.name));
 const list = names.length > 1 ? `${names.slice(0, -1).join(', ')} and ${names.at(-1)}` : names[0];
 const List = list.charAt(0).toUpperCase() + list.slice(1);
+// the calculators, named in running text from the module that holds them
+const calcNames = Object.values(CALC_INFO).map((c) => (/^[A-Z]{2,}/.test(c.name) ? c.name : c.name.charAt(0).toLowerCase() + c.name.slice(1)));
+const calcList = `${calcNames.slice(0, -1).join(', ')} and ${calcNames.at(-1)}`;
 ---
 <Base title="Flux & Filament" description={`${List.replace('amateur radio', 'Canadian amateur radio')}, written up at an Atlantic maker's bench and organised to be learned in order.`}>
   <div class="home">
@@ -48,6 +52,11 @@ const List = list.charAt(0).toUpperCase() + list.slice(1);
             </li>
           ))}
         </ul>
+      </section>
+
+      <section class="home-voyages" aria-labelledby="table-title">
+        <h2 id="table-title" class="rule-title">The Chart Table</h2>
+        <p class="voyages-intro">Every calculator on the site on one page: <a href="/chart-table/">{calcList}</a>, each beside the article that explains it.</p>
       </section>
     </div>
   </div>

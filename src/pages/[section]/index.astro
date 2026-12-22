@@ -4,6 +4,8 @@
 import Base from '../../layouts/Base.astro';
 import { SECTIONS, type SectionKey } from '../../data/sections';
 import { STRUCTURE, VOYAGES, count, entry, type Page } from '../../data/structure';
+import { getCollection } from 'astro:content';
+import { CALCS, CALC_INFO } from '../../plugins/calcs.mjs';
 
 export function getStaticPaths() {
   return Object.keys(SECTIONS).map((section) => ({ params: { section } }));
@@ -15,6 +17,11 @@ const section = SECTIONS[key];
 const s = STRUCTURE[key];
 const chart = charts[`../../assets/maps/${key}.svg`] + (charts[`../../assets/maps/${key}-tall.svg`] ?? ''); // wide, then the phone's
 const voyages = VOYAGES.filter((t) => t.legs.some((l) => l.section === key));
+// this section's calculators, from the articles that use them (the Chart Table holds them all)
+const sectionPages = (await getCollection('pages')).filter((p) => p.data.section === key);
+const calcs = (Object.keys(CALCS) as (keyof typeof CALCS)[])
+  .filter((c) => sectionPages.some((p) => new RegExp(`^::${c}\\s*$`, 'm').test(p.body ?? '')))
+  .map((c) => ({ key: c, name: CALC_INFO[c].name }));
 const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
 // for the position fix: each island's link and the articles it stands for
 const fix = s.topics.map((t) => ({ href: entry(t).url, pages: t.pages.map((p) => p.url) }));
@@ -66,10 +73,11 @@ const fix = s.topics.map((t) => ({ href: entry(t).url, pages: t.pages.map((p) =>
       })();
     </script>
 
-    {(s.start || voyages.length > 0) && (
+    {(s.start || voyages.length > 0 || calcs.length > 0) && (
       <div class="section-ways">
         {s.start && <p><a class="way" href={s.start.url}>Start here</a> The map of the whole section, and what to read first.</p>}
         {voyages.map((t) => <p><a class="way" href={`/voyages/${t.slug}/`}>{t.name}</a> {t.summary}</p>)}
+        {calcs.length > 0 && <p><a class="way" href="/chart-table/">The Chart Table</a> This section's calculators, ready to use: {calcs.map((c, i) => <>{i > 0 && (i === calcs.length - 1 ? ' and ' : ', ')}<a href={`/chart-table/#${c.key}`}>{/^[A-Z]{2,}/.test(c.name) ? c.name : c.name.charAt(0).toLowerCase() + c.name.slice(1)}</a></>)}.</p>}
       </div>
     )}
 
