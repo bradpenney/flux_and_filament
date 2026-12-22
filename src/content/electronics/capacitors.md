@@ -5,6 +5,11 @@ description: "How a capacitor stores charge between two plates, what a farad is,
 heading: "Capacitors"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/capacitors.apkg
+  cards: 18
+  blurb: "Two plates and a gap, Q = CV and the farad, what sets capacitance, energy ½CV², the RC time constant and the camera flash, blocking DC, the kinds, and charge that outlasts the power."
+  detail: "13 concept cards and 5 practice problems. They join your *Flux & Filament* deck under *Electronics*, in *Circuit Foundations*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/capacitors.md by tools/convert.py. -->
@@ -299,6 +304,8 @@ In parallel, **double**: the plate area doubles. In series, **half**: the gap ef
 - **Charge outlasts power**
   Discharge large capacitors through a resistor and check with a meter. Mind polarity and voltage ratings.
 :::
+
+::flashcards
 
 ## What's Next
 

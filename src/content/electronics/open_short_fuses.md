@@ -5,6 +5,11 @@ description: "Why current needs a complete loop, what a short circuit really is,
 heading: "Open Circuits, Short Circuits, and Fuses"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/open_short_fuses.apkg
+  cards: 11
+  blurb: "Open circuits and continuity, what a short really is and what limits it, and a fuse's three ratings: current, voltage (why 32 V and 250 V fuses differ) and speed."
+  detail: "9 concept cards and 2 practice problems. They join your *Flux & Filament* deck under *Electronics*, in *Circuit Foundations*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/open_short_fuses.md by tools/convert.py. -->
@@ -187,6 +192,8 @@ Only the internal resistance limits it: $$I = 9 / 1.5 = 6\ \text{A}$$. That's fa
 - **Fuse speed**
   Fast-acting for sensitive parts; slow-blow to ride through switch-on surges.
 :::
+
+::flashcards
 
 ## What's Next
 

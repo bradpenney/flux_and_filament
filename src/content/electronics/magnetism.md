@@ -5,6 +5,11 @@ description: "How magnets work, why a current makes a magnetic field and a movin
 heading: "Magnetism and Electromagnetism"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/magnetism.apkg
+  cards: 14
+  blurb: "Magnetic fields and poles, kinds of magnets, Ørsted's current-made field and the electromagnet, Faraday's induction, and transformers: turns, current, impedance and losses."
+  detail: "11 concept cards and 3 practice problems. They join your *Flux & Filament* deck under *Electronics*, in *Circuit Foundations*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/magnetism.md by tools/convert.py. -->
@@ -296,6 +301,8 @@ A variac and a 1 : 1 isolation transformer both deliver 120 V AC. Which one isol
 - **Transformers**
   Voltage ratio = turns ratio; current ratio is the inverse; power in = power out. AC only.
 :::
+
+::flashcards
 
 ## What's Next
 

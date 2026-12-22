@@ -5,6 +5,11 @@ description: "Why outlet power reverses 60 times a second, how a generator makes
 heading: "AC vs DC"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/ac_dc.apkg
+  cards: 13
+  blurb: "Direct and alternating current, frequency and period, the generator's sine wave, why the grid is AC, and RMS: why a 120 V outlet peaks near 170 V."
+  detail: "10 concept cards and 3 practice problems. They join your *Flux & Filament* deck under *Electronics*, in *Circuit Foundations*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/ac_dc.md by tools/convert.py. -->
@@ -202,6 +207,8 @@ $$I_{\text{RMS}} = 60 / 120 = 0.5\ \text{A}$$. Peak: $$0.5 \times 1.414 \approx 
 - **In phase in a resistor**
   Voltage and current peak and cross zero together; Ohm's Law works moment by moment.
 :::
+
+::flashcards
 
 ## What's Next
 

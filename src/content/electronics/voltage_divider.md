@@ -5,6 +5,11 @@ description: "How two resistors split a voltage, why the output collapses under 
 heading: "Voltage Dividers"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/voltage_divider.apkg
+  cards: 12
+  blurb: "Vout = Vin × R2 ÷ (R1 + R2), choosing values, why a load drags the output down, the Thévenin equivalent and the 10× rule, and why dividers are for signals, not power."
+  detail: "9 concept cards and 3 practice problems. They join your *Flux & Filament* deck under *Electronics*, in *Circuit Foundations*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/voltage_divider.md by tools/convert.py. -->
@@ -327,6 +332,8 @@ The board looks like a load of about 100 Ω, so the divider's output resistance 
 - **The top resistor is a safety part**
   Lose it and the full input voltage reaches whatever is on the output.
 :::
+
+::flashcards
 
 ## What's Next
 

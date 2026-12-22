@@ -5,6 +5,11 @@ description: "Two wiring patterns underlie most circuits. Learn how series and p
 heading: "Series and Parallel Circuits"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/series_and_parallel.apkg
+  cards: 13
+  blurb: "One path or several: what current, voltage and resistance do in series and in parallel, the shortcuts, reducing a network from the inside out, and sharing power ratings."
+  detail: "9 concept cards and 4 practice problems. They join your *Flux & Filament* deck under *Electronics*, in *Circuit Foundations*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/series_and_parallel.md by tools/convert.py. -->
@@ -394,6 +399,8 @@ You need a 50 Ω resistor that can dissipate 5 W, and you have 200 Ω, 2 W resis
 - **Every resistor has its own rating**
   Identical resistors share heat equally. Unequal ones don't: in series the largest runs hottest, in parallel the smallest. Check each against its rating.
 :::
+
+::flashcards
 
 ## What's Next
 

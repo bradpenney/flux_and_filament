@@ -5,6 +5,11 @@ description: "How an inductor stores energy in a magnetic field and resists chan
 heading: "Inductors"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/inductors.apkg
+  cards: 15
+  blurb: "Self-induction and back-EMF, the henry, the L/R time constant and energy ½LI², why stopping a current bites (flyback diodes, ignition coils), AC, cores and saturation."
+  detail: "11 concept cards and 4 practice problems. They join your *Flux & Filament* deck under *Electronics*, in *Circuit Foundations*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/inductors.md by tools/convert.py. -->
@@ -269,6 +274,8 @@ An **inductor** (a choke or a ferrite bead). It passes DC with only its winding 
 - **Rises with frequency**
   Passes DC, resists AC more as the frequency rises: a choke. With a capacitor, a tuned circuit.
 :::
+
+::flashcards
 
 ## What's Next
 
