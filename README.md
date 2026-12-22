@@ -5,8 +5,9 @@ Atlantic maker's bench. Built with Astro, for fluxandfilament.io.
 
 The Electronics, Radio and CNC sections were merged on 2026-12-22 from
 exploring_electronics, exploring_radio and exploring_cnc. Their pages were
-converted once, and `src/content/` is now the source: edit the pages here. The
-running task list is `WORKLOG.md`.
+converted once, and `src/content/` is now the source: edit the pages here.
+The old `<section>.bradpenney.io` addresses 301 to their pages here through
+Cloudflare redirect rules in the bradpenney.io zone.
 
 ## Commands
 
