@@ -8,6 +8,7 @@ Whatever serves the redirects reads that file; this tool writes and checks it.
 
     python3 tools/redirects.py --refresh   # re-read the old sites' live sitemaps, rewrite the file
     python3 tools/redirects.py --check     # fail unless every target is a page in dist/ (run after a build)
+    python3 tools/redirects.py --live      # every old address answers 301 to its target, which answers 200 (network)
 
 --refresh only works while the old sites are still up; once they redirect,
 the file is the record. An old page whose slug didn't carry over goes in
@@ -19,6 +20,7 @@ import argparse
 import json
 import re
 import sys
+import urllib.error
 import urllib.request
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -66,12 +68,51 @@ def refresh() -> dict:
     return out
 
 
+class NoFollow(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *a, **k):
+        return None  # report the redirect itself, don't follow it
+
+
+def status(url: str) -> tuple[int, str]:
+    """A HEAD request's status and Location, without following a redirect."""
+    opener = urllib.request.build_opener(NoFollow)
+    req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": UA})
+    try:
+        with opener.open(req, timeout=30) as r:
+            return r.status, r.headers.get("Location", "")
+    except urllib.error.HTTPError as e:
+        return e.code, e.headers.get("Location", "")
+
+
+def live(data: dict) -> int:
+    """Each old page must 301 to exactly its target, and the target must answer 200."""
+    site = "https://fluxandfilament.io"
+    bad, n = [], 0
+    for host, v in data.items():
+        for old, new in v["pages"].items():
+            n += 1
+            code, loc = status(f"https://{host}{old}")
+            if code != 301 or loc != site + new:
+                bad.append(f"{host}{old}: {code} {loc or '(no Location)'}, want 301 {site + new}")
+                continue
+            code, _ = status(site + new)
+            if code != 200:
+                bad.append(f"{site + new}: {code}, want 200")
+    for b in bad:
+        print(f"bad: {b}")
+    print(f"live: {n - len(bad)} of {n} old addresses redirect to a working page")
+    return 1 if bad else 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     g = ap.add_mutually_exclusive_group(required=True)
     g.add_argument("--refresh", action="store_true", help="re-read the old sitemaps and rewrite the file")
     g.add_argument("--check", action="store_true", help="fail unless every target is a built page")
+    g.add_argument("--live", action="store_true", help="request every old address and its target (network)")
     args = ap.parse_args()
+    if args.live:
+        return live(json.loads(OUT.read_text()))
     if args.refresh:
         data = refresh()
         OUT.write_text(json.dumps(data, indent=2) + "\n")
