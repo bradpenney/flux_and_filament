@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Keeping the station yours: take away the way to transmit. At home, a key-operated switch in the main power line: with the key out, the whole station is dead, supply, transceiver, amplifier and all. In the car, take the microphone with you: with no microphone, nobody can talk on the radio while the car is parked. Someone without a certificate may operate only with a qualified person present and supervising.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="15" y="15" width="870" height="390" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="48.0" font-size="16" fill="#846003" text-anchor="middle" font-weight="bold">Keeping the station yours: take away the way to transmit</text>
+<rect x="40" y="72" width="390" height="290" rx="10" fill="#f59e0b" fill-opacity="0.05" stroke="#f59e0b" stroke-width="2"/>
+<text x="235.0" y="98.0" font-size="14" fill="#8f5c06" text-anchor="middle" font-weight="bold">At home: a key-operated switch</text>
+<rect x="470" y="72" width="390" height="290" rx="10" fill="#4299e1" fill-opacity="0.05" stroke="#4299e1" stroke-width="2"/>
+<text x="665.0" y="98.0" font-size="14" fill="#1b68a8" text-anchor="middle" font-weight="bold">In the car: take the microphone</text>
+<ellipse cx="112.0" cy="255.0" rx="48.0" ry="5.0" fill="#000000" fill-opacity="0.4"/>
+<polygon points="70.0,190.0 140.0,190.0 154.0,181.0 84.0,181.0" fill="#9ba6b5" data-shade="1"/>
+<rect x="70.0" y="190.0" width="70.0" height="60.0" fill="#718096"/>
+<rect x="70.0" y="190.0" width="70.0" height="60.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="140.0,250.0 140.0,190.0 154.0,181.0 154.0,241.0" fill="#3e4652" data-shade="1"/>
+<text paint-order="stroke" stroke="#eceae5" stroke-width="5" stroke-linejoin="round" x="105.0" y="270.0" font-size="10" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">wall outlet</text>
+<line x1="150.0" y1="220.0" x2="188.0" y2="220.0" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<ellipse cx="238.0" cy="255.0" rx="50.0" ry="5.0" fill="#000000" fill-opacity="0.4"/>
+<polygon points="194.0,180.0 268.0,180.0 282.0,171.0 208.0,171.0" fill="#f8bb54" data-shade="1"/>
+<rect x="194.0" y="180.0" width="74.0" height="70.0" fill="#f59e0b"/>
+<rect x="194.0" y="180.0" width="74.0" height="70.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="268.0,250.0 268.0,180.0 282.0,171.0 282.0,241.0" fill="#865606" data-shade="1"/>
+<circle cx="231" cy="208" r="11" fill="#e6e3dd" stroke="#fbbf24" stroke-width="2"/>
+<rect x="229" y="200" width="4" height="12" rx="1" fill="#fbbf24"/>
+<text paint-order="stroke" stroke="#eceae5" stroke-width="5" stroke-linejoin="round" x="231.0" y="270.0" font-size="11" fill="#846003" text-anchor="middle" font-weight="bold">key switch</text>
+<line x1="278.0" y1="220.0" x2="316.0" y2="220.0" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<ellipse cx="372.4" cy="255.0" rx="56.4" ry="5.0" fill="#000000" fill-opacity="0.4"/>
+<polygon points="322.0,194.0 406.0,194.0 422.8,183.2 338.8,183.2" fill="#ebdec3" data-shade="1"/>
+<rect x="322.0" y="194.0" width="84.0" height="56.0" fill="#c1bcb3"/>
+<rect x="322.0" y="194.0" width="84.0" height="56.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="406.0,250.0 406.0,194.0 422.8,183.2 422.8,239.2" fill="#7c725d" data-shade="1"/>
+<text paint-order="stroke" stroke="#eceae5" stroke-width="5" stroke-linejoin="round" x="364.0" y="270.0" font-size="10" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">supply + radio</text>
+<text x="235.0" y="310.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">Key out: the whole station is dead,</text>
+<text x="235.0" y="328.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">supply, transceiver, amplifier and all.</text>
+<ellipse cx="605.5" cy="235.0" rx="91.5" ry="5.4" fill="#000000" fill-opacity="0.4"/>
+<polygon points="520.0,184.0 670.0,184.0 691.0,170.5 541.0,170.5" fill="#ebdec3" data-shade="1"/>
+<rect x="520.0" y="184.0" width="150.0" height="46.0" fill="#c1bcb3"/>
+<rect x="520.0" y="184.0" width="150.0" height="46.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="670.0,230.0 670.0,184.0 691.0,170.5 691.0,216.5" fill="#7c725d" data-shade="1"/>
+<text paint-order="stroke" stroke="#eceae5" stroke-width="5" stroke-linejoin="round" x="595.0" y="250.0" font-size="10" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">mobile transceiver</text>
+<path d="M680,205 C720,205 730,170 760,160" fill="none" stroke="#7d8d95" stroke-width="3" stroke-dasharray="5 5"/>
+<rect x="752" y="130" width="34" height="56" rx="12" fill="#4299e1" fill-opacity="0.85"/>
+<text paint-order="stroke" stroke="#eceae5" stroke-width="5" stroke-linejoin="round" x="769.0" y="204.0" font-size="11" fill="#1b68a8" text-anchor="middle" font-weight="bold">microphone,</text>
+<text paint-order="stroke" stroke="#eceae5" stroke-width="5" stroke-linejoin="round" x="769.0" y="220.0" font-size="11" fill="#1b68a8" text-anchor="middle" font-weight="bold">in your pocket</text>
+<text x="665.0" y="310.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">No microphone: nobody can talk</text>
+<text x="665.0" y="328.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">on it while the car is parked.</text>
+<text x="450.0" y="390.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">Someone without a certificate may operate only with a qualified person present and supervising.</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Two stations feeding the same mismatched antenna. With the tuner at the radio, only the short link from radio to tuner is matched; the whole feedline from tuner to antenna still runs at high SWR, with extra loss. With the tuner at the antenna's feed point, the whole feedline is matched and low-loss. The radio is happy either way; the feedline only benefits when the match is made at the antenna.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="15" y="15" width="870" height="370" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="48.0" font-size="16" fill="#846003" text-anchor="middle" font-weight="bold">A tuner fixes the match on its radio side only</text>
+<text x="60.0" y="100.0" font-size="14" fill="#846003" text-anchor="start" font-weight="bold">Tuner at the radio</text>
+<polygon points="60.0,128.0 150.0,128.0 171.0,114.5 81.0,114.5" fill="#ebdec3" data-shade="1"/>
+<rect x="60.0" y="128.0" width="90.0" height="40.0" fill="#c1bcb3"/>
+<rect x="60.0" y="128.0" width="90.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="150.0,168.0 150.0,128.0 171.0,114.5 171.0,154.5" fill="#7c725d" data-shade="1"/>
+<text x="105.0" y="146.0" font-size="12" fill="#1f2b31" text-anchor="middle" font-weight="bold">radio</text>
+<polygon points="230.0,128.0 300.0,128.0 321.0,114.5 251.0,114.5" fill="#bba1f0" data-shade="1"/>
+<rect x="230.0" y="128.0" width="70.0" height="40.0" fill="#9f7aea"/>
+<rect x="230.0" y="128.0" width="70.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="300.0,168.0 300.0,128.0 321.0,114.5 321.0,154.5" fill="#574380" data-shade="1"/>
+<text x="265.0" y="146.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">tuner</text>
+<line x1="170" y1="150" x2="224" y2="150" stroke="#48bb78" stroke-width="7"/>
+<line x1="320" y1="150" x2="740" y2="150" stroke="#fb4a4a" stroke-width="7"/>
+<line x1="790" y1="80" x2="790" y2="156" stroke="#73848d" stroke-width="4"/>
+<line x1="745" y1="150" x2="790" y2="150" stroke="#73848d" stroke-width="3"/>
+<text x="530.0" y="176.0" font-size="11" fill="#d00505" text-anchor="middle" font-weight="normal" font-style="italic">still mismatched: high SWR and extra loss</text>
+<text x="60.0" y="240.0" font-size="14" fill="#846003" text-anchor="start" font-weight="bold">Tuner at the antenna's feed point</text>
+<polygon points="60.0,268.0 150.0,268.0 171.0,254.5 81.0,254.5" fill="#ebdec3" data-shade="1"/>
+<rect x="60.0" y="268.0" width="90.0" height="40.0" fill="#c1bcb3"/>
+<rect x="60.0" y="268.0" width="90.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="150.0,308.0 150.0,268.0 171.0,254.5 171.0,294.5" fill="#7c725d" data-shade="1"/>
+<text x="105.0" y="286.0" font-size="12" fill="#1f2b31" text-anchor="middle" font-weight="bold">radio</text>
+<polygon points="640.0,268.0 710.0,268.0 731.0,254.5 661.0,254.5" fill="#bba1f0" data-shade="1"/>
+<rect x="640.0" y="268.0" width="70.0" height="40.0" fill="#9f7aea"/>
+<rect x="640.0" y="268.0" width="70.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="710.0,308.0 710.0,268.0 731.0,254.5 731.0,294.5" fill="#574380" data-shade="1"/>
+<text x="675.0" y="286.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">tuner</text>
+<line x1="170" y1="290" x2="634" y2="290" stroke="#48bb78" stroke-width="7"/>
+<line x1="730" y1="290" x2="740" y2="290" stroke="#fb4a4a" stroke-width="7"/>
+<line x1="790" y1="220" x2="790" y2="296" stroke="#73848d" stroke-width="4"/>
+<line x1="745" y1="290" x2="790" y2="290" stroke="#73848d" stroke-width="3"/>
+<text x="405.0" y="316.0" font-size="11" fill="#2a7348" text-anchor="middle" font-weight="normal" font-style="italic">matched, low loss</text>
+<text x="450.0" y="375.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">The radio is happy either way; the feedline only benefits when the match is made at the antenna.</text>
+</svg>

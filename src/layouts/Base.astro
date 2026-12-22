@@ -1,0 +1,83 @@
+---
+import '@fontsource-variable/literata/opsz.css';
+import '@fontsource-variable/literata/opsz-italic.css';
+import '@fontsource/ibm-plex-mono/400.css';
+import '@fontsource/ibm-plex-sans/400.css';
+import '@fontsource/ibm-plex-sans/500.css';
+import '@fontsource/ibm-plex-sans/600.css';
+import 'katex/dist/katex.min.css';
+import '../styles/global.css';
+import { SECTIONS } from '../data/sections';
+import mark from '../assets/mark.svg?raw';   // tools/logo.py: the compass rose with a nozzle at north
+
+interface Props { title: string; description: string; section?: keyof typeof SECTIONS }
+const { title, description, section } = Astro.props;
+const here = Astro.url.pathname;
+const colour = section ? SECTIONS[section].colour : undefined;
+// link preview: the section's image (tools/og.py) for any page under a section, else the home one
+const first = here.split('/')[1] as keyof typeof SECTIONS;
+const ogKey = first in SECTIONS ? first : 'home';
+const ogImage = new URL(`/og/${ogKey}.png`, Astro.site).href;
+const ogAlt = ogKey === 'home' ? 'Flux & Filament: a nautical chart of the mouth of the LaHave River, Nova Scotia' : `Flux & Filament, ${SECTIONS[ogKey].name}: a nautical chart of the section's islands`;
+const canonical = new URL(here, Astro.site).href;
+---
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content={here === '/' ? 'website' : 'article'} />
+    <meta property="og:site_name" content="Flux &amp; Filament" />
+    <meta property="og:title" content={title.replace(/ \| Flux & Filament$/, '')} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content="en_CA" />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={ogAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body style={colour ? `--section: ${colour}` : undefined}>
+    <a class="skip" href="#main">Skip to the page</a>
+    <header class="site-header">
+      <div class="graduation" aria-hidden="true"></div>
+      <div class="bar">
+        <a class="wordmark" href="/"><span class="mark-wrap" set:html={mark} /><span class="wm-text"><span class="wm-name">Flux &amp; Filament</span><span class="tagline">Soundings from an Atlantic-based maker’s bench</span></span></a>
+        <nav aria-label="Sections">
+          <ul>
+            {Object.entries(SECTIONS).map(([key, s]) => (
+              <li><a href={`/${key}/`} aria-current={here.startsWith(`/${key}/`) ? 'page' : undefined} style={`--mark: ${s.colour}`}>{s.name}</a></li>
+            ))}
+            <li><a href="/voyages/" aria-current={here.startsWith('/voyages/') ? 'page' : undefined}>Voyages</a></li>
+            <li><a href="/search/" aria-current={here === '/search/' ? 'page' : undefined}>Search</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <p class="print-only">Printed from {canonical.replace('https://', '')}</p>
+      <p>Flux &amp; Filament is written in Canadian English by Brad Penney, an Atlantic-based maker. His professional writing lives at <a href="https://bradpenney.io/">bradpenney.io</a>.</p>
+      <p><a href="/notices/">Notices to Mariners</a>: every article, newest first.</p>
+      <p class="credits">Chart data: coastline © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>; heights contain information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>.</p>
+    </footer>
+    <script is:inline>
+      // Print view: open every folded solution and answer for the printout, then fold them back
+      (() => {
+        let opened = [];
+        addEventListener('beforeprint', () => {
+          opened = [...document.querySelectorAll('main details:not([open])')];
+          for (const d of opened) d.open = true;
+        });
+        addEventListener('afterprint', () => { for (const d of opened) d.open = false; opened = []; });
+      })();
+    </script>
+</body>
+</html>

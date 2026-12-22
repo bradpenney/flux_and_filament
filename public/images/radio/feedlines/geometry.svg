@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Two cross-sections. Coax: characteristic impedance is set by the ratio of the dielectric's diameter, 2.95 millimetres, to the centre conductor's, 0.81 millimetres, and by the dielectric; for RG-58, 138 divided by the square root of 2.25, times the log of 2.95 over 0.81, is about 51.5 ohms, which is Belden's specification. Open wire: two 2 millimetre wires spaced 150 millimetres centre to centre give 276 times the log of 150, about 600 ohms; wider spacing or thinner wire gives higher impedance.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="15" y="15" width="425" height="390" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<rect x="460" y="15" width="425" height="390" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="227.0" y="50.0" font-size="15" fill="#846003" text-anchor="middle" font-weight="bold">Coax: ratio of diameters</text>
+<circle cx="227" cy="205" r="112" fill="#1a1a1a"/>
+<circle cx="227" cy="205" r="100" fill="#868686"/>
+<circle cx="227" cy="205" r="92" fill="#e8e8e8"/>
+<circle cx="227" cy="205" r="25" fill="#d08a4a"/>
+<line x1="135" y1="207" x2="319" y2="207" stroke="#4299e1" stroke-width="2.5"/>
+<text x="227.0" y="161.0" font-size="12" fill="#1a65a3" text-anchor="middle" font-weight="bold">D = 2.95 mm</text>
+<line x1="202" y1="239" x2="252" y2="239" stroke="#fb4a4a" stroke-width="2.5"/>
+<text x="227.0" y="257.0" font-size="12" fill="#cb0505" text-anchor="middle" font-weight="bold">d = 0.81 mm</text>
+<text x="227.0" y="345.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="bold">RG-58: (138 ÷ √2.25) × log(2.95 ÷ 0.81) ≈ 51.5 Ω</text>
+<text x="227.0" y="366.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">Belden specifies 51.5 ± 1.5 Ω</text>
+<text x="672.0" y="50.0" font-size="15" fill="#846003" text-anchor="middle" font-weight="bold">Open wire: spacing and diameter</text>
+<circle cx="582" cy="205" r="9" fill="#d08a4a"/>
+<circle cx="762" cy="205" r="9" fill="#d08a4a"/>
+<line x1="582" y1="165" x2="762" y2="165" stroke="#4299e1" stroke-width="2.5"/>
+<text x="672.0" y="155.0" font-size="12" fill="#1b68a8" text-anchor="middle" font-weight="bold">S = 150 mm (centre to centre)</text>
+<text x="762.0" y="237.0" font-size="12" fill="#d00505" text-anchor="middle" font-weight="bold">d = 2 mm</text>
+<text x="672.0" y="345.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="bold">276 × log(2 × 150 ÷ 2) ≈ 600 Ω</text>
+<text x="672.0" y="366.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">wider spacing or thinner wire: higher impedance</text>
+</svg>

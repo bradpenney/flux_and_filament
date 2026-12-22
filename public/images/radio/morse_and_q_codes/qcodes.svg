@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Fifteen codes from the Basic exam. Q-codes: QRL?, is the frequency in use; QRM, I'm being interfered with; QRN, I'm troubled by static; QRS, send more slowly; QRX, I will call you again; QRZ?, who is calling me; QSB, your signal is fading; QSY, change frequency; QTH, my location is. Abbreviations: CQ, calling any station; DE, from; K, any station please reply; R, all received; DX, distant station; 73, best regards. A Q-code with a question mark asks; without one, it states.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="15" y="15" width="870" height="470" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="48.0" font-size="16" fill="#846003" text-anchor="middle" font-weight="bold">Q-codes and abbreviations on the Basic exam</text>
+<polygon points="60.0,106.0 140.0,106.0 149.8,99.7 69.8,99.7" fill="#73c9c4" data-shade="1"/>
+<rect x="60.0" y="106.0" width="80.0" height="34.0" fill="#38b2ac"/>
+<rect x="60.0" y="106.0" width="80.0" height="34.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="140.0,140.0 140.0,106.0 149.8,99.7 149.8,133.7" fill="#1e615e" data-shade="1"/>
+<text x="100.0" y="122.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">QRL?</text>
+<text x="160.0" y="122.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">Is the frequency in use?</text>
+<polygon points="335.0,106.0 415.0,106.0 424.8,99.7 344.8,99.7" fill="#fca6a6" data-shade="1"/>
+<rect x="335.0" y="106.0" width="80.0" height="34.0" fill="#fc8181"/>
+<rect x="335.0" y="106.0" width="80.0" height="34.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="415.0,140.0 415.0,106.0 424.8,99.7 424.8,133.7" fill="#8a4646" data-shade="1"/>
+<text x="375.0" y="122.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">QRM</text>
+<text x="435.0" y="122.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">I'm being interfered with</text>
+<polygon points="610.0,106.0 690.0,106.0 699.8,99.7 619.8,99.7" fill="#fca6a6" data-shade="1"/>
+<rect x="610.0" y="106.0" width="80.0" height="34.0" fill="#fc8181"/>
+<rect x="610.0" y="106.0" width="80.0" height="34.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="690.0,140.0 690.0,106.0 699.8,99.7 699.8,133.7" fill="#8a4646" data-shade="1"/>
+<text x="650.0" y="122.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">QRN</text>
+<text x="710.0" y="122.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">I'm troubled by static</text>
+<polygon points="60.0,180.0 140.0,180.0 149.8,173.7 69.8,173.7" fill="#7ab7ea" data-shade="1"/>
+<rect x="60.0" y="180.0" width="80.0" height="34.0" fill="#4299e1"/>
+<rect x="60.0" y="180.0" width="80.0" height="34.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="140.0,214.0 140.0,180.0 149.8,173.7 149.8,207.7" fill="#24547b" data-shade="1"/>
+<text x="100.0" y="196.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">QRS</text>
+<text x="160.0" y="196.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">Send more slowly</text>
+<polygon points="335.0,180.0 415.0,180.0 424.8,173.7 344.8,173.7" fill="#7ab7ea" data-shade="1"/>
+<rect x="335.0" y="180.0" width="80.0" height="34.0" fill="#4299e1"/>
+<rect x="335.0" y="180.0" width="80.0" height="34.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="415.0,214.0 415.0,180.0 424.8,173.7 424.8,207.7" fill="#24547b" data-shade="1"/>
+<text x="375.0" y="196.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">QRX</text>
+<text x="435.0" y="196.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">I will call you again</text>
+<polygon points="610.0,180.0 690.0,180.0 699.8,173.7 619.8,173.7" fill="#73c9c4" data-shade="1"/>
+<rect x="610.0" y="180.0" width="80.0" height="34.0" fill="#38b2ac"/>
+<rect x="610.0" y="180.0" width="80.0" height="34.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="690.0,214.0 690.0,180.0 699.8,173.7 699.8,207.7" fill="#1e615e" data-shade="1"/>
+<text x="650.0" y="196.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">QRZ?</text>
+<text x="710.0" y="196.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">Who is calling me?</text>
+<polygon points="60.0,254.0 140.0,254.0 149.8,247.7 69.8,247.7" fill="#bba1f0" data-shade="1"/>
+<rect x="60.0" y="254.0" width="80.0" height="34.0" fill="#9f7aea"/>
+<rect x="60.0" y="254.0" width="80.0" height="34.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="140.0,288.0 140.0,254.0 149.8,247.7 149.8,281.7" fill="#574380" data-shade="1"/>
+<text x="100.0" y="270.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">QSB</text>
+<text x="160.0" y="270.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">Your signal is fading</text>
+<polygon points="335.0,254.0 415.0,254.0 424.8,247.7 344.8,247.7" fill="#bba1f0" data-shade="1"/>
+<rect x="335.0" y="254.0" width="80.0" height="34.0" fill="#9f7aea"/>
+<rect x="335.0" y="254.0" width="80.0" height="34.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="415.0,288.0 415.0,254.0 424.8,247.7 424.8,281.7" fill="#574380" data-shade="1"/>
+<text x="375.0" y="270.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">QSY</text>
+<text x="435.0" y="270.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">Change frequency</text>
+<polygon points="610.0,254.0 690.0,254.0 699.8,247.7 619.8,247.7" fill="#bba1f0" data-shade="1"/>
+<rect x="610.0" y="254.0" width="80.0" height="34.0" fill="#9f7aea"/>
+<rect x="610.0" y="254.0" width="80.0" height="34.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="690.0,288.0 690.0,254.0 699.8,247.7 699.8,281.7" fill="#574380" data-shade="1"/>
+<text x="650.0" y="270.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">QTH</text>
+<text x="710.0" y="270.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">My location is ...</text>
+<polygon points="60.0,328.0 140.0,328.0 149.8,321.7 69.8,321.7" fill="#f8bb54" data-shade="1"/>
+<rect x="60.0" y="328.0" width="80.0" height="34.0" fill="#f59e0b"/>
+<rect x="60.0" y="328.0" width="80.0" height="34.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="140.0,362.0 140.0,328.0 149.8,321.7 149.8,355.7" fill="#865606" data-shade="1"/>
+<text x="100.0" y="344.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">CQ</text>
+<text x="160.0" y="344.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">Calling any station</text>
+<polygon points="335.0,328.0 415.0,328.0 424.8,321.7 344.8,321.7" fill="#f8bb54" data-shade="1"/>
+<rect x="335.0" y="328.0" width="80.0" height="34.0" fill="#f59e0b"/>
+<rect x="335.0" y="328.0" width="80.0" height="34.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="415.0,362.0 415.0,328.0 424.8,321.7 424.8,355.7" fill="#865606" data-shade="1"/>
+<text x="375.0" y="344.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">DE</text>
+<text x="435.0" y="344.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">From</text>
+<polygon points="610.0,328.0 690.0,328.0 699.8,321.7 619.8,321.7" fill="#f8bb54" data-shade="1"/>
+<rect x="610.0" y="328.0" width="80.0" height="34.0" fill="#f59e0b"/>
+<rect x="610.0" y="328.0" width="80.0" height="34.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="690.0,362.0 690.0,328.0 699.8,321.7 699.8,355.7" fill="#865606" data-shade="1"/>
+<text x="650.0" y="344.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">K</text>
+<text x="710.0" y="344.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">Any station, please reply</text>
+<polygon points="60.0,402.0 140.0,402.0 149.8,395.7 69.8,395.7" fill="#7ecfa0" data-shade="1"/>
+<rect x="60.0" y="402.0" width="80.0" height="34.0" fill="#48bb78"/>
+<rect x="60.0" y="402.0" width="80.0" height="34.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="140.0,436.0 140.0,402.0 149.8,395.7 149.8,429.7" fill="#276642" data-shade="1"/>
+<text x="100.0" y="418.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">R</text>
+<text x="160.0" y="418.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">All received</text>
+<polygon points="335.0,402.0 415.0,402.0 424.8,395.7 344.8,395.7" fill="#7ecfa0" data-shade="1"/>
+<rect x="335.0" y="402.0" width="80.0" height="34.0" fill="#48bb78"/>
+<rect x="335.0" y="402.0" width="80.0" height="34.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="415.0,436.0 415.0,402.0 424.8,395.7 424.8,429.7" fill="#276642" data-shade="1"/>
+<text x="375.0" y="418.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">DX</text>
+<text x="435.0" y="418.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">Distant station</text>
+<polygon points="610.0,402.0 690.0,402.0 699.8,395.7 619.8,395.7" fill="#7ecfa0" data-shade="1"/>
+<rect x="610.0" y="402.0" width="80.0" height="34.0" fill="#48bb78"/>
+<rect x="610.0" y="402.0" width="80.0" height="34.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="690.0,436.0 690.0,402.0 699.8,395.7 699.8,429.7" fill="#276642" data-shade="1"/>
+<text x="650.0" y="418.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">73</text>
+<text x="710.0" y="418.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">Best regards</text>
+<text x="450.0" y="480.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">A Q-code with a question mark asks; without one, it states. QRS? = "Shall I send more slowly?"</text>
+</svg>

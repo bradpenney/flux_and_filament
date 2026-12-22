@@ -1,0 +1,13 @@
+// Cloudflare Workers static assets: the built site, served as files.
+// Cloudflare's Git integration runs `npm run build` and deploys dist/.
+// fluxandfilament.io is the canonical domain (astro.config.mjs `site`);
+// fluxandfilament.com and www. 301 to it with zone redirect rules.
+{
+  "name": "flux-and-filament",
+  "compatibility_date": "2026-12-22",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+    "html_handling": "force-trailing-slash"
+  }
+}

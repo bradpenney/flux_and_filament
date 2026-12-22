@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Search | Flux & Filament" description="Search every page of Flux & Filament.">
+  <div class="search-page">
+    <h1>Search</h1>
+    <form class="search-form" role="search" onsubmit="return false">
+      <label for="q">Search the pages</label>
+      <input id="q" type="search" autocomplete="off" placeholder="decibels, resistor, G-code" />
+    </form>
+    <p class="search-status" aria-live="polite"></p>
+    <ol class="search-results"></ol>
+  </div>
+  <script is:inline type="module">
+    const q = document.getElementById('q');
+    const status = document.querySelector('.search-status');
+    const list = document.querySelector('.search-results');
+    let pagefind;
+    try { pagefind = await import('/pagefind/pagefind.js'); }
+    catch { status.textContent = 'Search works on the built site; run npm run build, then npm run preview.'; }
+    let pending;
+    q.addEventListener('input', () => {
+      clearTimeout(pending);
+      pending = setTimeout(async () => {
+        list.replaceChildren();
+        const term = q.value.trim();
+        if (!pagefind || !term) { status.textContent = ''; return; }
+        const { results } = await pagefind.search(term);
+        status.textContent = results.length ? `${results.length} ${results.length === 1 ? 'page' : 'pages'} match “${term}”.` : `No page mentions “${term}”. Try a shorter word.`;
+        for (const r of results.slice(0, 20)) {
+          const d = await r.data();
+          const li = document.createElement('li');
+          const a = Object.assign(document.createElement('a'), { href: d.url, textContent: d.meta.title });
+          const p = document.createElement('p');
+          p.innerHTML = d.excerpt;
+          li.append(a, p);
+          list.append(li);
+        }
+      }, 150);
+    });
+  </script>
+</Base>

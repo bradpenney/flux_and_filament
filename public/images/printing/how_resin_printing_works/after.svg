@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Six steps after a resin print, from the Bean's manual: drip the resin back into the vat; wash in isopropyl alcohol, two minutes in a used bath and two in a clean one; dry; remove the part from the platform with the scraper; cure it for 30 minutes under a UV lamp or an hour in the sun, turning it every 15 minutes; cut off the supports. Gloves on until the part is cured.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="780" height="380" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="400.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">After the print: the part comes out sticky, and soft until it's cured</text>
+<rect x="60" y="90" width="200" height="96" rx="12" fill="#7855ac"/>
+<rect x="60" y="90" width="200" height="96" rx="12" fill="url(#gloss)" opacity="0.45"/>
+<text x="76.0" y="120.0" font-size="16" fill="#e6e6e6" text-anchor="start" font-weight="bold">1. drip</text>
+<text x="76.0" y="144.0" font-size="12" fill="#e6e6e6" text-anchor="start" font-weight="normal">tilt the platform; resin</text>
+<text x="76.0" y="161.0" font-size="12" fill="#e6e6e6" text-anchor="start" font-weight="normal">runs back into the vat</text>
+<line x1="262.0" y1="138.0" x2="296.0" y2="138.0" stroke="#f59e0b" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="300" y="90" width="200" height="96" rx="12" fill="#7855ac"/>
+<rect x="300" y="90" width="200" height="96" rx="12" fill="url(#gloss)" opacity="0.45"/>
+<text x="316.0" y="120.0" font-size="16" fill="#e6e6e6" text-anchor="start" font-weight="bold">2. wash</text>
+<text x="316.0" y="144.0" font-size="12" fill="#e6e6e6" text-anchor="start" font-weight="normal">isopropyl alcohol: 2 min in</text>
+<text x="316.0" y="161.0" font-size="12" fill="#e6e6e6" text-anchor="start" font-weight="normal">the used bath, 2 min in the</text>
+<text x="316.0" y="178.0" font-size="12" fill="#e6e6e6" text-anchor="start" font-weight="normal">clean</text>
+<line x1="502.0" y1="138.0" x2="536.0" y2="138.0" stroke="#f59e0b" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="540" y="90" width="200" height="96" rx="12" fill="#7855ac"/>
+<rect x="540" y="90" width="200" height="96" rx="12" fill="url(#gloss)" opacity="0.45"/>
+<text x="556.0" y="120.0" font-size="16" fill="#e6e6e6" text-anchor="start" font-weight="bold">3. dry</text>
+<text x="556.0" y="144.0" font-size="12" fill="#e6e6e6" text-anchor="start" font-weight="normal">leave it, or blow it dry</text>
+<rect x="60" y="230" width="200" height="96" rx="12" fill="#7855ac"/>
+<rect x="60" y="230" width="200" height="96" rx="12" fill="url(#gloss)" opacity="0.45"/>
+<text x="76.0" y="260.0" font-size="16" fill="#e6e6e6" text-anchor="start" font-weight="bold">4. remove</text>
+<text x="76.0" y="284.0" font-size="12" fill="#e6e6e6" text-anchor="start" font-weight="normal">lift it off the platform</text>
+<text x="76.0" y="301.0" font-size="12" fill="#e6e6e6" text-anchor="start" font-weight="normal">with the scraper, away from</text>
+<text x="76.0" y="318.0" font-size="12" fill="#e6e6e6" text-anchor="start" font-weight="normal">your fingers</text>
+<line x1="262.0" y1="278.0" x2="296.0" y2="278.0" stroke="#f59e0b" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="300" y="230" width="200" height="96" rx="12" fill="#359863"/>
+<rect x="300" y="230" width="200" height="96" rx="12" fill="url(#gloss)" opacity="0.45"/>
+<text x="316.0" y="260.0" font-size="16" fill="#e6e6e6" text-anchor="start" font-weight="bold">5. cure</text>
+<text x="316.0" y="284.0" font-size="12" fill="#e6e6e6" text-anchor="start" font-weight="normal">30 min under a UV lamp, or</text>
+<text x="316.0" y="301.0" font-size="12" fill="#e6e6e6" text-anchor="start" font-weight="normal">an hour of sun, turned</text>
+<text x="316.0" y="318.0" font-size="12" fill="#e6e6e6" text-anchor="start" font-weight="normal">every 15 min</text>
+<line x1="502.0" y1="278.0" x2="536.0" y2="278.0" stroke="#f59e0b" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="540" y="230" width="200" height="96" rx="12" fill="#465062"/>
+<rect x="540" y="230" width="200" height="96" rx="12" fill="url(#gloss)" opacity="0.45"/>
+<text x="556.0" y="260.0" font-size="16" fill="#e6e6e6" text-anchor="start" font-weight="bold">6. trim</text>
+<text x="556.0" y="284.0" font-size="12" fill="#e6e6e6" text-anchor="start" font-weight="normal">cut the supports off</text>
+<text x="400.0" y="372.0" font-size="12" fill="#d00505" text-anchor="middle" font-weight="normal">Gloves on until the part is cured: until then, it and everything that touched it carries liquid resin. Steps after Kudo3D's Bean manual.</text>
+</svg>

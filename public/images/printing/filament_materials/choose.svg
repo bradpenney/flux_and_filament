@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Choosing a plastic in two questions: if the part must flex, print TPU; otherwise, if it will get hotter than about 50 °C, print PETG; otherwise print PLA.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="780" height="380" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<rect x="50.0" y="50" width="300" height="60" rx="12" fill="#d7d4cc"/>
+<rect x="50.0" y="50" width="300" height="60" rx="12" fill="url(#gloss)" opacity="0.5"/>
+<text x="200.0" y="76.0" font-size="15" fill="#515c62" text-anchor="middle" font-weight="bold">Does the part need to flex?</text>
+<text x="200.0" y="96.0" font-size="13" fill="#515c62" text-anchor="middle" font-weight="normal">a strap, a bumper, a phone case</text>
+<rect x="50.0" y="190" width="300" height="60" rx="12" fill="#d7d4cc"/>
+<rect x="50.0" y="190" width="300" height="60" rx="12" fill="url(#gloss)" opacity="0.5"/>
+<text x="200.0" y="216.0" font-size="15" fill="#515c62" text-anchor="middle" font-weight="bold">Will it get hotter than about 50 °C?</text>
+<text x="200.0" y="236.0" font-size="13" fill="#515c62" text-anchor="middle" font-weight="normal">a car, a motor, a sunny window</text>
+<rect x="530.0" y="50" width="220" height="60" rx="12" fill="#bf387e"/>
+<rect x="530.0" y="50" width="220" height="60" rx="12" fill="url(#gloss)" opacity="0.5"/>
+<text x="640.0" y="76.0" font-size="15" fill="#e6e6e6" text-anchor="middle" font-weight="bold">TPU</text>
+<text x="640.0" y="96.0" font-size="13" fill="#e6e6e6" text-anchor="middle" font-weight="normal">flexible, tough</text>
+<rect x="530.0" y="190" width="220" height="60" rx="12" fill="#2c75b9"/>
+<rect x="530.0" y="190" width="220" height="60" rx="12" fill="url(#gloss)" opacity="0.5"/>
+<text x="640.0" y="216.0" font-size="15" fill="#e6e6e6" text-anchor="middle" font-weight="bold">PETG</text>
+<text x="640.0" y="236.0" font-size="13" fill="#e6e6e6" text-anchor="middle" font-weight="normal">softens near 62 °C</text>
+<rect x="90.0" y="320" width="220" height="60" rx="12" fill="#32905e"/>
+<rect x="90.0" y="320" width="220" height="60" rx="12" fill="url(#gloss)" opacity="0.5"/>
+<text x="200.0" y="346.0" font-size="15" fill="#e6e6e6" text-anchor="middle" font-weight="bold">PLA</text>
+<text x="200.0" y="366.0" font-size="13" fill="#e6e6e6" text-anchor="middle" font-weight="normal">stiffest, easiest</text>
+<line x1="350.0" y1="80.0" x2="526.0" y2="80.0" stroke="#f59e0b" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="438.0" y="70.0" font-size="14" fill="#8f5c06" text-anchor="middle" font-weight="bold">yes</text>
+<line x1="200.0" y1="112.0" x2="200.0" y2="186.0" stroke="#f59e0b" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="214.0" y="154.0" font-size="14" fill="#8f5c06" text-anchor="start" font-weight="bold">no</text>
+<line x1="350.0" y1="220.0" x2="526.0" y2="220.0" stroke="#f59e0b" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="438.0" y="210.0" font-size="14" fill="#8f5c06" text-anchor="middle" font-weight="bold">yes</text>
+<line x1="200.0" y1="252.0" x2="200.0" y2="316.0" stroke="#f59e0b" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="214.0" y="290.0" font-size="14" fill="#8f5c06" text-anchor="start" font-weight="bold">no</text>
+</svg>

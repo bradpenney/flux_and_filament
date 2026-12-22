@@ -1,0 +1,587 @@
+/* Flux & Filament: the bench drawn as a nautical chart.
+   Chart white paper, chart ink, depth-blue contours, chart magenta for links
+   and radio (charts mark radio beacons in magenta), buoy red and green.
+   The neat line's graduated bar is the one recurring device. */
+
+:root {
+  --paper: #e4e0d9;      /* chart paper: a warm grey (Brad's pick over white, 2026-12-22) */
+  --shoal: #cfdadb;      /* shallow-water tint */
+  --land: #eadcae;       /* land buff */
+  --ink: #1f2b31;        /* chart ink */
+  --ink-soft: #505c62;
+  --depth: #31687f;      /* contour blue; 4.7:1 on the page, as text needs */
+  --rule: #c5c1b8;
+  --magenta: #a3166a;
+  --buoy-red: #b8322a;
+  --buoy-green: #2c7a4b;
+  --section: var(--magenta);
+  --brown: #9a7446;      /* height contours */
+  --tint1: #e1d19c; --tint2: #d8c48a; --tint3: #cfb679; --tint4: #c4a768;  /* land above 20, 40, 60, 80 m */
+  --land-hover: #e3d08c;
+  --wash: #d9d5cd;       /* a card or row under the pointer */
+  --code-bg: #d8d4cc;
+  --field: #efece7;         /* a text box */
+  --on-mark: #fff;       /* numerals on a buoy */
+  --mark-magenta: #a3166a; --mark-red: #b8322a; --mark-blue: #3a7690;  /* the chart's filled marks */
+  --callout: #d9dcd8; --callout-warning: #e9dfc6; --callout-danger: #e7d5cf; --callout-tip: #d5ddd3;
+  --amber: #b7791f;
+
+  --serif: 'Literata Variable', Literata, Georgia, serif;
+  --mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --sans: 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif;
+
+  /* a modular scale on 18px, ratio 1.2 (minor third) */
+  --s-1: 0.833rem;
+  --s0: 1rem;
+  --s1: 1.2rem;
+  --s2: 1.44rem;
+  --s3: 1.728rem;
+  --s4: 2.488rem;
+  --s5: 3.2rem;
+
+  --measure: 66ch;
+  color-scheme: light;
+}
+
+
+/* The generators draw in this palette's colours directly (tools/bay.py), so the charts need no repainting. */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  font-size: 112.5%; /* 18px */
+  background: var(--paper);
+  color: var(--ink);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--serif);
+  font-optical-sizing: auto;
+  line-height: 1.62;
+  font-variant-numeric: lining-nums;
+  text-rendering: optimizeLegibility;
+}
+
+a { color: var(--magenta); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--magenta); outline-offset: 3px; border-radius: 1px; }
+
+.skip { position: absolute; left: -999px; top: 0; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--paper); padding: 0.4rem 0.8rem; z-index: 10; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---------- header: the neat line's graduated bar, then the wordmark ---------- */
+
+.graduation {
+  height: 7px;
+  background: repeating-linear-gradient(90deg, var(--ink) 0 40px, var(--paper) 40px 80px);
+  border-bottom: 1px solid var(--ink);
+}
+
+.bar {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.9rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  flex-wrap: wrap;
+}
+
+.wordmark {
+  font-size: var(--s2);
+  font-style: italic;
+  font-weight: 500;
+  color: var(--ink);
+  text-decoration: none;
+  letter-spacing: -0.01em;
+  display: inline-flex;
+  align-items: center;
+  column-gap: 0.45rem;
+  flex-wrap: nowrap;
+}
+/* the compass rose, from tools/logo.py; sized to the wordmark's capitals */
+.wordmark .mark-wrap { display: inline-flex; }
+.wordmark .mark { width: 1.9em; height: 1.9em; }
+.wordmark .wm-text { display: flex; flex-direction: column; line-height: 1.1; }
+/* the subtitle: the cartouche's line, small, beside the name */
+.wordmark .tagline { font-family: var(--sans); font-style: normal; font-weight: 400; font-size: var(--s-1); color: var(--ink-soft); letter-spacing: 0; margin-top: 0.2rem; }
+
+.bar ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.3rem 1.5rem; margin: 0; padding: 0; }
+.bar nav a { color: var(--ink); text-decoration: none; font-size: var(--s0); padding-bottom: 3px; border-bottom: 3px solid transparent; }
+.bar nav a:hover { border-bottom-color: var(--rule); }
+.bar nav a[aria-current='page'] { border-bottom-color: var(--mark, var(--ink)); }
+
+main { display: block; }
+
+.site-footer {
+  max-width: 1200px;
+  margin: 5rem auto 0;
+  padding: 1.25rem 1.5rem 2.5rem;
+  border-top: 1px solid var(--rule);
+  font-size: var(--s-1);
+  color: var(--ink-soft);
+}
+
+/* ---------- home ---------- */
+
+.home { max-width: 1200px; margin: 0 auto; padding: 0.5rem 1.5rem 0; }
+.chart-wrap { margin: 0.5rem 0 0; }
+.chart { display: block; width: 100%; height: auto; font-family: var(--serif); }
+.chart.tall { display: none; }  /* shown instead of the wide chart on a phone */
+.chart .buoy-n.big { font-size: 20px; }
+.chart .sounding { font-size: 13px; font-style: italic; fill: var(--depth); }
+.chart .grad { font-size: 11px; fill: var(--ink); font-variant-numeric: tabular-nums; }
+.chart .grad.big { font-size: 17px; }   /* phone charts: drawn 640 wide, shown about 360 */
+.chart .isle-name { font-size: 24px; font-style: italic; fill: var(--ink); }
+.chart .halo { stroke: var(--paper); stroke-width: 5px; stroke-linejoin: round; }
+.chart .c-title { font-size: 34px; font-style: italic; font-weight: 500; fill: var(--ink); }
+.chart .c-sub { font-size: 14px; fill: var(--ink); }
+.chart .c-note { font-size: 12px; font-style: italic; fill: var(--depth); }
+.chart .c-credit { font-size: 10.5px; fill: var(--ink-soft); }
+.chart .isle .land path { transition: fill 160ms ease; }
+.chart .isle:hover .land path, .chart .isle:focus-visible .land path { fill: var(--land-hover); }
+.chart .isle:focus-visible { outline: none; }
+.chart .isle:focus-visible .isle-name { text-decoration: underline; }
+
+/* ---------- home: the chart across the whole width, then a legend of the sections ---------- */
+.home { max-width: none; padding: 0; }
+.home .chart-wrap { margin: 0; border-bottom: 2px solid var(--ink); }
+.home-body { max-width: 1240px; margin: 0 auto; padding: 0 2rem; }
+.home-intro { max-width: 34ch; font-size: clamp(1.35rem, 1rem + 1.2vw, 2rem); line-height: 1.35; margin: 3rem 0 0; }
+/* a title with a rule running out to the margin, as a chart sets its headings */
+.rule-title { font-style: italic; font-weight: 500; font-size: clamp(2rem, 1.4rem + 2vw, 3rem); line-height: 1.1; margin: 4rem 0 1.5rem; display: flex; align-items: center; gap: 1.2rem; }
+.rule-title::after { content: ''; flex: 1; border-top: 1px solid var(--ink); }
+.legend { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+.legend-entry { display: flex; flex-direction: column; }
+.legend-thumb { display: block; aspect-ratio: 4 / 3; border: 1.5px solid var(--ink); outline: 1px solid var(--ink); outline-offset: 4px; margin: 4px 4px 1.2rem; overflow: hidden; }
+.legend-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; transition: filter 160ms ease; }
+.legend-entry:hover .legend-thumb img { filter: saturate(1.25) contrast(1.05); }
+.legend-entry h3 { font-style: italic; font-weight: 500; font-size: clamp(1.7rem, 1.3rem + 1vw, 2.2rem); line-height: 1.1; margin: 0 0 0.5rem; }
+.legend-entry h3 a { color: var(--ink); text-decoration: none; background: linear-gradient(var(--mark), var(--mark)) 0 100% / 100% 4px no-repeat; padding-bottom: 2px; }
+.legend-entry h3 a:hover { color: var(--magenta); }
+.legend-text { margin: 0 0 0.8rem; color: var(--ink-soft); }
+.legend-meta { margin: auto 0 0; font-family: var(--sans); font-size: var(--s-1); color: var(--ink-soft); }
+.home-voyages .voyages-intro { font-size: var(--s1); margin: -0.6rem 0 1.4rem; color: var(--ink-soft); }
+.voyage-row { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; }
+.voyage-row li { border-left: 3px dashed var(--ink); padding: 0.2rem 0 0.2rem 1.2rem; }
+.voyage-row p { margin: 0.4rem 0 0; }
+.voyage-name { font-size: clamp(1.5rem, 1.2rem + 0.8vw, 1.9rem); font-style: italic; }
+@media (max-width: 1000px) { .legend { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 700px) { .voyage-row { grid-template-columns: 1fr; } }
+@media (max-width: 560px) {
+  .home-body { padding: 0 1rem; }
+  .legend { grid-template-columns: 1fr; gap: 1.6rem; }
+  .legend-entry { display: grid; grid-template-columns: 96px 1fr; column-gap: 1rem; align-items: start; }
+  .legend-thumb { grid-row: 1 / span 3; aspect-ratio: 1; margin: 4px 0 0 4px; }
+  .legend-entry h3 { font-size: 1.6rem; }
+}
+/* the one moment of motion: the voyage line draws itself onto the home chart */
+@keyframes voyage-draw { from { stroke-dasharray: 0 2000; } to { stroke-dasharray: 9 5; } }
+@media (prefers-reduced-motion: no-preference) {
+  .home .chart .voyage path[id] { animation: voyage-draw 2.4s ease-out 0.4s both; }
+}
+
+
+
+/* ---------- section pages ---------- */
+
+.section-page { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.5rem 0; }
+.section-page h1 { font-size: var(--s5); font-style: italic; font-weight: 500; line-height: 1.05; margin: 0 0 1rem; border-bottom: 5px solid var(--section); padding-bottom: 0.6rem; display: inline-block; }
+.lede { font-size: var(--s1); }
+.page-list { list-style: none; padding: 0; margin: 2rem 0; }
+.page-list li { padding: 1rem 0; border-bottom: 1px solid var(--rule); }
+.page-list a { font-size: var(--s2); }
+.page-list p { margin: 0.3rem 0 0; color: var(--ink-soft); }
+
+/* ---------- article: section nav | prose | on this page ---------- */
+
+.article-grid {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 2.2rem 1.5rem 0;
+  display: grid;
+  grid-template-columns: 14.5rem minmax(0, var(--measure)) 13rem;
+  justify-content: center;
+  gap: 0 3.2rem;
+}
+.article { min-width: 0; }
+.article-nav { position: sticky; top: 1.2rem; align-self: start; max-height: calc(100vh - 2.4rem); overflow-y: auto; padding-bottom: 2rem; }
+
+.trail { margin: 0 0 0.6rem; display: flex; flex-wrap: wrap; gap: 0.3rem 0.6rem; align-items: baseline; font-size: var(--s-1); color: var(--ink-soft); }
+.trail a { color: var(--ink); text-decoration: none; }
+.trail > a:first-child { font-style: italic; font-size: var(--s1); border-bottom: 3px solid var(--section); }
+.trail a:hover { color: var(--magenta); }
+.trail .pos { font-variant-numeric: tabular-nums; }
+.trail .pos, .trail .level { padding-left: 0.6rem; border-left: 1px solid var(--rule); }
+
+.article h1 {
+  font-size: clamp(1.9rem, 1.2rem + 3vw, 3.6rem);
+  line-height: 1.02;
+  hyphens: auto;          /* "Electromagnetism" is wider than a 360 px phone at this size */
+  overflow-wrap: break-word;
+  font-weight: 560;
+  letter-spacing: -0.018em;
+  margin: 0 0 1.2rem;
+  text-wrap: balance;
+}
+
+/* where this page sits on a voyage: drawn as the chart draws a route */
+/* the voyage this page is a port of call on: one quiet item in the trail, and its neighbours above the pager */
+.trail .voyage-note { flex-basis: 100%; }
+.trail .voyage-note a, .trail .voyage-note a:first-child { font-family: var(--sans); font-style: normal; font-size: inherit; color: var(--ink-soft); text-decoration: underline dotted; border: 0; }
+.voyage-pager { font-size: var(--s-1); color: var(--ink-soft); margin: 2.5rem 0 0; padding: 0.15rem 0 0.15rem 1rem; border-left: 2px dashed var(--ink); }
+
+.contents { position: sticky; top: 1.2rem; align-self: start; font-size: var(--s-1); padding-top: 0.3rem; }
+.contents-title { font-weight: 600; margin: 0 0 0.5rem; }
+.contents ol { list-style: none; margin: 0; padding: 0 0 0 0.9rem; border-left: 1px solid var(--rule); }
+.contents li { margin: 0.35rem 0; line-height: 1.35; }
+.contents a { color: var(--ink-soft); text-decoration: none; }
+.contents a:hover { color: var(--magenta); }
+.contents-deck { margin-top: 1.4rem; }
+
+/* section nav */
+.section-nav { font-size: var(--s-1); line-height: 1.35; }
+.nav-section { margin: 0 0 0.3rem; }
+.nav-section a { font-size: var(--s2); font-style: italic; color: var(--ink); text-decoration: none; border-bottom: 3px solid var(--section); }
+.nav-start { margin: 0.9rem 0 0.6rem; }
+.nav-start a { font-weight: 600; }
+.section-nav details { border-top: 1px solid var(--rule); }
+.section-nav summary { cursor: pointer; padding: 0.55rem 0; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 0.5rem; }
+.section-nav summary::-webkit-details-marker { display: none; }
+.section-nav summary::after { content: '+'; font-family: var(--mono); color: var(--depth); }
+.section-nav details[open] summary::after { content: '−'; }
+.section-nav ol, .section-nav ul { margin: 0 0 0.7rem; padding: 0 0 0 1.5rem; }
+.section-nav ul { list-style: none; padding-left: 0; }
+.section-nav li { margin: 0.3rem 0; }
+.section-nav li::marker { color: var(--depth); font-variant-numeric: tabular-nums; font-size: 0.9em; }
+.section-nav .nav-overview { margin: 0 0 0.35rem; }
+.section-nav a { color: var(--ink); text-decoration: none; }
+.section-nav a:hover { color: var(--magenta); }
+.section-nav a[aria-current='page'] { color: var(--section); font-weight: 600; }
+.nav-shelf summary { color: var(--ink-soft); }
+
+.nav-fold { display: none; }
+
+/* reading order */
+.pager { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 3.5rem 0 0; padding-top: 1.2rem; border-top: 2px solid var(--ink); }
+.pager a { display: flex; flex-direction: column; gap: 0.15rem; text-decoration: none; color: var(--ink); padding: 0.2rem 0; }
+.pager-next { grid-column: 2; text-align: right; align-items: flex-end; }
+.pager-label { font-size: var(--s-1); color: var(--ink-soft); }
+.pager-title { font-size: var(--s1); color: var(--magenta); }
+.pager a:hover .pager-title { text-decoration: underline; }
+
+/* prose rhythm */
+.prose > * { margin-top: 0; margin-bottom: 1.1rem; }
+.prose h2 { font-size: var(--s3); line-height: 1.2; font-weight: 560; margin: 3.2rem 0 1rem; letter-spacing: -0.01em; text-wrap: balance; }
+.prose h3 { font-size: var(--s1); font-weight: 600; margin: 2.2rem 0 0.6rem; }
+.prose ul, .prose ol { padding-left: 1.3rem; }
+.prose li { margin: 0.4rem 0; }
+.prose li::marker { color: var(--depth); }
+.prose strong { font-weight: 640; }
+.prose code { font-family: var(--mono); font-size: 0.86em; background: var(--code-bg); padding: 0.08em 0.3em; border-radius: 2px; }
+.prose .katex-display { margin: 1.6rem 0; overflow-x: auto; overflow-y: hidden; }
+.prose .expressive-code { margin: 1.4rem 0; }
+
+/* the note under the title: where this article sits, ruled in the section's colour */
+.about {
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+  border-left: 4px solid var(--section);
+  padding: 0.1rem 0 0.1rem 1rem;
+  margin: 0.25rem 0 2rem;
+}
+/* the article's first paragraph opens it, a size up */
+.article .prose > p:first-of-type { font-size: var(--s1); line-height: 1.55; }
+.about > :last-child { margin-bottom: 0; }
+
+/* figures: inset plates */
+.prose figure { margin: 2rem 0; }
+.prose figure img { display: block; width: 100%; height: auto; max-width: 100%; }
+.prose img { max-width: 100%; height: auto; }  /* a bare image too: no figure is ever wider than the column */
+.prose figure img[width] { width: auto; }
+.prose figcaption { font-size: var(--s-1); font-style: italic; color: var(--ink-soft); margin-top: 0.6rem; max-width: 52ch; }
+
+/* tables, set like a chart's tidal table */
+.prose table { width: 100%; border-collapse: collapse; font-size: var(--s-1); margin: 1.6rem 0; font-variant-numeric: tabular-nums; display: block; overflow-x: auto; }
+.prose th { text-align: left; font-weight: 600; border-bottom: 2px solid var(--ink); padding: 0.4rem 0.8rem 0.4rem 0; }
+.prose td { border-bottom: 1px solid var(--rule); padding: 0.45rem 0.8rem 0.45rem 0; vertical-align: top; }
+
+/* callouts */
+.callout { margin: 1.6rem 0; padding: 0.8rem 1.1rem; border-left: 4px solid var(--depth); background: var(--callout); }
+.callout > :last-child { margin-bottom: 0; }
+.callout-title, .callout > summary { font-weight: 600; margin: 0 0 0.4rem; }
+.callout-warning { border-left-color: var(--amber); background: var(--callout-warning); }
+.callout-danger { border-left-color: var(--buoy-red); background: var(--callout-danger); }
+.callout-danger .callout-title { color: var(--buoy-red); }
+.callout-tip { border-left-color: var(--buoy-green); background: var(--callout-tip); }
+
+details.callout > summary { cursor: pointer; margin: 0; list-style: none; display: flex; gap: 0.6rem; align-items: baseline; }
+details.callout > summary::-webkit-details-marker { display: none; }
+details.callout > summary::before { content: '+'; font-family: var(--mono); color: var(--depth); width: 1ch; }
+details.callout[open] > summary::before { content: '−'; }
+details.callout[open] > summary { margin-bottom: 0.6rem; }
+
+/* practice: questions sit in the water, their solutions on land */
+details.callout-question { margin: 0.55rem 0; background: transparent; border: 1px solid var(--rule); border-left: 4px solid var(--section); }
+details.callout-question details.callout { margin: 0.8rem 0 0; background: var(--land); border-left-color: var(--ink); }
+
+/* quick recap: a key, not cards */
+.recap ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 0 2rem; }
+.recap li { margin: 0; padding: 0.8rem 0; border-top: 1px solid var(--ink); }
+.recap li > strong:first-child { display: block; font-style: italic; font-weight: 600; color: var(--section); margin-bottom: 0.2rem; }
+
+/* flashcards */
+.deck { border: 1px solid var(--ink); outline: 1px solid var(--ink); outline-offset: 3px; padding: 1rem 1.2rem; margin: 0 4px 1.2rem; }
+.deck p { margin: 0 0 0.7rem; }
+.deck p:last-child { margin-bottom: 0; }
+.deck-add { display: inline-block; background: var(--ink); color: var(--paper); text-decoration: none; padding: 0.45rem 1rem; border-radius: 2px; font-weight: 500; }
+.deck-add:hover { background: var(--magenta); }
+.deck-detail { font-size: var(--s-1); color: var(--ink-soft); }
+
+/* calculators */
+.calc { margin: 2rem 0; padding: 1.1rem 1.2rem 1.2rem; background: var(--shoal); border-top: 4px solid var(--section); }
+.calc-title { font-weight: 600; font-size: var(--s1); margin: 0 0 0.3rem; }
+.calc-help { font-size: var(--s-1); margin: 0 0 1rem; color: var(--ink-soft); }
+.calc input { font: inherit; font-variant-numeric: tabular-nums; color: var(--ink); background: var(--paper); border: 1px solid var(--depth); border-radius: 2px; padding: 0.25rem 0.5rem; }
+.calc input[type='number'] { width: 6.5rem; text-align: right; }
+.calc-row { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.7rem; flex-wrap: wrap; }
+.calc-row label, .calc-row .calc-label { min-width: 13rem; }
+.calc-row[hidden] { display: none; }
+.calc-unit { color: var(--ink-soft); }
+.calc-stages { margin: 0; padding-left: 1.4rem; }
+.calc-stages li { display: flex; align-items: center; gap: 0.6rem; margin: 0 0 0.5rem; flex-wrap: wrap; }
+.calc-stages .stage-name { width: 9rem; }
+.calc button { font: inherit; font-size: var(--s-1); color: var(--ink); background: transparent; border: 1px solid var(--ink); border-radius: 2px; padding: 0.2rem 0.7rem; cursor: pointer; }
+.calc button:hover { background: var(--paper); }
+.calc-remove { border-color: transparent !important; color: var(--ink-soft) !important; text-decoration: underline; }
+.calc-out { display: grid; gap: 0.2rem; margin: 0.8rem 0 0; padding-top: 0.8rem; border-top: 1px solid var(--depth); font-variant-numeric: tabular-nums; }
+.calc-result { font-size: var(--s2); }
+.calc-note { font-size: var(--s-1); color: var(--ink-soft); }
+
+/* ---------- search ---------- */
+
+.search-page { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.5rem 0; }
+.search-page h1 { font-size: var(--s4); font-style: italic; font-weight: 500; margin: 0 0 1rem; }
+.search-form label { display: block; margin-bottom: 0.4rem; }
+.search-form input { width: 100%; font: inherit; font-size: var(--s1); padding: 0.5rem 0.7rem; border: 1px solid var(--ink); border-radius: 2px; background: var(--field); color: var(--ink); }
+.search-status { color: var(--ink-soft); font-style: italic; }
+.search-results { list-style: none; padding: 0; }
+.search-results li { padding: 0.9rem 0; border-bottom: 1px solid var(--rule); }
+.search-results a { font-size: var(--s1); }
+.search-results p { margin: 0.3rem 0 0; font-size: var(--s-1); }
+.search-results mark { background: var(--land); color: inherit; }
+
+/* ---------- small screens ---------- */
+
+@media (max-width: 1240px) {
+  .article-grid { grid-template-columns: 14rem minmax(0, var(--measure)); gap: 0 2.5rem; }
+  .contents { display: none; }
+}
+@media (max-width: 900px) {
+  .article-grid { grid-template-columns: minmax(0, var(--measure)); }
+  .article-nav { display: none; }
+  .nav-fold { display: block; margin: 0 0 1.4rem; border: 1px solid var(--rule); padding: 0 0.9rem; }
+  .nav-fold > summary { cursor: pointer; padding: 0.6rem 0; font-size: var(--s-1); font-weight: 600; }
+  .nav-fold .nav-section { display: none; }
+}
+@media (max-width: 560px) {
+  html { font-size: 106.25%; }
+  .bar { padding: 0.7rem 1rem; flex-direction: column; align-items: stretch; gap: 0.6rem; }
+  .wordmark .tagline { display: none; }
+  /* the sections on one line, scrolling sideways; the cut-off last one shows there's more */
+  .bar nav { overflow-x: auto; scrollbar-width: none; margin: 0 -1rem; padding: 0 1rem; min-width: 0; max-width: calc(100% + 2rem); }
+  .bar { min-width: 0; }
+  .bar ul { flex-wrap: nowrap; white-space: nowrap; gap: 1.2rem; }
+  .bar nav a { font-size: var(--s-1); }
+  .article-grid, .section-page, .search-page, .voyage-page { padding-left: 1rem; padding-right: 1rem; }
+  .calc-row label { min-width: 0; width: 100%; }
+  /* a phone gets each chart drawn for it, tall and narrow, instead of a wide one panning */
+  .chart-wrap > svg.chart:not(.tall), .map-wrap > svg.chart:not(.tall) { display: none; }
+  .chart-wrap > svg.chart.tall, .map-wrap > svg.chart.tall { display: block; width: 100%; max-width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* ---------- section pages: a topic map ---------- */
+
+.section-page { max-width: 72rem; }
+.section-head { max-width: 46rem; }
+.section-facts { font-size: var(--s-1); color: var(--ink-soft); }
+.section-ways { margin: 1.6rem 0 0; padding: 1rem 0 0.2rem 1rem; border-left: 2px dashed var(--ink); }
+.section-ways p { margin: 0 0 0.8rem; }
+.way { font-weight: 600; display: block; }
+.shelf { margin: 3.2rem 0 0; padding: 1.2rem 1.3rem; background: var(--land); }
+.shelf h2 { font-size: var(--s1); margin: 0 0 0.3rem; }
+.shelf h2 a { color: var(--ink); }
+.shelf > p { margin: 0 0 0.6rem; font-size: var(--s-1); color: var(--ink-soft); }
+.shelf ul { list-style: none; padding: 0; margin: 0; columns: 15rem; column-gap: 2rem; }
+.shelf li { margin: 0.25rem 0; break-inside: avoid; }
+
+/* ---------- voyages ---------- */
+
+.voyage-page { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.5rem 0; }
+.voyage-page h1 { font-size: var(--s5); font-style: italic; font-weight: 500; line-height: 1.05; margin: 0 0 1rem; }
+.leg { margin: 2.6rem 0 0; }
+.leg h2 { font-size: var(--s2); margin: 0 0 1rem; }
+.leg-in { font-style: italic; font-weight: 400; color: var(--mark); font-size: var(--s1); }
+.stops { list-style: none; margin: 0; padding: 0 0 0 2.6rem; position: relative; }
+.stops::before { content: ''; position: absolute; left: 0.95rem; top: 0.6rem; bottom: 0.6rem; border-left: 2px dashed var(--ink); }
+.stops li { position: relative; margin: 0 0 1rem; }
+.stops li::before { content: ''; position: absolute; left: -2.05rem; top: 0.42rem; width: 0.7rem; height: 0.7rem; border-radius: 50%; background: var(--paper); border: 2px solid var(--mark); }
+.stop-n { font-size: var(--s-1); color: var(--ink-soft); font-variant-numeric: tabular-nums; min-width: 1.6em; display: inline-block; }
+.stops p { margin: 0.1rem 0 0 1.9em; font-size: var(--s-1); color: var(--ink-soft); }
+.stops .stop-topic { font-style: italic; }
+.voyage-list { list-style: none; padding: 0; }
+.voyage-list li { padding: 1rem 0; border-bottom: 1px solid var(--rule); }
+.voyage-list a { font-size: var(--s2); }
+@media (max-width: 560px) {
+  .voyage-page { padding-left: 1rem; padding-right: 1rem; }
+  .voyage-page h1 { font-size: var(--s4); }
+}
+
+/* ---------- home: voyages and section outlines ---------- */
+
+.chart .voyage-label { font-size: 14px; font-style: italic; fill: var(--ink); }
+.chart .voyage:hover path[id], .chart .voyage:focus-visible path[id] { stroke: var(--magenta); }
+.chart .voyage:hover .voyage-label { fill: var(--magenta); }
+
+/* ---------- cards: a level's contents, one card each ---------- */
+
+.cards-title { font-size: var(--s2); font-weight: 560; margin: 3rem 0 1.2rem; }
+.section-cards, .topic-cards { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(17.5rem, 1fr)); gap: 1.4rem; }
+.card { position: relative; background: var(--paper); border: 1px solid var(--ink); border-top: 5px solid var(--mark, var(--section)); padding: 1rem 1.2rem 1.1rem; display: flex; flex-direction: column; transition: background 140ms ease; }
+.card:hover, .card:focus-within { background: var(--wash); }
+.card h3 { font-size: var(--s2); font-weight: 560; line-height: 1.2; margin: 0 0 0.5rem; }
+.card h3 a { color: var(--ink); text-decoration: none; }
+.card h3 a::after { content: ''; position: absolute; inset: 0; }
+.card h3 a:focus-visible { outline: none; }
+.card:focus-within { outline: 2px solid var(--magenta); outline-offset: 3px; }
+.card-text { margin: 0 0 0.8rem; color: var(--ink-soft); font-size: var(--s0); }
+.card-meta { margin: auto 0 0; padding-top: 0.6rem; font-size: var(--s-1); color: var(--ink-soft); border-top: 1px solid var(--rule); }
+.card-n { position: absolute; top: 1rem; right: 1.1rem; margin: 0; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: var(--section); color: var(--on-mark); font-weight: 700; font-size: var(--s-1); display: grid; place-items: center; font-variant-numeric: tabular-nums; }
+.topic-cards .card h3 { padding-right: 2.4rem; }
+.card-stages { margin: 0 0 0.8rem; padding-left: 1.3rem; font-size: var(--s-1); font-style: italic; }
+.card-stages li { margin: 0.15rem 0; }
+.card-stages li::marker { color: var(--section); font-style: normal; }
+
+/* a topic page's stages: its articles as cards, numbered as on the route map */
+.is-topic .prose { counter-reset: stop; }
+.prose .cards > ul { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem; }
+.prose .cards li { counter-increment: stop; position: relative; margin: 0; background: var(--paper); border: 1px solid var(--rule); border-left: 4px solid var(--section); padding: 0.85rem 1rem 0.9rem 3.3rem; transition: background 140ms ease; }
+.prose .cards li:hover, .prose .cards li:focus-within { background: var(--wash); }
+.prose .cards li::before { content: counter(stop); position: absolute; left: 0.85rem; top: 0.85rem; width: 1.7rem; height: 1.7rem; border-radius: 50%; border: 2px solid var(--section); display: grid; place-items: center; font-size: var(--s-1); font-weight: 700; font-variant-numeric: tabular-nums; background: var(--paper); }
+.prose .cards li p { margin: 0; }
+.prose .cards li p:first-child { font-weight: 600; line-height: 1.3; margin-bottom: 0.35rem; }
+.prose .cards li p:first-child a { color: var(--ink); text-decoration: none; }
+.prose .cards li p:first-child a::after { content: ''; position: absolute; inset: 0; }
+.prose .cards li p:first-child a[href^="http"] { text-decoration: underline dotted var(--depth); text-underline-offset: 0.2em; }
+.prose .cards li p + p { font-size: var(--s-1); color: var(--ink-soft); }
+.prose .cards li p + p::first-letter { text-transform: uppercase; }
+.is-topic .prose h2 { font-size: var(--s2); }
+
+/* the diagrams */
+.map-wrap { margin: 1.8rem 0 0.4rem; }
+.map-wrap svg { display: block; width: 100%; height: auto; font-family: var(--serif); }
+.section-chart .isle-name { font-size: 19px; }
+.chart .isle-count { font-size: 13px; fill: var(--ink-soft); }
+.chart .buoy-n { font-size: 14px; font-weight: 700; fill: var(--on-mark); }
+.chart .buoy-n.dark { fill: var(--ink); }
+.chart .stage-name { font-size: 15px; font-style: italic; fill: var(--depth); }
+.chart .stop-title { font-size: 14px; fill: var(--ink); }
+.chart a.stop:hover .stop-title:not(.halo), .chart a.isle:hover .isle-name:not(.halo) { fill: var(--magenta); }
+.chart a.stop:hover circle { fill: var(--land); }
+
+
+
+
+/* alternatives (were content tabs): each under its name, one after another */
+.tabs { margin: 1.4rem 0; border-left: 2px solid var(--rule); padding-left: 1.1rem; }
+.tab + .tab { margin-top: 1.2rem; }
+.tab-name { font-style: italic; font-weight: 600; margin: 0 0 0.3rem; color: var(--depth); }
+
+/* the data credits: required, and small, as on a chart's margin */
+.site-footer .credits { font-size: 0.72rem; line-height: 1.4; color: var(--ink-soft); margin-top: 0.9rem; }
+.site-footer .credits a { color: inherit; }
+
+/* Two faces (chosen 2026-12-22): Literata keeps the reading (body, headings,
+   the wordmark); IBM Plex Sans, Plex Mono's family, takes the small working
+   type: navigation, trails, captions, meta, labels on the charts. Chart names
+   of land go upright, as charts letter land; water and soundings stay italic. */
+.site-header nav,
+.section-nav, .nav-fold summary,
+.trail, .voyage-pager,
+.contents, .pager-label,
+.card-meta, .card-stages, .cards-title,
+.prose figcaption, .callout-title, .tab-name,
+.prose table, .calc,
+.search-form input, .search-status,
+.site-footer, .contents-deck, .deck-detail,
+.stop-n, .card-n { font-family: var(--sans); }
+.trail > a:first-child, .nav-section a { font-family: var(--serif); }   /* a section's name stays a title */
+.prose figcaption, .card-stages, .tab-name,
+.voyage-pager { font-style: normal; }
+.section-nav, .contents, .trail { letter-spacing: 0.005em; }
+.chart .grad, .chart .c-sub, .chart .c-credit, .chart .c-note,
+.chart .isle-count, .chart .stop-title, .chart .buoy-n { font-family: var(--sans); }
+.chart .isle-name { font-family: var(--sans); font-style: normal; font-weight: 500; letter-spacing: 0.01em; }
+.chart .isle-name.halo { font-weight: 500; }
+.chart .c-note { font-style: normal; }
+
+/* ---------- 404: uncharted waters ---------- */
+.uncharted-chart { margin: 0.5rem 0 2rem; }
+.uncharted-chart .unsurveyed { font-family: var(--serif); font-style: italic; font-size: 44px; letter-spacing: 0.1em; fill: var(--ink-soft); }
+
+/* ---------- notices to mariners ---------- */
+.notices h2 { font-size: var(--s2); margin: 2.2rem 0 0.4rem; }
+.notice-meta { display: block; font-family: var(--sans); font-size: var(--s-1); color: var(--ink-soft); padding-left: 0.6rem; border-left: 3px solid var(--mark, var(--ink)); margin-top: 0.25rem; }
+
+/* ---------- position fix: reading progress on a section chart ---------- */
+.chart .fix-ring { fill: none; stroke: var(--magenta); stroke-width: 2.5; stroke-dasharray: 5 3; }
+.fix-note { font-family: var(--sans); font-size: var(--s-1); color: var(--ink-soft); margin: -0.5rem 0 1.5rem; }
+.fix-clear { font: inherit; color: var(--ink); background: none; border: 1px solid var(--rule); border-radius: 3px; padding: 0.05rem 0.5rem; margin-left: 0.4rem; cursor: pointer; }
+.fix-clear:hover { border-color: var(--ink); }
+
+/* ---------- print view: the article alone, on white, solutions open (Base.astro opens them) ---------- */
+.print-only { display: none; }
+@media print {
+  @page { margin: 16mm 15mm; }
+  :root { --paper: #ffffff; }
+  html, body { background: #fff; font-size: 10.5pt; }
+  .skip, .graduation, .site-header nav, .article-nav, .nav-fold, .contents, .pager, .voyage-pager, .fix-note,
+  .calc, .deck-add, .expressive-code .copy, .section-ways, .site-footer > p:not(.print-only):not(.credits) { display: none !important; }
+  .print-only { display: block; }
+  body:not(:has(.chart)) .credits { display: none; }   /* the credit is for chart data */
+  .site-header .bar { padding: 0 0 4mm; border-bottom: 1px solid var(--ink); margin-bottom: 6mm; }
+  .wordmark .tagline { display: block; }
+  .article-grid { display: block; max-width: none; padding: 0; }
+  .article, .prose { max-width: none; }
+  .site-footer { margin-top: 8mm; padding: 3mm 0 0; }
+  a { color: var(--ink); }
+  /* outside links get their address, so a printout can still be followed */
+  .prose a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.85em; color: var(--ink-soft); word-break: break-all; }
+  h2, h3, h4 { break-after: avoid; }
+  figure, img, svg, pre, table, .callout, details, .recap, .katex-display { break-inside: avoid; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+
+/* ---------- bench calculators: selects, presets, the drawn resistor ---------- */
+.calc select { font: inherit; color: var(--ink); background: var(--paper); border: 1px solid var(--depth); border-radius: 2px; padding: 0.2rem 0.4rem; }
+.calc-row input[type='radio'] { margin-right: 0.3rem; }
+.calc-row label:has(input[type='radio']) { min-width: 0; width: auto; }
+.calc-presets { font-size: var(--s-1); margin: 0 0 0.9rem; }
+.calc-presets button { margin-left: 0.3rem; }
+.calc-resistor { display: block; width: 100%; max-width: 320px; height: auto; margin: 0 0 0.9rem; }
+
+/* ---------- used in other sections: who builds on this page ---------- */
+.used-by { margin: 3rem 0 0; padding: 1rem 1.2rem; border: 1px dashed var(--ink); }
+.used-by h2 { font-size: var(--s1); margin: 0 0 0.3rem; }
+.used-by p { margin: 0 0 0.4rem; font-size: var(--s-1); }
+.used-by-group { padding-left: 0.7rem; border-left: 3px solid var(--mark, var(--ink)); }
+.used-by-section { font-family: var(--sans); font-weight: 600; margin-right: 0.5rem; }
+@media print { .used-by { display: none; } }

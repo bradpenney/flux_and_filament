@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>The HF station chain, one job per box, in order. The transceiver makes the signal. The low-pass filter, connected as close as possible to the transceiver output, removes harmonics. The SWR meter, right after the filter, checks the match. The antenna tuner makes the match. The antenna switch selects antenna A, antenna B, or a dummy load, which turns the power into heat instead of radiating it. With an external amplifier the chain is transceiver, amplifier, low-pass filter, SWR meter, tuner, switch: the filter moves to the amplifier's output, because the last stage that can make harmonics is the one it has to follow.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="15" y="15" width="970" height="440" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="500.0" y="48.0" font-size="16" fill="#846003" text-anchor="middle" font-weight="bold">The HF station chain: one job per box, in this order</text>
+<ellipse cx="105.9" cy="255.0" rx="71.9" ry="6.1" fill="#000000" fill-opacity="0.4"/>
+<polygon points="40.0,180.0 148.0,180.0 171.8,164.7 63.8,164.7" fill="#9ba6b5" data-shade="1"/>
+<rect x="40.0" y="180.0" width="108.0" height="70.0" fill="#718096"/>
+<rect x="40.0" y="180.0" width="108.0" height="70.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="148.0,250.0 148.0,180.0 171.8,164.7 171.8,234.7" fill="#3e4652" data-shade="1"/>
+<text paint-order="stroke" stroke="#718096" stroke-width="5" stroke-linejoin="round" x="94.0" y="210.0" font-size="12" fill="#e6e6e6" text-anchor="middle" font-weight="bold">Transceiver</text>
+<text paint-order="stroke" stroke="#eceae5" stroke-width="5" stroke-linejoin="round" x="94.0" y="276.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">makes the signal</text>
+<line x1="176.0" y1="215.0" x2="184.0" y2="215.0" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<ellipse cx="253.9" cy="255.0" rx="71.9" ry="6.1" fill="#000000" fill-opacity="0.4"/>
+<polygon points="188.0,180.0 296.0,180.0 319.8,164.7 211.8,164.7" fill="#7ecfa0" data-shade="1"/>
+<rect x="188.0" y="180.0" width="108.0" height="70.0" fill="#48bb78"/>
+<rect x="188.0" y="180.0" width="108.0" height="70.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="296.0,250.0 296.0,180.0 319.8,164.7 319.8,234.7" fill="#276642" data-shade="1"/>
+<text paint-order="stroke" stroke="#48bb78" stroke-width="5" stroke-linejoin="round" x="242.0" y="210.0" font-size="12" fill="#e6e6e6" text-anchor="middle" font-weight="bold">Low-pass filter</text>
+<text paint-order="stroke" stroke="#eceae5" stroke-width="5" stroke-linejoin="round" x="242.0" y="276.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">harmonics out</text>
+<line x1="324.0" y1="215.0" x2="332.0" y2="215.0" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<ellipse cx="401.9" cy="255.0" rx="71.9" ry="6.1" fill="#000000" fill-opacity="0.4"/>
+<polygon points="336.0,180.0 444.0,180.0 467.8,164.7 359.8,164.7" fill="#7ab7ea" data-shade="1"/>
+<rect x="336.0" y="180.0" width="108.0" height="70.0" fill="#4299e1"/>
+<rect x="336.0" y="180.0" width="108.0" height="70.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="444.0,250.0 444.0,180.0 467.8,164.7 467.8,234.7" fill="#24547b" data-shade="1"/>
+<text paint-order="stroke" stroke="#4299e1" stroke-width="5" stroke-linejoin="round" x="390.0" y="210.0" font-size="12" fill="#e6e6e6" text-anchor="middle" font-weight="bold">SWR meter</text>
+<text paint-order="stroke" stroke="#eceae5" stroke-width="5" stroke-linejoin="round" x="390.0" y="276.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">checks the match</text>
+<line x1="472.0" y1="215.0" x2="480.0" y2="215.0" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<ellipse cx="549.9" cy="255.0" rx="71.9" ry="6.1" fill="#000000" fill-opacity="0.4"/>
+<polygon points="484.0,180.0 592.0,180.0 615.8,164.7 507.8,164.7" fill="#f8bb54" data-shade="1"/>
+<rect x="484.0" y="180.0" width="108.0" height="70.0" fill="#f59e0b"/>
+<rect x="484.0" y="180.0" width="108.0" height="70.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="592.0,250.0 592.0,180.0 615.8,164.7 615.8,234.7" fill="#865606" data-shade="1"/>
+<text paint-order="stroke" stroke="#f59e0b" stroke-width="5" stroke-linejoin="round" x="538.0" y="210.0" font-size="12" fill="#e6e6e6" text-anchor="middle" font-weight="bold">Antenna tuner</text>
+<text paint-order="stroke" stroke="#eceae5" stroke-width="5" stroke-linejoin="round" x="538.0" y="276.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">makes the match</text>
+<line x1="620.0" y1="215.0" x2="628.0" y2="215.0" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<ellipse cx="697.9" cy="255.0" rx="71.9" ry="6.1" fill="#000000" fill-opacity="0.4"/>
+<polygon points="632.0,180.0 740.0,180.0 763.8,164.7 655.8,164.7" fill="#bba1f0" data-shade="1"/>
+<rect x="632.0" y="180.0" width="108.0" height="70.0" fill="#9f7aea"/>
+<rect x="632.0" y="180.0" width="108.0" height="70.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="740.0,250.0 740.0,180.0 763.8,164.7 763.8,234.7" fill="#574380" data-shade="1"/>
+<text paint-order="stroke" stroke="#9f7aea" stroke-width="5" stroke-linejoin="round" x="686.0" y="210.0" font-size="12" fill="#e6e6e6" text-anchor="middle" font-weight="bold">Antenna switch</text>
+<text paint-order="stroke" stroke="#eceae5" stroke-width="5" stroke-linejoin="round" x="686.0" y="276.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">picks the load</text>
+<line x1="766.0" y1="215.0" x2="812.0" y2="104.0" stroke="#9f7aea" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="816" y="80" width="150" height="46" rx="10" fill="#38b2ac" fill-opacity="0.15" stroke="#38b2ac" stroke-width="2"/>
+<text x="891.0" y="100.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="bold">Antenna A</text>
+<text x="891.0" y="117.0" font-size="10" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">e.g. a 40 m dipole</text>
+<line x1="766.0" y1="215.0" x2="812.0" y2="194.0" stroke="#9f7aea" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="816" y="170" width="150" height="46" rx="10" fill="#38b2ac" fill-opacity="0.15" stroke="#38b2ac" stroke-width="2"/>
+<text x="891.0" y="190.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="bold">Antenna B</text>
+<text x="891.0" y="207.0" font-size="10" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">e.g. a 2 m vertical</text>
+<line x1="766.0" y1="215.0" x2="812.0" y2="284.0" stroke="#9f7aea" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="816" y="260" width="150" height="46" rx="10" fill="#fc8181" fill-opacity="0.15" stroke="#fb4a4a" stroke-width="2"/>
+<text x="891.0" y="280.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="bold">Dummy load</text>
+<text x="891.0" y="297.0" font-size="10" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">heat, not radiation</text>
+<rect x="40" y="330" width="600" height="104" rx="10" fill="#d69e2e" fill-opacity="0.06" stroke="#d69e2e" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="56.0" y="356.0" font-size="13" fill="#84611a" text-anchor="start" font-weight="bold">With an external amplifier</text>
+<text x="56.0" y="380.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">Transceiver → amplifier → low-pass filter → SWR meter → tuner → switch.</text>
+<text x="56.0" y="402.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">The filter moves to the amplifier's output: the last stage that can make</text>
+<text x="56.0" y="420.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">harmonics is the one it has to follow.</text>
+<rect x="680" y="330" width="280" height="104" rx="10" fill="#48bb78" fill-opacity="0.06" stroke="#48bb78" stroke-width="2"/>
+<text x="696.0" y="356.0" font-size="13" fill="#2a7348" text-anchor="start" font-weight="bold">Why this order</text>
+<text x="696.0" y="380.0" font-size="11" fill="#5a676e" text-anchor="start" font-weight="normal">Filter first: a clean 50 Ω signal.</text>
+<text x="696.0" y="400.0" font-size="11" fill="#5a676e" text-anchor="start" font-weight="normal">Meter next: it reads the match</text>
+<text x="696.0" y="418.0" font-size="11" fill="#5a676e" text-anchor="start" font-weight="normal">the tuner is making.</text>
+</svg>

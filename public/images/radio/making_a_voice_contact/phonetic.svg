@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>The ITU phonetic alphabet as 26 tiles: Alfa, Bravo, Charlie, Delta, Echo, Foxtrot, Golf, Hotel, India, Juliett, Kilo, Lima, Mike, November, Oscar, Papa, Quebec, Romeo, Sierra, Tango, Uniform, Victor, Whiskey, X-ray, Yankee, Zulu. The format example VA1XYZ is spoken Victor Alfa One X-ray Yankee Zulu.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="15" y="15" width="870" height="440" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="48.0" font-size="16" fill="#846003" text-anchor="middle" font-weight="bold">The ITU phonetic alphabet</text>
+<polygon points="50.0,80.0 142.0,80.0 154.6,71.9 62.6,71.9" fill="#f8bb54" data-shade="1"/>
+<rect x="50.0" y="80.0" width="92.0" height="40.0" fill="#f59e0b"/>
+<rect x="50.0" y="80.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="142.0,120.0 142.0,80.0 154.6,71.9 154.6,111.9" fill="#865606" data-shade="1"/>
+<text x="96.0" y="100.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">A  Alfa</text>
+<polygon points="168.0,80.0 260.0,80.0 272.6,71.9 180.6,71.9" fill="#ebdec3" data-shade="1"/>
+<rect x="168.0" y="80.0" width="92.0" height="40.0" fill="#c1bcb3"/>
+<rect x="168.0" y="80.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="260.0,120.0 260.0,80.0 272.6,71.9 272.6,111.9" fill="#7c725d" data-shade="1"/>
+<text x="214.0" y="100.0" font-size="13" fill="#1f2b31" text-anchor="middle" font-weight="bold">B  Bravo</text>
+<polygon points="286.0,80.0 378.0,80.0 390.6,71.9 298.6,71.9" fill="#ebdec3" data-shade="1"/>
+<rect x="286.0" y="80.0" width="92.0" height="40.0" fill="#c1bcb3"/>
+<rect x="286.0" y="80.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="378.0,120.0 378.0,80.0 390.6,71.9 390.6,111.9" fill="#7c725d" data-shade="1"/>
+<text x="332.0" y="100.0" font-size="13" fill="#1f2b31" text-anchor="middle" font-weight="bold">C  Charlie</text>
+<polygon points="404.0,80.0 496.0,80.0 508.6,71.9 416.6,71.9" fill="#ebdec3" data-shade="1"/>
+<rect x="404.0" y="80.0" width="92.0" height="40.0" fill="#c1bcb3"/>
+<rect x="404.0" y="80.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="496.0,120.0 496.0,80.0 508.6,71.9 508.6,111.9" fill="#7c725d" data-shade="1"/>
+<text x="450.0" y="100.0" font-size="13" fill="#1f2b31" text-anchor="middle" font-weight="bold">D  Delta</text>
+<polygon points="522.0,80.0 614.0,80.0 626.6,71.9 534.6,71.9" fill="#ebdec3" data-shade="1"/>
+<rect x="522.0" y="80.0" width="92.0" height="40.0" fill="#c1bcb3"/>
+<rect x="522.0" y="80.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="614.0,120.0 614.0,80.0 626.6,71.9 626.6,111.9" fill="#7c725d" data-shade="1"/>
+<text x="568.0" y="100.0" font-size="13" fill="#1f2b31" text-anchor="middle" font-weight="bold">E  Echo</text>
+<polygon points="640.0,80.0 732.0,80.0 744.6,71.9 652.6,71.9" fill="#ebdec3" data-shade="1"/>
+<rect x="640.0" y="80.0" width="92.0" height="40.0" fill="#c1bcb3"/>
+<rect x="640.0" y="80.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="732.0,120.0 732.0,80.0 744.6,71.9 744.6,111.9" fill="#7c725d" data-shade="1"/>
+<text x="686.0" y="100.0" font-size="13" fill="#1f2b31" text-anchor="middle" font-weight="bold">F  Foxtrot</text>
+<polygon points="758.0,80.0 850.0,80.0 862.6,71.9 770.6,71.9" fill="#ebdec3" data-shade="1"/>
+<rect x="758.0" y="80.0" width="92.0" height="40.0" fill="#c1bcb3"/>
+<rect x="758.0" y="80.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="850.0,120.0 850.0,80.0 862.6,71.9 862.6,111.9" fill="#7c725d" data-shade="1"/>
+<text x="804.0" y="100.0" font-size="13" fill="#1f2b31" text-anchor="middle" font-weight="bold">G  Golf</text>
+<polygon points="50.0,158.0 142.0,158.0 154.6,149.9 62.6,149.9" fill="#ebdec3" data-shade="1"/>
+<rect x="50.0" y="158.0" width="92.0" height="40.0" fill="#c1bcb3"/>
+<rect x="50.0" y="158.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="142.0,198.0 142.0,158.0 154.6,149.9 154.6,189.9" fill="#7c725d" data-shade="1"/>
+<text x="96.0" y="178.0" font-size="13" fill="#1f2b31" text-anchor="middle" font-weight="bold">H  Hotel</text>
+<polygon points="168.0,158.0 260.0,158.0 272.6,149.9 180.6,149.9" fill="#ebdec3" data-shade="1"/>
+<rect x="168.0" y="158.0" width="92.0" height="40.0" fill="#c1bcb3"/>
+<rect x="168.0" y="158.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="260.0,198.0 260.0,158.0 272.6,149.9 272.6,189.9" fill="#7c725d" data-shade="1"/>
+<text x="214.0" y="178.0" font-size="13" fill="#1f2b31" text-anchor="middle" font-weight="bold">I  India</text>
+<polygon points="286.0,158.0 378.0,158.0 390.6,149.9 298.6,149.9" fill="#ebdec3" data-shade="1"/>
+<rect x="286.0" y="158.0" width="92.0" height="40.0" fill="#c1bcb3"/>
+<rect x="286.0" y="158.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="378.0,198.0 378.0,158.0 390.6,149.9 390.6,189.9" fill="#7c725d" data-shade="1"/>
+<text x="332.0" y="178.0" font-size="13" fill="#1f2b31" text-anchor="middle" font-weight="bold">J  Juliett</text>
+<polygon points="404.0,158.0 496.0,158.0 508.6,149.9 416.6,149.9" fill="#ebdec3" data-shade="1"/>
+<rect x="404.0" y="158.0" width="92.0" height="40.0" fill="#c1bcb3"/>
+<rect x="404.0" y="158.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="496.0,198.0 496.0,158.0 508.6,149.9 508.6,189.9" fill="#7c725d" data-shade="1"/>
+<text x="450.0" y="178.0" font-size="13" fill="#1f2b31" text-anchor="middle" font-weight="bold">K  Kilo</text>
+<polygon points="522.0,158.0 614.0,158.0 626.6,149.9 534.6,149.9" fill="#ebdec3" data-shade="1"/>
+<rect x="522.0" y="158.0" width="92.0" height="40.0" fill="#c1bcb3"/>
+<rect x="522.0" y="158.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="614.0,198.0 614.0,158.0 626.6,149.9 626.6,189.9" fill="#7c725d" data-shade="1"/>
+<text x="568.0" y="178.0" font-size="13" fill="#1f2b31" text-anchor="middle" font-weight="bold">L  Lima</text>
+<polygon points="640.0,158.0 732.0,158.0 744.6,149.9 652.6,149.9" fill="#ebdec3" data-shade="1"/>
+<rect x="640.0" y="158.0" width="92.0" height="40.0" fill="#c1bcb3"/>
+<rect x="640.0" y="158.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="732.0,198.0 732.0,158.0 744.6,149.9 744.6,189.9" fill="#7c725d" data-shade="1"/>
+<text x="686.0" y="178.0" font-size="13" fill="#1f2b31" text-anchor="middle" font-weight="bold">M  Mike</text>
+<polygon points="758.0,158.0 850.0,158.0 862.6,149.9 770.6,149.9" fill="#ebdec3" data-shade="1"/>
+<rect x="758.0" y="158.0" width="92.0" height="40.0" fill="#c1bcb3"/>
+<rect x="758.0" y="158.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="850.0,198.0 850.0,158.0 862.6,149.9 862.6,189.9" fill="#7c725d" data-shade="1"/>
+<text x="804.0" y="178.0" font-size="13" fill="#1f2b31" text-anchor="middle" font-weight="bold">N  November</text>
+<polygon points="50.0,236.0 142.0,236.0 154.6,227.9 62.6,227.9" fill="#ebdec3" data-shade="1"/>
+<rect x="50.0" y="236.0" width="92.0" height="40.0" fill="#c1bcb3"/>
+<rect x="50.0" y="236.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="142.0,276.0 142.0,236.0 154.6,227.9 154.6,267.9" fill="#7c725d" data-shade="1"/>
+<text x="96.0" y="256.0" font-size="13" fill="#1f2b31" text-anchor="middle" font-weight="bold">O  Oscar</text>
+<polygon points="168.0,236.0 260.0,236.0 272.6,227.9 180.6,227.9" fill="#ebdec3" data-shade="1"/>
+<rect x="168.0" y="236.0" width="92.0" height="40.0" fill="#c1bcb3"/>
+<rect x="168.0" y="236.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="260.0,276.0 260.0,236.0 272.6,227.9 272.6,267.9" fill="#7c725d" data-shade="1"/>
+<text x="214.0" y="256.0" font-size="13" fill="#1f2b31" text-anchor="middle" font-weight="bold">P  Papa</text>
+<polygon points="286.0,236.0 378.0,236.0 390.6,227.9 298.6,227.9" fill="#ebdec3" data-shade="1"/>
+<rect x="286.0" y="236.0" width="92.0" height="40.0" fill="#c1bcb3"/>
+<rect x="286.0" y="236.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="378.0,276.0 378.0,236.0 390.6,227.9 390.6,267.9" fill="#7c725d" data-shade="1"/>
+<text x="332.0" y="256.0" font-size="13" fill="#1f2b31" text-anchor="middle" font-weight="bold">Q  Quebec</text>
+<polygon points="404.0,236.0 496.0,236.0 508.6,227.9 416.6,227.9" fill="#ebdec3" data-shade="1"/>
+<rect x="404.0" y="236.0" width="92.0" height="40.0" fill="#c1bcb3"/>
+<rect x="404.0" y="236.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="496.0,276.0 496.0,236.0 508.6,227.9 508.6,267.9" fill="#7c725d" data-shade="1"/>
+<text x="450.0" y="256.0" font-size="13" fill="#1f2b31" text-anchor="middle" font-weight="bold">R  Romeo</text>
+<polygon points="522.0,236.0 614.0,236.0 626.6,227.9 534.6,227.9" fill="#ebdec3" data-shade="1"/>
+<rect x="522.0" y="236.0" width="92.0" height="40.0" fill="#c1bcb3"/>
+<rect x="522.0" y="236.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="614.0,276.0 614.0,236.0 626.6,227.9 626.6,267.9" fill="#7c725d" data-shade="1"/>
+<text x="568.0" y="256.0" font-size="13" fill="#1f2b31" text-anchor="middle" font-weight="bold">S  Sierra</text>
+<polygon points="640.0,236.0 732.0,236.0 744.6,227.9 652.6,227.9" fill="#ebdec3" data-shade="1"/>
+<rect x="640.0" y="236.0" width="92.0" height="40.0" fill="#c1bcb3"/>
+<rect x="640.0" y="236.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="732.0,276.0 732.0,236.0 744.6,227.9 744.6,267.9" fill="#7c725d" data-shade="1"/>
+<text x="686.0" y="256.0" font-size="13" fill="#1f2b31" text-anchor="middle" font-weight="bold">T  Tango</text>
+<polygon points="758.0,236.0 850.0,236.0 862.6,227.9 770.6,227.9" fill="#ebdec3" data-shade="1"/>
+<rect x="758.0" y="236.0" width="92.0" height="40.0" fill="#c1bcb3"/>
+<rect x="758.0" y="236.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="850.0,276.0 850.0,236.0 862.6,227.9 862.6,267.9" fill="#7c725d" data-shade="1"/>
+<text x="804.0" y="256.0" font-size="13" fill="#1f2b31" text-anchor="middle" font-weight="bold">U  Uniform</text>
+<polygon points="50.0,314.0 142.0,314.0 154.6,305.9 62.6,305.9" fill="#f8bb54" data-shade="1"/>
+<rect x="50.0" y="314.0" width="92.0" height="40.0" fill="#f59e0b"/>
+<rect x="50.0" y="314.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="142.0,354.0 142.0,314.0 154.6,305.9 154.6,345.9" fill="#865606" data-shade="1"/>
+<text x="96.0" y="334.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">V  Victor</text>
+<polygon points="168.0,314.0 260.0,314.0 272.6,305.9 180.6,305.9" fill="#ebdec3" data-shade="1"/>
+<rect x="168.0" y="314.0" width="92.0" height="40.0" fill="#c1bcb3"/>
+<rect x="168.0" y="314.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="260.0,354.0 260.0,314.0 272.6,305.9 272.6,345.9" fill="#7c725d" data-shade="1"/>
+<text x="214.0" y="334.0" font-size="13" fill="#1f2b31" text-anchor="middle" font-weight="bold">W  Whiskey</text>
+<polygon points="286.0,314.0 378.0,314.0 390.6,305.9 298.6,305.9" fill="#f8bb54" data-shade="1"/>
+<rect x="286.0" y="314.0" width="92.0" height="40.0" fill="#f59e0b"/>
+<rect x="286.0" y="314.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="378.0,354.0 378.0,314.0 390.6,305.9 390.6,345.9" fill="#865606" data-shade="1"/>
+<text x="332.0" y="334.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">X  X-ray</text>
+<polygon points="404.0,314.0 496.0,314.0 508.6,305.9 416.6,305.9" fill="#f8bb54" data-shade="1"/>
+<rect x="404.0" y="314.0" width="92.0" height="40.0" fill="#f59e0b"/>
+<rect x="404.0" y="314.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="496.0,354.0 496.0,314.0 508.6,305.9 508.6,345.9" fill="#865606" data-shade="1"/>
+<text x="450.0" y="334.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Y  Yankee</text>
+<polygon points="522.0,314.0 614.0,314.0 626.6,305.9 534.6,305.9" fill="#f8bb54" data-shade="1"/>
+<rect x="522.0" y="314.0" width="92.0" height="40.0" fill="#f59e0b"/>
+<rect x="522.0" y="314.0" width="92.0" height="40.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="614.0,354.0 614.0,314.0 626.6,305.9 626.6,345.9" fill="#865606" data-shade="1"/>
+<text x="568.0" y="334.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Z  Zulu</text>
+<text x="450.0" y="445.0" font-size="13" fill="#846003" text-anchor="middle" font-weight="bold">VA1XYZ (a format example): Victor Alfa One X-ray Yankee Zulu</text>
+</svg>

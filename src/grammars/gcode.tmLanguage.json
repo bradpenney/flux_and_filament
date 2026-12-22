@@ -1,0 +1,21 @@
+{
+  "name": "gcode",
+  "scopeName": "source.gcode",
+  "aliases": ["nc", "g-code"],
+  "patterns": [
+    { "name": "comment.line.semicolon.gcode", "match": ";.*$" },
+    { "name": "comment.block.gcode", "match": "\\([^)]*\\)" },
+    { "name": "constant.numeric.line-number.gcode", "match": "(?i)^\\s*N\\d+" },
+    { "name": "keyword.control.motion.gcode", "match": "(?i)\\bG\\d+(?:\\.\\d+)?\\b" },
+    { "name": "support.function.machine.gcode", "match": "(?i)\\bM\\d+\\b" },
+    { "name": "entity.name.tool.gcode", "match": "(?i)\\bT\\d+\\b" },
+    {
+      "match": "(?i)\\b([XYZABCIJKR])(-?\\d*\\.?\\d+)",
+      "captures": { "1": { "name": "variable.parameter.axis.gcode" }, "2": { "name": "constant.numeric.gcode" } }
+    },
+    {
+      "match": "(?i)\\b([FSPQHDLE])(-?\\d*\\.?\\d+)",
+      "captures": { "1": { "name": "variable.other.setting.gcode" }, "2": { "name": "constant.numeric.gcode" } }
+    }
+  ]
+}

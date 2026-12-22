@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Someone is in contact with a live circuit: the order matters. One: call 911 for medical help immediately. Two: don't touch them with bare hands while they're still in contact. Three: cut the power at the breaker panel, or unplug the equipment; switching it off isn't enough. Four: first aid, and CPR only if you're trained. If the power can't be turned off, insulate yourself first, with dry gloves or cloth on your hands and dry wood or cardboard underfoot, and push the person or the wire away with something dry and non-conducting, such as a wooden broom. Steps one and three can happen together if someone else is there.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="15" y="15" width="870" height="410" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="48.0" font-size="16" fill="#846003" text-anchor="middle" font-weight="bold">Someone is in contact with a live circuit: the order matters</text>
+<rect x="40" y="90" width="186" height="170" rx="10" fill="#4299e1" fill-opacity="0.12" stroke="#4299e1" stroke-width="2"/>
+<circle cx="133" cy="128" r="22" fill="#4299e1" fill-opacity="0.9"/>
+<text x="133.0" y="136.0" font-size="20" fill="#1a202c" text-anchor="middle" font-weight="bold">1</text>
+<text x="133.0" y="184.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="bold">Call for help</text>
+<text x="133.0" y="208.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">911: medical help</text>
+<text x="133.0" y="224.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">immediately</text>
+<line x1="228.0" y1="175.0" x2="248.0" y2="175.0" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="252" y="90" width="186" height="170" rx="10" fill="#fc8181" fill-opacity="0.12" stroke="#fb4a4a" stroke-width="2"/>
+<circle cx="345" cy="128" r="22" fill="#fc8181" fill-opacity="0.9"/>
+<text x="345.0" y="136.0" font-size="20" fill="#1a202c" text-anchor="middle" font-weight="bold">2</text>
+<text x="345.0" y="184.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="bold">Don't touch them</text>
+<text x="345.0" y="208.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">with bare hands while</text>
+<text x="345.0" y="224.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">they're still in contact</text>
+<line x1="440.0" y1="175.0" x2="460.0" y2="175.0" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="464" y="90" width="186" height="170" rx="10" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-width="2"/>
+<circle cx="557" cy="128" r="22" fill="#f59e0b" fill-opacity="0.9"/>
+<text x="557.0" y="136.0" font-size="20" fill="#1a202c" text-anchor="middle" font-weight="bold">3</text>
+<text x="557.0" y="184.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="bold">Cut the power</text>
+<text x="557.0" y="208.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">at the breaker panel, or</text>
+<text x="557.0" y="224.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">unplug: switching off isn't</text>
+<text x="557.0" y="240.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">enough</text>
+<line x1="652.0" y1="175.0" x2="672.0" y2="175.0" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="676" y="90" width="186" height="170" rx="10" fill="#48bb78" fill-opacity="0.12" stroke="#48bb78" stroke-width="2"/>
+<circle cx="769" cy="128" r="22" fill="#48bb78" fill-opacity="0.9"/>
+<text x="769.0" y="136.0" font-size="20" fill="#1a202c" text-anchor="middle" font-weight="bold">4</text>
+<text x="769.0" y="184.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="bold">First aid</text>
+<text x="769.0" y="208.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">CPR only if you're trained</text>
+<rect x="40" y="290" width="820" height="110" rx="10" fill="#d69e2e" fill-opacity="0.06" stroke="#d69e2e" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="60.0" y="318.0" font-size="13" fill="#84611a" text-anchor="start" font-weight="bold">If the power can't be turned off</text>
+<text x="60.0" y="344.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">Insulate yourself first: dry gloves or cloth on your hands, dry wood or cardboard underfoot.</text>
+<text x="60.0" y="366.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">Push the person or the wire away with something dry and non-conducting, such as a wooden broom.</text>
+<text x="60.0" y="388.0" font-size="11" fill="#5a676e" text-anchor="start" font-weight="normal" font-style="italic">Steps 1 and 3 can happen together if someone else is there: one calls, one cuts the power.</text>
+</svg>

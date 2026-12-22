@@ -1,0 +1,34 @@
+---
+import Base from '../../layouts/Base.astro';
+import { SECTIONS } from '../../data/sections';
+import { VOYAGES, type Page } from '../../data/structure';
+
+export function getStaticPaths() {
+  return VOYAGES.map((voyage) => ({ params: { voyage: voyage.slug }, props: { voyage } }));
+}
+
+const { voyage } = Astro.props;
+let n = 0;
+---
+<Base title={`${voyage.name} | Flux & Filament`} description={voyage.summary}>
+  <div class="voyage-page">
+    <p class="trail"><a href="/voyages/">Voyages</a></p>
+    <h1>{voyage.name}</h1>
+    <p class="lede">{voyage.summary}</p>
+    <p class="section-facts">{voyage.legs.map((l) => `${l.stops.length} ${l.stops.length === 1 ? 'port' : 'ports'} of call in ${SECTIONS[l.section].name}`).join(', then ')}. Each page stands on its own; the voyage is the order that makes each one easiest.</p>
+    {voyage.legs.map((leg) => (
+      <section class="leg" style={`--mark: ${SECTIONS[leg.section].colour}`}>
+        <h2>{leg.name} <span class="leg-in">in {SECTIONS[leg.section].name}</span></h2>
+        <ol class="stops">
+          {leg.stops.map((s) => { n += 1; return (
+            <li>
+              <span class="stop-n">{n}</span> <a href={s.url}>{s.title}</a>
+              {s.why && <p>{s.why}</p>}
+              {s.count && <p class="stop-topic">A topic of {s.count} articles</p>}
+            </li>
+          ); })}
+        </ol>
+      </section>
+    ))}
+  </div>
+</Base>

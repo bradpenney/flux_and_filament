@@ -1,0 +1,173 @@
+---
+// Wires the calculators that remark-flux places in a page. Plain script, no
+// framework: each one is a <div class="calc" data-calc="..."> already in the HTML.
+---
+<script>
+  const fmt = (n: number, digits = 3) =>
+    (Math.abs(n) >= 1000 ? Math.round(n).toLocaleString('en-CA') : Number(n.toPrecision(digits)).toLocaleString('en-CA')).replace('-', '−');
+  const signed = (n: number) => (n > 0 ? '+' : '') + fmt(n);
+
+  // The article's rule of thumb for a total: built from 3 dB (x2) and 10 dB (x10) steps.
+  function thumb(total: number): string | null {
+    const r = Math.round(total);
+    if (Math.abs(total - r) > 1e-9) return null;
+    const tens = Math.trunc(r / 10);
+    const rest = r - tens * 10;
+    if (rest % 3 !== 0) return null;
+    const factor = 10 ** Math.abs(tens) * 2 ** Math.abs(rest / 3);
+    if (factor === 1) return 'no change';
+    const sign = Math.sign(tens) || Math.sign(rest);
+    return `${sign > 0 ? '×' : '÷'}${factor.toLocaleString('en-CA')}`;
+  }
+
+  for (const calc of document.querySelectorAll<HTMLElement>('.calc[data-calc="db"]')) {
+    const start = calc.querySelector<HTMLInputElement>('#db-start')!;
+    const stages = calc.querySelector('.calc-stages')!;
+    const out = calc.querySelector('.calc-out')!;
+    let n = 0;
+
+    function addStage(name: string, db: number) {
+      n += 1;
+      const li = document.createElement('li');
+      li.innerHTML = `
+        <label class="visually-hidden" for="db-name-${n}">Stage ${n} name</label>
+        <input id="db-name-${n}" class="stage-name" type="text" value="${name}">
+        <label class="visually-hidden" for="db-val-${n}">Stage ${n} gain or loss in dB</label>
+        <input id="db-val-${n}" class="stage-db" type="number" step="any" value="${db}" inputmode="decimal"><span class="calc-unit">dB</span>
+        <button type="button" class="calc-remove" aria-label="Remove stage ${n}">Remove</button>`;
+      li.querySelector('.calc-remove')!.addEventListener('click', () => { li.remove(); update(); });
+      stages.append(li);
+    }
+
+    function update() {
+      const p0 = parseFloat(start.value);
+      const dbs = [...calc.querySelectorAll<HTMLInputElement>('.stage-db')].map((i) => parseFloat(i.value) || 0);
+      const total = dbs.reduce((a, b) => a + b, 0);
+      if (!(p0 > 0)) { out.textContent = 'Enter a starting power above 0 W.'; return; }
+      const ratio = 10 ** (total / 10);
+      const p1 = p0 * ratio;
+      const dbm = (w: number) => 10 * Math.log10(w * 1000);
+      const sum = dbs.map((d, i) => (i === 0 ? signed(d) : d < 0 ? `− ${fmt(-d)}` : `+ ${fmt(d)}`)).join(' ');
+      const rule = thumb(total);
+      out.innerHTML =
+        `<span class="calc-sum">${dbs.length > 1 ? `${sum} = ` : 'Total '}<strong>${signed(total)} dB</strong></span>` +
+        `<span class="calc-result">${fmt(p0)} W becomes <strong>${fmt(p1)} W</strong></span>` +
+        `<span class="calc-note">Exactly ×${fmt(ratio)}${rule ? `; by the anchors, ${rule}` : ''}. In dBm, ${signed(dbm(p0))} dBm becomes ${signed(dbm(p1))} dBm.</span>`;
+    }
+
+    calc.querySelector('.calc-add')!.addEventListener('click', () => { addStage(`stage ${n + 1}`, 0); update(); });
+    calc.addEventListener('input', update);
+    addStage('amplifier', 9);
+    addStage('feedline', -3);
+    update();
+  }
+
+  // ---------- the bench calculators: LED resistor, divider, colour code, antenna ----------
+  const E12 = [10, 12, 15, 18, 22, 27, 33, 39, 47, 56, 68, 82];
+  const E24 = [10, 11, 12, 13, 15, 16, 18, 20, 22, 24, 27, 30, 33, 36, 39, 43, 47, 51, 56, 62, 68, 75, 82, 91];
+  const num = (root: Element, id: string) => parseFloat((root.querySelector<HTMLInputElement>(`#${id}`)!).value);
+  const ohms = (r: number) => (r >= 1e6 ? `${fmt(r / 1e6)} MΩ` : r >= 1e3 ? `${fmt(r / 1e3)} kΩ` : `${fmt(r)} Ω`);
+  const amps = (i: number) => (Math.abs(i) >= 1 ? `${fmt(i)} A` : Math.abs(i) >= 1e-3 ? `${fmt(i * 1e3)} mA` : `${fmt(i * 1e6)} µA`);
+  const watts = (p: number) => (p >= 1 ? `${fmt(p)} W` : p >= 1e-3 ? `${fmt(p * 1e3)} mW` : `${fmt(p * 1e6)} µW`);
+  const metres = (m: number) => (m >= 1 ? `${fmt(m)} m` : `${fmt(m * 100)} cm`);
+  // the next E12 value at or above r: rounding up keeps the current at or below the target
+  function e12Up(r: number) {
+    let decade = 10 ** Math.floor(Math.log10(r) - 1);
+    for (;;) {
+      for (const v of E12) if (v * decade >= r * (1 - 1e-9)) return v * decade;
+      decade *= 10;
+    }
+  }
+  const inSeries = (r: number, series: number[]) => {
+    if (!(r > 0)) return false;
+    const m = r / 10 ** (Math.floor(Math.log10(r)) - 1);
+    return series.some((v) => Math.abs(v - m) < 1e-6);
+  };
+  const wire = (calc: Element, update: () => void) => {
+    calc.addEventListener('input', update);
+    calc.addEventListener('change', update);
+    update();
+  };
+
+  for (const calc of document.querySelectorAll('.calc[data-calc="led"]')) {
+    const out = calc.querySelector('.calc-out')!;
+    for (const b of calc.querySelectorAll<HTMLButtonElement>('[data-vf]')) {
+      b.addEventListener('click', () => {
+        calc.querySelector<HTMLInputElement>('#led-vf')!.value = b.dataset.vf!;
+        calc.querySelector<HTMLInputElement>('#led-vfmax')!.value = b.dataset.vfmax!;
+        update();
+      });
+    }
+    function update() {
+      const vs = num(calc, 'led-vs'), vf = num(calc, 'led-vf'), vfmax = num(calc, 'led-vfmax');
+      const n = Math.max(1, Math.round(num(calc, 'led-n')) || 1), i = num(calc, 'led-i') / 1000;
+      const drop = n * vf;
+      if (!(vs > drop)) { out.innerHTML = `<span class="calc-result">The supply can't light ${n > 1 ? 'them' : 'it'}</span><span class="calc-note">${n > 1 ? `${n} LEDs in series need` : 'The LED needs'} ${fmt(drop)} V, which leaves nothing for a resistor. Use a higher supply${n > 1 ? ' or fewer LEDs in series' : ''}.</span>`; return; }
+      if (!(i > 0)) { out.innerHTML = '<span class="calc-note">Enter a target current.</span>'; return; }
+      const exact = (vs - drop) / i, r = e12Up(exact);
+      const real = (vs - drop) / r, worst = (vs - n * vfmax) / r, p = real * real * r;
+      out.innerHTML =
+        `<span class="calc-sum">(${fmt(vs)} − ${n > 1 ? `${n} × ${fmt(vf)}` : fmt(vf)}) ÷ ${fmt(i)} A = ${ohms(exact)}</span>` +
+        `<span class="calc-result">Use <strong>${ohms(r)}</strong>, giving ${amps(real)}</span>` +
+        `<span class="calc-note">${worst > 0 ? `At the maximum forward voltage it would get ${amps(worst)}.` : `At the maximum forward voltage, ${fmt(n * vfmax)} V, ${n > 1 ? 'they' : 'it'} might not light at all.`} The resistor dissipates ${watts(p)}, ${p < 0.25 ? 'inside a ¼ W part' : 'more than a ¼ W part is rated for'}.</span>`;
+    }
+    wire(calc, update);
+  }
+
+  for (const calc of document.querySelectorAll('.calc[data-calc="divider"]')) {
+    const out = calc.querySelector('.calc-out')!;
+    const update = () => {
+      const vin = num(calc, 'div-vin'), r1 = num(calc, 'div-r1'), r2 = num(calc, 'div-r2'), load = num(calc, 'div-load');
+      if (!(r1 > 0 && r2 > 0 && vin >= 0)) { out.innerHTML = '<span class="calc-note">Enter a supply and two resistances.</span>'; return; }
+      const vout = vin * r2 / (r1 + r2), i = vin / (r1 + r2), rout = r1 * r2 / (r1 + r2);
+      let html = `<span class="calc-result">Unloaded: <strong>${fmt(vout)} V</strong></span>` +
+        `<span class="calc-note">The divider passes ${amps(i)} and wastes ${watts(vin * i)}. Its output resistance is ${ohms(r1)} ∥ ${ohms(r2)} = ${ohms(rout)}.</span>`;
+      if (load > 0) {
+        const vl = vout * load / (rout + load);
+        html += `<span class="calc-result">With the ${ohms(load)} load: <strong>${fmt(vl)} V</strong></span>` +
+          `<span class="calc-note">${fmt(vout)} V × ${ohms(load)} ÷ (${ohms(rout)} + ${ohms(load)}): ${fmt(100 * vl / vout)}% of the unloaded output.</span>`;
+      }
+      out.innerHTML = html;
+    };
+    wire(calc, update);
+  }
+
+  const BAND_HEX = ['#1b1b1b', '#7a4a24', '#c8302a', '#e67a1e', '#f1cf2b', '#3a9a4a', '#2f62c6', '#7b46b8', '#8c8c8c', '#f4f4f0'];
+  const GOLD = '#c9a43b', SILVER = '#c4c8cc';
+  for (const calc of document.querySelectorAll('.calc[data-calc="colour"]')) {
+    const out = calc.querySelector('.calc-out')!, bands = calc.querySelector('.calc-bands')!, five = calc.querySelector<HTMLElement>('.col-five')!;
+    const sel = (id: string) => parseInt(calc.querySelector<HTMLSelectElement>(`#${id}`)!.value, 10);
+    const update = () => {
+      const isFive = calc.querySelector<HTMLInputElement>('input[name="col-n"]:checked')!.value === '5';
+      five.hidden = !isFive;
+      const digits = isFive ? [sel('col-d1'), sel('col-d2'), sel('col-d3')] : [sel('col-d1'), sel('col-d2')];
+      const m = sel('col-m'), tol = sel('col-t');
+      const value = parseInt(digits.join(''), 10) * 10 ** m;
+      // draw the bands: the digits and multiplier clustered at the left, the tolerance set apart at the right
+      const fills = [...digits.map((d) => BAND_HEX[d]), m >= 0 ? BAND_HEX[m] : m === -1 ? GOLD : SILVER];
+      let svg = fills.map((f, k) => `<rect x="${84 + k * 24}" y="10" width="14" height="44" fill="${f}" stroke="#1f2b31" stroke-width="0.6"/>`).join('');
+      const tolFill = { 1: BAND_HEX[1], 2: BAND_HEX[2], 5: GOLD, 10: SILVER } as Record<number, string>;
+      if (tol !== 20) svg += `<rect x="226" y="10" width="14" height="44" fill="${tolFill[tol]}" stroke="#1f2b31" stroke-width="0.6"/>`;
+      bands.innerHTML = svg;
+      const series = inSeries(value, E12) ? 'an E12 value' : inSeries(value, E24) ? 'an E24 value' : null;
+      out.innerHTML =
+        `<span class="calc-sum">${digits.join('')} × ${m >= 0 ? (10 ** m).toLocaleString('en-CA') : m === -1 ? '0.1' : '0.01'}</span>` +
+        `<span class="calc-result"><strong>${ohms(value)}</strong> ±${tol}%</span>` +
+        `<span class="calc-note">Anywhere from ${ohms(value * (1 - tol / 100))} to ${ohms(value * (1 + tol / 100))}.${series ? ` ${ohms(value)} is ${series}.` : ''}</span>`;
+    };
+    wire(calc, update);
+  }
+
+  for (const calc of document.querySelectorAll('.calc[data-calc="antenna"]')) {
+    const out = calc.querySelector('.calc-out')!;
+    const update = () => {
+      const f = num(calc, 'ant-f');
+      if (!(f > 0)) { out.innerHTML = '<span class="calc-note">Enter a frequency in megahertz.</span>'; return; }
+      out.innerHTML =
+        `<span class="calc-result">Half-wave dipole: <strong>${metres(143 / f)}</strong> (143 ÷ ${fmt(f)})</span>` +
+        `<span class="calc-result">Quarter-wave vertical: <strong>${metres(71.3 / f)}</strong> (71.3 ÷ ${fmt(f)})</span>` +
+        `<span class="calc-note">In free space the wavelength is ${metres(300 / f)} and half of it ${metres(150 / f)}; a real wire resonates about 5% shorter.</span>`;
+    };
+    wire(calc, update);
+  }
+</script>

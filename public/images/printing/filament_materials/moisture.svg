@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Water a 1 kg spool absorbs when saturated at 25 °C and 55 percent humidity: PLA Basic 4.3 grams, PETG HF 4.0 grams, TPU 95A HF 10.8 grams. Bambu dries them at 50, 65 and 70 °C for 8 hours.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="780" height="360" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="400.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">Water a 1 kg spool can soak up from damp air, and how to dry it out</text>
+<circle cx="140" cy="160" r="62" fill="#c1bcb3"/>
+<circle cx="140" cy="160" r="48" fill="#38a169"/>
+<circle cx="140" cy="160" r="17" fill="#e6e3dd"/>
+<path d="M 218,111 C 225,120 224,128 218,128 C 212,128 211,120 218,111 Z" fill="#63b3ed" fill-opacity="1.00"/>
+<path d="M 233,111 C 240,120 239,128 233,128 C 227,128 226,120 233,111 Z" fill="#63b3ed" fill-opacity="1.00"/>
+<path d="M 248,111 C 255,120 254,128 248,128 C 242,128 241,120 248,111 Z" fill="#63b3ed" fill-opacity="1.00"/>
+<path d="M 263,111 C 270,120 269,128 263,128 C 257,128 256,120 263,111 Z" fill="#63b3ed" fill-opacity="1.00"/>
+<path d="M 218,133 C 225,142 224,150 218,150 C 212,150 211,142 218,133 Z" fill="#63b3ed" fill-opacity="0.54"/>
+<text x="160.0" y="262.0" font-size="16" fill="#5a676e" text-anchor="middle" font-weight="bold">PLA Basic</text>
+<text x="160.0" y="286.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="normal">4.3 g of water (0.43 %)</text>
+<text x="160.0" y="308.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">dry at 50 °C, 8 h</text>
+<circle cx="400" cy="160" r="62" fill="#c1bcb3"/>
+<circle cx="400" cy="160" r="48" fill="#3182ce"/>
+<circle cx="400" cy="160" r="17" fill="#e6e3dd"/>
+<path d="M 478,111 C 485,120 484,128 478,128 C 472,128 471,120 478,111 Z" fill="#63b3ed" fill-opacity="1.00"/>
+<path d="M 493,111 C 500,120 499,128 493,128 C 487,128 486,120 493,111 Z" fill="#63b3ed" fill-opacity="1.00"/>
+<path d="M 508,111 C 515,120 514,128 508,128 C 502,128 501,120 508,111 Z" fill="#63b3ed" fill-opacity="1.00"/>
+<path d="M 523,111 C 530,120 529,128 523,128 C 517,128 516,120 523,111 Z" fill="#63b3ed" fill-opacity="1.00"/>
+<text x="420.0" y="262.0" font-size="16" fill="#5a676e" text-anchor="middle" font-weight="bold">PETG HF</text>
+<text x="420.0" y="286.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="normal">4.0 g of water (0.40 %)</text>
+<text x="420.0" y="308.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">dry at 65 °C, 8 h</text>
+<circle cx="660" cy="160" r="62" fill="#c1bcb3"/>
+<circle cx="660" cy="160" r="48" fill="#d53f8c"/>
+<circle cx="660" cy="160" r="17" fill="#e6e3dd"/>
+<path d="M 738,111 C 745,120 744,128 738,128 C 732,128 731,120 738,111 Z" fill="#63b3ed" fill-opacity="1.00"/>
+<path d="M 753,111 C 760,120 759,128 753,128 C 747,128 746,120 753,111 Z" fill="#63b3ed" fill-opacity="1.00"/>
+<path d="M 768,111 C 775,120 774,128 768,128 C 762,128 761,120 768,111 Z" fill="#63b3ed" fill-opacity="1.00"/>
+<path d="M 783,111 C 790,120 789,128 783,128 C 777,128 776,120 783,111 Z" fill="#63b3ed" fill-opacity="1.00"/>
+<path d="M 738,133 C 745,142 744,150 738,150 C 732,150 731,142 738,133 Z" fill="#63b3ed" fill-opacity="1.00"/>
+<path d="M 753,133 C 760,142 759,150 753,150 C 747,150 746,142 753,133 Z" fill="#63b3ed" fill-opacity="1.00"/>
+<path d="M 768,133 C 775,142 774,150 768,150 C 762,150 761,142 768,133 Z" fill="#63b3ed" fill-opacity="1.00"/>
+<path d="M 783,133 C 790,142 789,150 783,150 C 777,150 776,142 783,133 Z" fill="#63b3ed" fill-opacity="1.00"/>
+<path d="M 738,155 C 745,164 744,172 738,172 C 732,172 731,164 738,155 Z" fill="#63b3ed" fill-opacity="1.00"/>
+<path d="M 753,155 C 760,164 759,172 753,172 C 747,172 746,164 753,155 Z" fill="#63b3ed" fill-opacity="1.00"/>
+<path d="M 768,155 C 775,164 774,172 768,172 C 762,172 761,164 768,155 Z" fill="#63b3ed" fill-opacity="0.87"/>
+<text x="680.0" y="262.0" font-size="16" fill="#5a676e" text-anchor="middle" font-weight="bold">TPU 95A HF</text>
+<text x="680.0" y="286.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="normal">10.8 g of water (1.08 %)</text>
+<text x="680.0" y="308.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">dry at 70 °C, 8 h</text>
+<text x="400.0" y="346.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">Saturated at 25 °C and 55 % humidity, from Bambu's datasheets. Each drop is about a gram. Store below 20 % humidity.</text>
+</svg>

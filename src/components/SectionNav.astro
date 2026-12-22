@@ -1,0 +1,34 @@
+---
+// A section's topics in reading order; the current topic is open.
+import { STRUCTURE, type Page } from '../data/structure';
+import { SECTIONS, type SectionKey } from '../data/sections';
+
+interface Props { section: SectionKey; current?: string }
+const { section, current } = Astro.props;
+const s = STRUCTURE[section];
+const isCurrent = (p: Page | null) => p?.slug === current;
+const holds = (pages: Page[], overview: Page | null) => isCurrent(overview) || pages.some(isCurrent);
+const link = (p: Page) => ({ href: p.url, 'aria-current': isCurrent(p) ? 'page' : undefined });
+---
+<nav class="section-nav" aria-label={`${SECTIONS[section].name} contents`}>
+  <p class="nav-section"><a href={`/${section}/`}>{SECTIONS[section].name}</a></p>
+  {s.start && <p class="nav-start"><a {...link(s.start)}>Start here</a></p>}
+  {s.topics.map((t) => (
+    <details open={holds(t.pages, t.overview) || undefined}>
+      <summary>{t.name}</summary>
+      {t.overview && <p class="nav-overview"><a {...link(t.overview)}>Overview</a></p>}
+      <ol>
+        {t.pages.map((p) => <li><a {...link(p)}>{p.title}</a></li>)}
+      </ol>
+    </details>
+  ))}
+  {s.shelf && (
+    <details class="nav-shelf" open={holds(s.shelf.pages, s.shelf.overview) || undefined}>
+      <summary>{s.shelf.name}</summary>
+      {s.shelf.overview && <p class="nav-overview"><a {...link(s.shelf.overview)}>Overview</a></p>}
+      <ul>
+        {s.shelf.pages.map((p) => <li><a {...link(p)}>{p.title}</a></li>)}
+      </ul>
+    </details>
+  )}
+</nav>

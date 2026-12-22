@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>A decision tree for hearing a distress call, MAYDAY or SOS. If you can help: stop your own contact, acknowledge the station in distress, get its location, find out what help it needs, and relay to authorities as needed. If you can't help directly: contact the authorities and keep listening, maintaining watch in case you're needed, staying off the frequency unless you can add something.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="15" y="15" width="870" height="410" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="48.0" font-size="16" fill="#846003" text-anchor="middle" font-weight="bold">If you hear a distress call</text>
+<ellipse cx="460.5" cy="145.0" rx="136.5" ry="5.4" fill="#000000" fill-opacity="0.4"/>
+<polygon points="330.0,96.0 570.0,96.0 591.0,82.5 351.0,82.5" fill="#fca6a6" data-shade="1"/>
+<rect x="330.0" y="96.0" width="240.0" height="44.0" fill="#fc8181"/>
+<rect x="330.0" y="96.0" width="240.0" height="44.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="570.0,140.0 570.0,96.0 591.0,82.5 591.0,126.5" fill="#8a4646" data-shade="1"/>
+<text x="450.0" y="114.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">MAYDAY or SOS heard</text>
+<path d="M 400 160 L 230 230" stroke="#73848d" stroke-width="2.5"/>
+<path d="M 500 160 L 670 230" stroke="#73848d" stroke-width="2.5"/>
+<text x="290.0" y="190.0" font-size="12" fill="#2a7348" text-anchor="end" font-weight="bold">you can help</text>
+<text x="610.0" y="190.0" font-size="12" fill="#8f5c06" text-anchor="start" font-weight="bold">you can't help directly</text>
+<ellipse cx="240.5" cy="295.0" rx="156.5" ry="5.4" fill="#000000" fill-opacity="0.4"/>
+<polygon points="90.0,246.0 370.0,246.0 391.0,232.5 111.0,232.5" fill="#7ecfa0" data-shade="1"/>
+<rect x="90.0" y="246.0" width="280.0" height="44.0" fill="#48bb78"/>
+<rect x="90.0" y="246.0" width="280.0" height="44.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="370.0,290.0 370.0,246.0 391.0,232.5 391.0,276.5" fill="#276642" data-shade="1"/>
+<text x="230.0" y="264.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">stop your own contact</text>
+<text x="230.0" y="330.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">acknowledge the station in distress</text>
+<text x="230.0" y="352.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">get its location</text>
+<text x="230.0" y="374.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">find out what help it needs</text>
+<text x="230.0" y="396.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">relay to authorities as needed</text>
+<ellipse cx="680.5" cy="295.0" rx="156.5" ry="5.4" fill="#000000" fill-opacity="0.4"/>
+<polygon points="530.0,246.0 810.0,246.0 831.0,232.5 551.0,232.5" fill="#f8bb54" data-shade="1"/>
+<rect x="530.0" y="246.0" width="280.0" height="44.0" fill="#f59e0b"/>
+<rect x="530.0" y="246.0" width="280.0" height="44.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="810.0,290.0 810.0,246.0 831.0,232.5 831.0,276.5" fill="#865606" data-shade="1"/>
+<text x="670.0" y="264.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">contact the authorities</text>
+<text x="670.0" y="330.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">keep listening: maintain watch</text>
+<text x="670.0" y="352.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">in case you're needed</text>
+<text x="670.0" y="374.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">stay off the frequency</text>
+<text x="670.0" y="396.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">unless you can add something</text>
+</svg>

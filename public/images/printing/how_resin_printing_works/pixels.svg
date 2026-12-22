@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>A one-millimetre square three times. The A1 mini's 0.42 mm lines fit about 2.4 across it. The original Bean's 47 micrometre pixels fit 21 across, and the Bean HR's 31 micrometre pixels 32 across.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="780" height="430" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="400.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">One square millimetre, seen from above: the finest step each machine can make</text>
+<rect x="50" y="90" width="240" height="240" fill="#ffffff" stroke="#1a202c" stroke-width="1.5"/>
+<rect x="50.0" y="90" width="98.8" height="240" rx="8" fill="#38a169" fill-opacity="0.85"/>
+<rect x="150.8" y="90" width="98.8" height="240" rx="8" fill="#38a169" fill-opacity="0.85"/>
+<rect x="251.6" y="90" width="36.4" height="240" rx="8" fill="#38a169" fill-opacity="0.85"/>
+<text x="170.0" y="360.0" font-size="16" fill="#5a676e" text-anchor="middle" font-weight="bold">A1 mini line</text>
+<text x="170.0" y="382.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">0.42 mm lines: 2.4 across</text>
+<rect x="300" y="90" width="240" height="240" fill="#ffffff" stroke="#1a202c" stroke-width="1.5"/>
+<line x1="300.0" y1="90" x2="300.0" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="300" y1="90.0" x2="540" y2="90.0" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="311.3" y1="90" x2="311.3" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="300" y1="101.3" x2="540" y2="101.3" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="322.6" y1="90" x2="322.6" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="300" y1="112.6" x2="540" y2="112.6" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="333.8" y1="90" x2="333.8" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="300" y1="123.8" x2="540" y2="123.8" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="345.1" y1="90" x2="345.1" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="300" y1="135.1" x2="540" y2="135.1" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="356.4" y1="90" x2="356.4" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="300" y1="146.4" x2="540" y2="146.4" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="367.7" y1="90" x2="367.7" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="300" y1="157.7" x2="540" y2="157.7" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="379.0" y1="90" x2="379.0" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="300" y1="169.0" x2="540" y2="169.0" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="390.2" y1="90" x2="390.2" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="300" y1="180.2" x2="540" y2="180.2" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="401.5" y1="90" x2="401.5" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="300" y1="191.5" x2="540" y2="191.5" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="412.8" y1="90" x2="412.8" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="300" y1="202.8" x2="540" y2="202.8" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="424.1" y1="90" x2="424.1" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="300" y1="214.1" x2="540" y2="214.1" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="435.4" y1="90" x2="435.4" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="300" y1="225.4" x2="540" y2="225.4" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="446.6" y1="90" x2="446.6" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="300" y1="236.6" x2="540" y2="236.6" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="457.9" y1="90" x2="457.9" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="300" y1="247.9" x2="540" y2="247.9" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="469.2" y1="90" x2="469.2" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="300" y1="259.2" x2="540" y2="259.2" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="480.5" y1="90" x2="480.5" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="300" y1="270.5" x2="540" y2="270.5" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="491.8" y1="90" x2="491.8" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="300" y1="281.8" x2="540" y2="281.8" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="503.0" y1="90" x2="503.0" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="300" y1="293.0" x2="540" y2="293.0" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="514.3" y1="90" x2="514.3" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="300" y1="304.3" x2="540" y2="304.3" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="525.6" y1="90" x2="525.6" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="300" y1="315.6" x2="540" y2="315.6" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="536.9" y1="90" x2="536.9" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="300" y1="326.9" x2="540" y2="326.9" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<text x="420.0" y="360.0" font-size="16" fill="#5a676e" text-anchor="middle" font-weight="bold">Bean</text>
+<text x="420.0" y="382.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">47 µm pixels: 21 across</text>
+<rect x="550" y="90" width="240" height="240" fill="#ffffff" stroke="#1a202c" stroke-width="1.5"/>
+<line x1="550.0" y1="90" x2="550.0" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="90.0" x2="790" y2="90.0" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="557.4" y1="90" x2="557.4" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="97.4" x2="790" y2="97.4" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="564.9" y1="90" x2="564.9" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="104.9" x2="790" y2="104.9" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="572.3" y1="90" x2="572.3" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="112.3" x2="790" y2="112.3" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="579.8" y1="90" x2="579.8" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="119.8" x2="790" y2="119.8" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="587.2" y1="90" x2="587.2" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="127.2" x2="790" y2="127.2" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="594.6" y1="90" x2="594.6" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="134.6" x2="790" y2="134.6" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="602.1" y1="90" x2="602.1" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="142.1" x2="790" y2="142.1" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="609.5" y1="90" x2="609.5" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="149.5" x2="790" y2="149.5" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="617.0" y1="90" x2="617.0" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="157.0" x2="790" y2="157.0" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="624.4" y1="90" x2="624.4" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="164.4" x2="790" y2="164.4" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="631.8" y1="90" x2="631.8" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="171.8" x2="790" y2="171.8" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="639.3" y1="90" x2="639.3" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="179.3" x2="790" y2="179.3" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="646.7" y1="90" x2="646.7" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="186.7" x2="790" y2="186.7" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="654.2" y1="90" x2="654.2" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="194.2" x2="790" y2="194.2" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="661.6" y1="90" x2="661.6" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="201.6" x2="790" y2="201.6" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="669.0" y1="90" x2="669.0" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="209.0" x2="790" y2="209.0" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="676.5" y1="90" x2="676.5" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="216.5" x2="790" y2="216.5" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="683.9" y1="90" x2="683.9" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="223.9" x2="790" y2="223.9" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="691.4" y1="90" x2="691.4" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="231.4" x2="790" y2="231.4" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="698.8" y1="90" x2="698.8" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="238.8" x2="790" y2="238.8" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="706.2" y1="90" x2="706.2" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="246.2" x2="790" y2="246.2" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="713.7" y1="90" x2="713.7" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="253.7" x2="790" y2="253.7" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="721.1" y1="90" x2="721.1" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="261.1" x2="790" y2="261.1" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="728.6" y1="90" x2="728.6" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="268.6" x2="790" y2="268.6" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="736.0" y1="90" x2="736.0" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="276.0" x2="790" y2="276.0" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="743.4" y1="90" x2="743.4" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="283.4" x2="790" y2="283.4" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="750.9" y1="90" x2="750.9" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="290.9" x2="790" y2="290.9" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="758.3" y1="90" x2="758.3" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="298.3" x2="790" y2="298.3" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="765.8" y1="90" x2="765.8" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="305.8" x2="790" y2="305.8" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="773.2" y1="90" x2="773.2" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="313.2" x2="790" y2="313.2" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="780.6" y1="90" x2="780.6" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="320.6" x2="790" y2="320.6" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="788.1" y1="90" x2="788.1" y2="330" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<line x1="550" y1="328.1" x2="790" y2="328.1" stroke="#5a3d8a" stroke-width="0.7" stroke-opacity="0.6"/>
+<text x="670.0" y="360.0" font-size="16" fill="#5a676e" text-anchor="middle" font-weight="bold">Bean HR</text>
+<text x="670.0" y="382.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">31 µm pixels: 32 across</text>
+<text x="400.0" y="428.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">Each square is 1 × 1 mm, to scale. Pixel sizes from Kudo3D's Bean manual (original) and Bean page (HR).</text>
+</svg>

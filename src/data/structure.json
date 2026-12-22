@@ -1,0 +1,1169 @@
+{
+  "sections": {
+    "electronics": {
+      "topics": [
+        {
+          "name": "Circuit Foundations",
+          "overview": {
+            "title": "Overview",
+            "slug": "circuit_foundations",
+            "url": "/electronics/circuit_foundations/"
+          },
+          "pages": [
+            {
+              "title": "Conductors, Insulators, and Semiconductors",
+              "slug": "conductors_and_insulators",
+              "url": "/electronics/conductors_and_insulators/"
+            },
+            {
+              "title": "What Is Electricity?",
+              "slug": "what_is_electricity",
+              "url": "/electronics/what_is_electricity/"
+            },
+            {
+              "title": "Metric Prefixes and Units",
+              "slug": "metric_prefixes",
+              "url": "/electronics/metric_prefixes/"
+            },
+            {
+              "title": "Voltage",
+              "slug": "voltage",
+              "url": "/electronics/voltage/"
+            },
+            {
+              "title": "Current",
+              "slug": "current",
+              "url": "/electronics/current/"
+            },
+            {
+              "title": "Resistance and Conductance",
+              "slug": "resistance",
+              "url": "/electronics/resistance/"
+            },
+            {
+              "title": "Ohm's Law and Power",
+              "slug": "ohms_law",
+              "url": "/electronics/ohms_law/"
+            },
+            {
+              "title": "Open Circuits, Short Circuits, and Fuses",
+              "slug": "open_short_fuses",
+              "url": "/electronics/open_short_fuses/"
+            },
+            {
+              "title": "AC vs DC",
+              "slug": "ac_dc",
+              "url": "/electronics/ac_dc/"
+            },
+            {
+              "title": "Magnetism and Electromagnetism",
+              "slug": "magnetism",
+              "url": "/electronics/magnetism/"
+            },
+            {
+              "title": "Series and Parallel Circuits",
+              "slug": "series_and_parallel",
+              "url": "/electronics/series_and_parallel/"
+            },
+            {
+              "title": "Voltage Dividers",
+              "slug": "voltage_divider",
+              "url": "/electronics/voltage_divider/"
+            },
+            {
+              "title": "Capacitors",
+              "slug": "capacitors",
+              "url": "/electronics/capacitors/"
+            },
+            {
+              "title": "Inductors",
+              "slug": "inductors",
+              "url": "/electronics/inductors/"
+            }
+          ],
+          "lede": "Every circuit is a push, a flow, and something in the way. This topic builds those three ideas from the atom up, then uses them on everything that follows: power and heat, faults and fuses, alternating current, magnetism, and the two components that store energy.",
+          "summary": "Every circuit is a push, a flow, and something in the way.",
+          "stages": [
+            {
+              "name": "What Electricity Is Made Of",
+              "slugs": [
+                "conductors_and_insulators",
+                "what_is_electricity",
+                "metric_prefixes"
+              ]
+            },
+            {
+              "name": "The Three Quantities",
+              "slugs": [
+                "voltage",
+                "current",
+                "resistance"
+              ]
+            },
+            {
+              "name": "Putting Them to Work",
+              "slugs": [
+                "ohms_law",
+                "open_short_fuses"
+              ]
+            },
+            {
+              "name": "Beyond Steady DC",
+              "slugs": [
+                "ac_dc",
+                "magnetism"
+              ]
+            },
+            {
+              "name": "Combining and Storing",
+              "slugs": [
+                "series_and_parallel",
+                "voltage_divider",
+                "capacitors",
+                "inductors"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Reading Circuits",
+          "overview": null,
+          "pages": [
+            {
+              "title": "How to Read a Schematic",
+              "slug": "reading_schematics",
+              "url": "/electronics/reading_schematics/"
+            }
+          ],
+          "lede": "",
+          "summary": "",
+          "stages": [
+            {
+              "name": "Reading Circuits",
+              "slugs": [
+                "reading_schematics"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Components",
+          "overview": {
+            "title": "Overview",
+            "slug": "components",
+            "url": "/electronics/components/"
+          },
+          "pages": [
+            {
+              "title": "Resistor Color Codes",
+              "slug": "resistor_color_codes",
+              "url": "/electronics/resistor_color_codes/"
+            },
+            {
+              "title": "Resistor Types",
+              "slug": "resistor_types",
+              "url": "/electronics/resistor_types/"
+            },
+            {
+              "title": "Diodes and LEDs",
+              "slug": "diodes_and_leds",
+              "url": "/electronics/diodes_and_leds/"
+            },
+            {
+              "title": "Transistors",
+              "slug": "transistors",
+              "url": "/electronics/transistors/"
+            },
+            {
+              "title": "Vacuum Tubes",
+              "slug": "vacuum_tubes",
+              "url": "/electronics/vacuum_tubes/"
+            },
+            {
+              "title": "Temperature Sensors",
+              "slug": "temperature_sensors",
+              "url": "/electronics/temperature_sensors/"
+            },
+            {
+              "title": "Package Types",
+              "slug": "package_types",
+              "url": "/electronics/package_types/"
+            }
+          ],
+          "lede": "Circuit Foundations explains what electricity does. This topic is about the parts you actually hold: what's inside each one, how to read its markings, and how to choose the right one from a datasheet, the manufacturer's specification document for a part.",
+          "summary": "Circuit Foundations explains what electricity does.",
+          "stages": [
+            {
+              "name": "Resistors",
+              "slugs": [
+                "resistor_color_codes",
+                "resistor_types"
+              ]
+            },
+            {
+              "name": "Valves for Current",
+              "slugs": [
+                "diodes_and_leds",
+                "transistors",
+                "vacuum_tubes"
+              ]
+            },
+            {
+              "name": "Sensors and Packages",
+              "slugs": [
+                "temperature_sensors",
+                "package_types"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Microcontrollers",
+          "overview": {
+            "title": "Overview",
+            "slug": "microcontrollers",
+            "url": "/electronics/microcontrollers/"
+          },
+          "pages": [
+            {
+              "title": "What Is an Arduino?",
+              "slug": "what_is_an_arduino",
+              "url": "/electronics/what_is_an_arduino/"
+            },
+            {
+              "title": "Digital Pins",
+              "slug": "digital_io",
+              "url": "/electronics/digital_io/"
+            },
+            {
+              "title": "Blink an LED",
+              "slug": "blink_an_led",
+              "url": "/electronics/blink_an_led/"
+            },
+            {
+              "title": "Pull-up and Pull-down Resistors",
+              "slug": "pull_resistors",
+              "url": "/electronics/pull_resistors/"
+            },
+            {
+              "title": "Reading an Analog Sensor",
+              "slug": "analog_input",
+              "url": "/electronics/analog_input/"
+            },
+            {
+              "title": "Building a Threshold Ladder",
+              "slug": "threshold_output",
+              "url": "/electronics/threshold_output/"
+            }
+          ],
+          "lede": "A microcontroller is a tiny computer that runs one program and connects straight to circuits through its pins. This topic uses an Arduino Uno to go from an empty board to a project that measures temperature and shows the result on a row of LEDs.",
+          "summary": "A microcontroller is a tiny computer that runs one program and connects straight to circuits through its pins.",
+          "stages": [
+            {
+              "name": "Meet the Board",
+              "slugs": [
+                "what_is_an_arduino",
+                "digital_io"
+              ]
+            },
+            {
+              "name": "Outputs and Inputs",
+              "slugs": [
+                "blink_an_led",
+                "pull_resistors"
+              ]
+            },
+            {
+              "name": "Measuring the World",
+              "slugs": [
+                "analog_input",
+                "threshold_output"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Communication",
+          "overview": {
+            "title": "Overview",
+            "slug": "communication",
+            "url": "/electronics/communication/"
+          },
+          "pages": [
+            {
+              "title": "Serial Communication",
+              "slug": "serial_communication",
+              "url": "/electronics/serial_communication/"
+            },
+            {
+              "title": "I²C",
+              "slug": "i2c",
+              "url": "/electronics/i2c/"
+            },
+            {
+              "title": "SPI",
+              "slug": "spi",
+              "url": "/electronics/spi/"
+            }
+          ],
+          "lede": "A microcontroller rarely works alone. It reports to a computer, reads sensors that do their own measuring, and drives displays, all by sending bits one at a time down a wire or two. This topic covers how those conversations work at the level of the voltages on the wires, and how to wire and code them on an Arduino.",
+          "summary": "A microcontroller rarely works alone.",
+          "stages": [
+            {
+              "name": "Point to Point",
+              "slugs": [
+                "serial_communication"
+              ]
+            },
+            {
+              "name": "Shared Buses",
+              "slugs": [
+                "i2c",
+                "spi"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Power",
+          "overview": {
+            "title": "Overview",
+            "slug": "power",
+            "url": "/electronics/power/"
+          },
+          "pages": [
+            {
+              "title": "Cells and Batteries",
+              "slug": "batteries",
+              "url": "/electronics/batteries/"
+            },
+            {
+              "title": "Voltage Regulators",
+              "slug": "voltage_regulators",
+              "url": "/electronics/voltage_regulators/"
+            }
+          ],
+          "lede": "Every circuit in this section needs a steady voltage from somewhere. This topic covers both ends of that: the chemistry that stores energy in a battery, and the regulators and supplies that turn a sagging battery or a wall outlet into the exact voltage a circuit wants. The wall-outlet side lives in Voltage Regulators, and the bench supply that powers projects has its own tool page.",
+          "summary": "Every circuit in this section needs a steady voltage from somewhere.",
+          "stages": [
+            {
+              "name": "Storing It",
+              "slugs": [
+                "batteries"
+              ]
+            },
+            {
+              "name": "Steadying It",
+              "slugs": [
+                "voltage_regulators"
+              ]
+            }
+          ]
+        }
+      ],
+      "shelf": {
+        "name": "Practical Tools",
+        "overview": {
+          "title": "Overview",
+          "slug": "practical_tools",
+          "url": "/electronics/practical_tools/"
+        },
+        "pages": [
+          {
+            "title": "Breadboards",
+            "slug": "tools/breadboards",
+            "url": "/electronics/tools/breadboards/"
+          },
+          {
+            "title": "arduino-cli",
+            "slug": "tools/arduino_cli",
+            "url": "/electronics/tools/arduino_cli/"
+          },
+          {
+            "title": "Using a Multimeter",
+            "slug": "tools/multimeter",
+            "url": "/electronics/tools/multimeter/"
+          },
+          {
+            "title": "Bench Power Supplies",
+            "slug": "tools/bench_power_supply",
+            "url": "/electronics/tools/bench_power_supply/"
+          },
+          {
+            "title": "Soldering",
+            "slug": "tools/soldering",
+            "url": "/electronics/tools/soldering/"
+          },
+          {
+            "title": "Flashcards",
+            "slug": "tools/flashcards",
+            "url": "/electronics/tools/flashcards/"
+          }
+        ],
+        "lede": "",
+        "summary": "",
+        "stages": [
+          {
+            "name": "Practical Tools",
+            "slugs": [
+              "tools/breadboards",
+              "tools/arduino_cli",
+              "tools/multimeter",
+              "tools/bench_power_supply",
+              "tools/soldering",
+              "tools/flashcards"
+            ]
+          }
+        ]
+      },
+      "start": null
+    },
+    "radio": {
+      "topics": [
+        {
+          "name": "Getting Licensed",
+          "overview": {
+            "title": "Overview",
+            "slug": "getting_licensed",
+            "url": "/radio/getting_licensed/"
+          },
+          "pages": [
+            {
+              "title": "Getting Your Certificate",
+              "slug": "getting_your_certificate",
+              "url": "/radio/getting_your_certificate/"
+            },
+            {
+              "title": "What You May Transmit",
+              "slug": "what_you_may_transmit",
+              "url": "/radio/what_you_may_transmit/"
+            },
+            {
+              "title": "What You May Say",
+              "slug": "what_you_may_say",
+              "url": "/radio/what_you_may_say/"
+            },
+            {
+              "title": "Across Borders",
+              "slug": "across_borders",
+              "url": "/radio/across_borders/"
+            },
+            {
+              "title": "Who Enforces the Rules",
+              "slug": "who_enforces_the_rules",
+              "url": "/radio/who_enforces_the_rules/"
+            },
+            {
+              "title": "Antennas and Neighbours",
+              "slug": "antennas_and_neighbours",
+              "url": "/radio/antennas_and_neighbours/"
+            }
+          ],
+          "lede": "Every transmission on the amateur bands in Canada rests on one document: the Amateur Radio Operator Certificate. This topic covers how to earn it, what each qualification allows, and the rules in RBR-4 that every transmission has to follow. It's also section B-001 of the Basic exam, a quarter of the questions: 25 of the 100, as the question-bank deck page breaks down.",
+          "summary": "Every transmission on the amateur bands in Canada rests on one document: the Amateur Radio Operator Certificate.",
+          "stages": [
+            {
+              "name": "The Certificate",
+              "slugs": [
+                "getting_your_certificate"
+              ]
+            },
+            {
+              "name": "Using It",
+              "slugs": [
+                "what_you_may_transmit",
+                "what_you_may_say",
+                "across_borders",
+                "who_enforces_the_rules",
+                "antennas_and_neighbours"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Radio Fundamentals",
+          "overview": {
+            "title": "Overview",
+            "slug": "radio_fundamentals",
+            "url": "/radio/radio_fundamentals/"
+          },
+          "pages": [
+            {
+              "title": "What Is a Radio Wave?",
+              "slug": "what_is_a_radio_wave",
+              "url": "/radio/what_is_a_radio_wave/"
+            },
+            {
+              "title": "Decibels",
+              "slug": "decibels",
+              "url": "/radio/decibels/"
+            },
+            {
+              "title": "Reactance and Impedance",
+              "slug": "reactance_and_impedance",
+              "url": "/radio/reactance_and_impedance/"
+            },
+            {
+              "title": "Resonance and Tuned Circuits",
+              "slug": "resonance",
+              "url": "/radio/resonance/"
+            },
+            {
+              "title": "Modulation",
+              "slug": "modulation",
+              "url": "/radio/modulation/"
+            },
+            {
+              "title": "Transmitters and Receivers",
+              "slug": "transmitters_and_receivers",
+              "url": "/radio/transmitters_and_receivers/"
+            }
+          ],
+          "lede": "Everything an antenna, a feedline, or a receiver does comes down to a few ideas about signals: how fast they alternate, how long each wave is, and how strong they are compared with something else. This topic covers that theory, the radio-specific part of the Basic exam's sections B-004 and B-005.",
+          "summary": "Everything an antenna, a feedline, or a receiver does comes down to a few ideas about signals: how fast they alternate, how long each wave is, and how strong they are compared with something else.",
+          "stages": [
+            {
+              "name": "Describing a Signal",
+              "slugs": [
+                "what_is_a_radio_wave",
+                "decibels"
+              ]
+            },
+            {
+              "name": "Coils and Capacitors",
+              "slugs": [
+                "reactance_and_impedance",
+                "resonance"
+              ]
+            },
+            {
+              "name": "Carrying Information",
+              "slugs": [
+                "modulation",
+                "transmitters_and_receivers"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Antennas & Feedlines",
+          "overview": {
+            "title": "Overview",
+            "slug": "antennas_and_feedlines",
+            "url": "/radio/antennas_and_feedlines/"
+          },
+          "pages": [
+            {
+              "title": "Feedlines",
+              "slug": "feedlines",
+              "url": "/radio/feedlines/"
+            },
+            {
+              "title": "SWR and Matching",
+              "slug": "swr_and_matching",
+              "url": "/radio/swr_and_matching/"
+            },
+            {
+              "title": "Dipoles and Verticals",
+              "slug": "dipoles_and_verticals",
+              "url": "/radio/dipoles_and_verticals/"
+            },
+            {
+              "title": "Beam Antennas",
+              "slug": "beam_antennas",
+              "url": "/radio/beam_antennas/"
+            }
+          ],
+          "lede": "A transmitter's power is only useful once it leaves the antenna, and on the way it passes through a feedline that can lose much of it and a junction that can reflect it. This topic covers that path: the cable, the match, and the antenna itself. It's section B-006 of the Basic exam.",
+          "summary": "A transmitter's power is only useful once it leaves the antenna, and on the way it passes through a feedline that can lose much of it and a junction that can reflect it.",
+          "stages": [
+            {
+              "name": "Feedlines",
+              "slugs": [
+                "feedlines",
+                "swr_and_matching"
+              ]
+            },
+            {
+              "name": "Antennas",
+              "slugs": [
+                "dipoles_and_verticals",
+                "beam_antennas"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Propagation",
+          "overview": {
+            "title": "Overview",
+            "slug": "propagation",
+            "url": "/radio/propagation/"
+          },
+          "pages": [
+            {
+              "title": "Ground Wave and Line of Sight",
+              "slug": "ground_and_line_of_sight",
+              "url": "/radio/ground_and_line_of_sight/"
+            },
+            {
+              "title": "The Ionosphere and Skip",
+              "slug": "ionosphere_and_skip",
+              "url": "/radio/ionosphere_and_skip/"
+            },
+            {
+              "title": "The Sun and Propagation",
+              "slug": "sun_and_propagation",
+              "url": "/radio/sun_and_propagation/"
+            }
+          ],
+          "lede": "Once a signal leaves the antenna, the Earth and the sky decide where it goes. Low frequencies creep along the ground, VHF and UHF travel in straight lines, and HF signals bounce between the ionosphere and the Earth to reach the other side of the world, all depending on the hour, the season, and the sun. This topic covers how, and it's section B-007 of the Basic exam.",
+          "summary": "Once a signal leaves the antenna, the Earth and the sky decide where it goes.",
+          "stages": [
+            {
+              "name": "Near the Ground",
+              "slugs": [
+                "ground_and_line_of_sight"
+              ]
+            },
+            {
+              "name": "Off the Sky",
+              "slugs": [
+                "ionosphere_and_skip",
+                "sun_and_propagation"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "On the Air",
+          "overview": {
+            "title": "Overview",
+            "slug": "on_the_air",
+            "url": "/radio/on_the_air/"
+          },
+          "pages": [
+            {
+              "title": "The Amateur's Code: Ethics on the Air",
+              "slug": "amateurs_code",
+              "url": "/radio/amateurs_code/"
+            },
+            {
+              "title": "Repeaters and Simplex",
+              "slug": "repeaters_and_simplex",
+              "url": "/radio/repeaters_and_simplex/"
+            },
+            {
+              "title": "Making a Voice Contact",
+              "slug": "making_a_voice_contact",
+              "url": "/radio/making_a_voice_contact/"
+            },
+            {
+              "title": "Morse Code and Q-Codes",
+              "slug": "morse_and_q_codes",
+              "url": "/radio/morse_and_q_codes/"
+            },
+            {
+              "title": "Emergencies on the Air",
+              "slug": "emergencies_on_the_air",
+              "url": "/radio/emergencies_on_the_air/"
+            },
+            {
+              "title": "Logs, Maps, and Time",
+              "slug": "logs_maps_and_time",
+              "url": "/radio/logs_maps_and_time/"
+            }
+          ],
+          "lede": "Knowing the rules and the physics gets you a certificate; operating well gets you contacts. This topic covers how amateurs actually use the air: the codes of conduct everyone follows, how repeaters and simplex work, and the procedures for calling, answering, and reporting signals. It's section B-002 of the Basic exam.",
+          "summary": "Knowing the rules and the physics gets you a certificate; operating well gets you contacts.",
+          "stages": [
+            {
+              "name": "Conduct",
+              "slugs": [
+                "amateurs_code"
+              ]
+            },
+            {
+              "name": "Local Operating",
+              "slugs": [
+                "repeaters_and_simplex",
+                "making_a_voice_contact",
+                "morse_and_q_codes"
+              ]
+            },
+            {
+              "name": "When It Matters",
+              "slugs": [
+                "emergencies_on_the_air"
+              ]
+            },
+            {
+              "name": "Records",
+              "slugs": [
+                "logs_maps_and_time"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Station & Safety",
+          "overview": {
+            "title": "Overview",
+            "slug": "station_and_safety",
+            "url": "/radio/station_and_safety/"
+          },
+          "pages": [
+            {
+              "title": "Setting Up a Station",
+              "slug": "setting_up_a_station",
+              "url": "/radio/setting_up_a_station/"
+            },
+            {
+              "title": "Shack Safety",
+              "slug": "shack_safety",
+              "url": "/radio/shack_safety/"
+            },
+            {
+              "title": "Why Interference Happens",
+              "slug": "why_interference_happens",
+              "url": "/radio/why_interference_happens/"
+            },
+            {
+              "title": "Curing Interference",
+              "slug": "curing_interference",
+              "url": "/radio/curing_interference/"
+            }
+          ],
+          "lede": "A station is more than a radio and an antenna. It shares a neighbourhood with televisions, stereos, and telephones, and it has to keep its operator safe from the voltages and fields it creates. This topic covers both. It starts with the station itself and how to work in it safely, then two articles that together cover section B-008 of the Basic exam, which ISED's question bank calls Interference and Suppression.",
+          "summary": "A station is more than a radio and an antenna.",
+          "stages": [
+            {
+              "name": "The Station",
+              "slugs": [
+                "setting_up_a_station",
+                "shack_safety"
+              ]
+            },
+            {
+              "name": "Interference",
+              "slugs": [
+                "why_interference_happens",
+                "curing_interference"
+              ]
+            }
+          ]
+        }
+      ],
+      "shelf": {
+        "name": "Practical Tools",
+        "overview": null,
+        "pages": [
+          {
+            "title": "Flashcards",
+            "slug": "tools/flashcards",
+            "url": "/radio/tools/flashcards/"
+          },
+          {
+            "title": "Exam Prep: The ISED Question Bank",
+            "slug": "tools/ised_basic_anki_deck",
+            "url": "/radio/tools/ised_basic_anki_deck/"
+          }
+        ],
+        "lede": "",
+        "summary": "",
+        "stages": [
+          {
+            "name": "Practical Tools",
+            "slugs": [
+              "tools/flashcards",
+              "tools/ised_basic_anki_deck"
+            ]
+          }
+        ]
+      },
+      "start": {
+        "title": "Start Here",
+        "slug": "start_here",
+        "url": "/radio/start_here/"
+      }
+    },
+    "cnc": {
+      "topics": [
+        {
+          "name": "Machine Foundations",
+          "overview": null,
+          "pages": [
+            {
+              "title": "Axes and Coordinate Systems",
+              "slug": "axes_and_coordinate_systems",
+              "url": "/cnc/axes_and_coordinate_systems/"
+            }
+          ],
+          "lede": "",
+          "summary": "",
+          "stages": [
+            {
+              "name": "Machine Foundations",
+              "slugs": [
+                "axes_and_coordinate_systems"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Reading G-code",
+          "overview": null,
+          "pages": [
+            {
+              "title": "Reading G-code",
+              "slug": "reading_gcode_basics",
+              "url": "/cnc/reading_gcode_basics/"
+            }
+          ],
+          "lede": "",
+          "summary": "",
+          "stages": [
+            {
+              "name": "Reading G-code",
+              "slugs": [
+                "reading_gcode_basics"
+              ]
+            }
+          ]
+        }
+      ],
+      "shelf": null,
+      "start": null
+    },
+    "printing": {
+      "topics": [
+        {
+          "name": "Printing Basics",
+          "overview": {
+            "title": "Printing Basics",
+            "slug": "printing_basics",
+            "url": "/printing/printing_basics/"
+          },
+          "pages": [
+            {
+              "title": "How FDM Printing Works",
+              "slug": "how_fdm_printing_works",
+              "url": "/printing/how_fdm_printing_works/"
+            },
+            {
+              "title": "Filament Materials",
+              "slug": "filament_materials",
+              "url": "/printing/filament_materials/"
+            },
+            {
+              "title": "Slicing",
+              "slug": "slicing",
+              "url": "/printing/slicing/"
+            },
+            {
+              "title": "First Print and Calibration",
+              "slug": "first_print",
+              "url": "/printing/first_print/"
+            }
+          ],
+          "lede": "A fused-filament printer melts a strand of plastic and draws with it, one thin line at a time, one layer on top of the last. This topic follows that strand from the spool to a finished part, on a Bambu Lab A1 mini: what the machine does to it, what the plastic itself can and can't take, and how a slicer turns a 3D model into the lines the printer draws.",
+          "summary": "A fused-filament printer melts a strand of plastic and draws with it, one thin line at a time, one layer on top of the last.",
+          "stages": [
+            {
+              "name": "The Machine and the Material",
+              "slugs": [
+                "how_fdm_printing_works",
+                "filament_materials"
+              ]
+            },
+            {
+              "name": "From Model to Part",
+              "slugs": [
+                "slicing",
+                "first_print"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Resin Printing",
+          "overview": {
+            "title": "Resin Printing",
+            "slug": "resin_printing",
+            "url": "/printing/resin_printing/"
+          },
+          "pages": [
+            {
+              "title": "How Resin Printing Works",
+              "slug": "how_resin_printing_works",
+              "url": "/printing/how_resin_printing_works/"
+            }
+          ],
+          "lede": "A resin printer doesn't melt or draw anything. It shines light, in the shape of one layer, through the floor of a tray of liquid plastic, and the liquid hardens wherever the light reaches. This topic explains how that works, using the Kudo3D Bean as its example machine: a small, metal-bodied desktop resin printer.",
+          "summary": "A resin printer doesn't melt or draw anything.",
+          "stages": [
+            {
+              "name": "Light Instead of Heat",
+              "slugs": [
+                "how_resin_printing_works"
+              ]
+            }
+          ]
+        }
+      ],
+      "shelf": null,
+      "start": null
+    }
+  },
+  "voyages": [
+    {
+      "slug": "electricity-to-radio",
+      "name": "Electricity to Radio",
+      "summary": "From what a current is to a working station: the electricity radio rests on, in Electronics' own order, then the six radio topics in reading order.",
+      "source": "src/content/radio/start_here.md",
+      "legs": [
+        {
+          "name": "The electricity",
+          "section": "electronics",
+          "stops": [
+            {
+              "title": "Conductors, Insulators, and Semiconductors",
+              "slug": "conductors_and_insulators",
+              "url": "/electronics/conductors_and_insulators/",
+              "section": "electronics",
+              "why": "why antennas are copper and their insulators are ceramic"
+            },
+            {
+              "title": "Metric Prefixes and Units",
+              "slug": "metric_prefixes",
+              "url": "/electronics/metric_prefixes/",
+              "section": "electronics",
+              "why": "every frequency is in kilo-, mega-, or gigahertz; every capacitor in micro- to picofarads"
+            },
+            {
+              "title": "Voltage",
+              "slug": "voltage",
+              "url": "/electronics/voltage/",
+              "section": "electronics",
+              "why": "the push behind every signal, and what electromotive force (EMF) means"
+            },
+            {
+              "title": "Current",
+              "slug": "current",
+              "url": "/electronics/current/",
+              "section": "electronics",
+              "why": "what flows in an antenna, and why current is what hurts"
+            },
+            {
+              "title": "Resistance and Conductance",
+              "slug": "resistance",
+              "url": "/electronics/resistance/",
+              "section": "electronics",
+              "why": "feedline loss starts here, and the exam asks about conductance"
+            },
+            {
+              "title": "Ohm's Law and Power",
+              "slug": "ohms_law",
+              "url": "/electronics/ohms_law/",
+              "section": "electronics",
+              "why": "transmitter power, dummy loads, and the power-law questions"
+            },
+            {
+              "title": "Open Circuits, Short Circuits, and Fuses",
+              "slug": "open_short_fuses",
+              "url": "/electronics/open_short_fuses/",
+              "section": "electronics",
+              "why": "why a radio's power cord is fused, and what a blown fuse is telling you"
+            },
+            {
+              "title": "AC vs DC",
+              "slug": "ac_dc",
+              "url": "/electronics/ac_dc/",
+              "section": "electronics",
+              "why": "frequency, hertz, sine waves, and RMS: the language of every radio signal"
+            },
+            {
+              "title": "Magnetism and Electromagnetism",
+              "slug": "magnetism",
+              "url": "/electronics/magnetism/",
+              "section": "electronics",
+              "why": "coils, transformers, and the fields that become radio waves"
+            },
+            {
+              "title": "Series and Parallel Circuits",
+              "slug": "series_and_parallel",
+              "url": "/electronics/series_and_parallel/",
+              "section": "electronics",
+              "why": "combining resistors, and how a supply shares out its voltage"
+            },
+            {
+              "title": "Capacitors",
+              "slug": "capacitors",
+              "url": "/electronics/capacitors/",
+              "section": "electronics",
+              "why": "stored charge, the RC time constant, and why a capacitor passes AC but blocks DC: half of every tuned circuit"
+            },
+            {
+              "title": "Inductors",
+              "slug": "inductors",
+              "url": "/electronics/inductors/",
+              "section": "electronics",
+              "why": "coils, what sets their inductance, chokes, and the other half of every tuned circuit"
+            },
+            {
+              "title": "Resistor Types",
+              "slug": "resistor_types",
+              "url": "/electronics/resistor_types/",
+              "section": "electronics",
+              "why": "colour codes, tolerance, temperature coefficient, and non-inductive loads"
+            },
+            {
+              "title": "Diodes and LEDs",
+              "slug": "diodes_and_leds",
+              "url": "/electronics/diodes_and_leds/",
+              "section": "electronics",
+              "why": "reverse-polarity protection on a radio's power lead, rectification, Zeners, and detection"
+            },
+            {
+              "title": "Transistors",
+              "slug": "transistors",
+              "url": "/electronics/transistors/",
+              "section": "electronics",
+              "why": "bipolar and field-effect transistors as switches and amplifiers: gain, distortion, and oscillation"
+            },
+            {
+              "title": "Vacuum Tubes",
+              "slug": "vacuum_tubes",
+              "url": "/electronics/vacuum_tubes/",
+              "section": "electronics",
+              "why": "cathode, grid, and plate; why a triode resembles a FET, and why high-power amplifiers still use tubes"
+            },
+            {
+              "title": "Cells and Batteries",
+              "slug": "batteries",
+              "url": "/electronics/batteries/",
+              "section": "electronics",
+              "why": "powering a handheld or a portable station, and battery safety"
+            },
+            {
+              "title": "Voltage Regulators",
+              "slug": "voltage_regulators",
+              "url": "/electronics/voltage_regulators/",
+              "section": "electronics",
+              "why": "the four stages of a linear power supply, why the regulator needs a heat sink, and linear versus switching supplies (and their noise)"
+            }
+          ]
+        },
+        {
+          "name": "The radio topics",
+          "section": "radio",
+          "stops": [
+            {
+              "title": "Getting Licensed",
+              "slug": "getting_licensed",
+              "url": "/radio/getting_licensed/",
+              "section": "radio",
+              "why": "the certificate, the exam, call signs, and the regulations (B-001). It needs no electricity, so it's the natural place to begin.",
+              "count": 6
+            },
+            {
+              "title": "Radio Fundamentals",
+              "slug": "radio_fundamentals",
+              "url": "/radio/radio_fundamentals/",
+              "section": "radio",
+              "why": "radio waves, decibels, reactance, resonance, modulation, and how transmitters and receivers work (the radio-specific parts of B-005, and the transmitter and receiver questions in B-003).",
+              "count": 6
+            },
+            {
+              "title": "Antennas & Feedlines",
+              "slug": "antennas_and_feedlines",
+              "url": "/radio/antennas_and_feedlines/",
+              "section": "radio",
+              "why": "coax, standing wave ratio (SWR), matching, dipoles, verticals, and beams (B-006).",
+              "count": 4
+            },
+            {
+              "title": "Propagation",
+              "slug": "propagation",
+              "url": "/radio/propagation/",
+              "section": "radio",
+              "why": "ground wave, line of sight, the ionosphere, skip, and the sun (B-007).",
+              "count": 3
+            },
+            {
+              "title": "On the Air",
+              "slug": "on_the_air",
+              "url": "/radio/on_the_air/",
+              "section": "radio",
+              "why": "conduct, repeaters, voice and Morse procedure, emergencies, and logging (B-002).",
+              "count": 6
+            },
+            {
+              "title": "Station & Safety",
+              "slug": "station_and_safety",
+              "url": "/radio/station_and_safety/",
+              "section": "radio",
+              "why": "setting up a station, working safely around its power, and interference (station topics from B-003, and all of B-008).",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "model-to-part",
+      "name": "Model to Part",
+      "summary": "A CNC router and a 3D printer read the same G-code: where the machine thinks it is, the lines that move it, then how a slicer writes them for a printer.",
+      "source": "tools/structure.py MODEL_TO_PART",
+      "legs": [
+        {
+          "name": "The machine's language",
+          "section": "cnc",
+          "stops": [
+            {
+              "title": "Axes and Coordinate Systems",
+              "slug": "axes_and_coordinate_systems",
+              "url": "/cnc/axes_and_coordinate_systems/",
+              "section": "cnc",
+              "why": "homing and machine zero, which a printer also finds before every print"
+            },
+            {
+              "title": "Reading G-code",
+              "slug": "reading_gcode_basics",
+              "url": "/cnc/reading_gcode_basics/",
+              "section": "cnc",
+              "why": "G0, G1 and absolute positioning: the lines a slicer writes"
+            }
+          ]
+        },
+        {
+          "name": "The printer",
+          "section": "printing",
+          "stops": [
+            {
+              "title": "How FDM Printing Works",
+              "slug": "how_fdm_printing_works",
+              "url": "/printing/how_fdm_printing_works/",
+              "section": "printing",
+              "why": "the printer itself: a nozzle moved in X, Y and Z, laying a melted line"
+            },
+            {
+              "title": "Slicing",
+              "slug": "slicing",
+              "url": "/printing/slicing/",
+              "section": "printing",
+              "why": "how a model becomes the layers and the G-code you can now read"
+            },
+            {
+              "title": "First Print and Calibration",
+              "slug": "first_print",
+              "url": "/printing/first_print/",
+              "section": "printing",
+              "why": "the start-up G-code and the first layer, where a print succeeds or fails"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

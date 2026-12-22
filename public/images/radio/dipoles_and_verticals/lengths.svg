@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" width="900" height="450" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Bars on a logarithmic scale of half-wave dipole length, 143 divided by frequency in megahertz: 3.75 megahertz in the 80 metre band, 38.1 metres; 7.15 megahertz in the 40 metre band, 20.0 metres; 14.2 megahertz in the 20 metre band, 10.1 metres; 28.15 megahertz in the 10 metre band, 5.08 metres; 146 megahertz in the 2 metre band, 0.98 metres. 143 is 150, a free-space half wavelength, shortened about 5 percent for end effect.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="15" y="15" width="870" height="420" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="48.0" font-size="16" fill="#846003" text-anchor="middle" font-weight="bold">Half-wave dipole length ≈ 143 ÷ frequency in MHz (metres)</text>
+<ellipse cx="152.2" cy="335.0" rx="58.2" ry="6.3" fill="#000000" fill-opacity="0.4"/>
+<polygon points="100.0,110.0 180.0,110.0 204.5,94.2 124.5,94.2" fill="#f8bb54" data-shade="1"/>
+<rect x="100.0" y="110.0" width="80.0" height="220.0" fill="#f59e0b"/>
+<rect x="100.0" y="110.0" width="80.0" height="220.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="180.0,330.0 180.0,110.0 204.5,94.2 204.5,314.2" fill="#865606" data-shade="1"/>
+<text x="152.0" y="88.0" font-size="15" fill="#5a676e" text-anchor="middle" font-weight="bold">38.1 m</text>
+<text x="140.0" y="354.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">3.75 MHz</text>
+<text x="140.0" y="372.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">80 m band</text>
+<ellipse cx="302.2" cy="335.0" rx="58.2" ry="6.3" fill="#000000" fill-opacity="0.4"/>
+<polygon points="250.0,142.8 330.0,142.8 354.5,127.0 274.5,127.0" fill="#f8bb54" data-shade="1"/>
+<rect x="250.0" y="142.8" width="80.0" height="187.2" fill="#f59e0b"/>
+<rect x="250.0" y="142.8" width="80.0" height="187.2" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="330.0,330.0 330.0,142.8 354.5,127.0 354.5,314.2" fill="#865606" data-shade="1"/>
+<text x="302.0" y="120.8" font-size="15" fill="#5a676e" text-anchor="middle" font-weight="bold">20.0 m</text>
+<text x="290.0" y="354.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">7.15 MHz</text>
+<text x="290.0" y="372.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">40 m band</text>
+<ellipse cx="452.2" cy="335.0" rx="58.2" ry="6.3" fill="#000000" fill-opacity="0.4"/>
+<polygon points="400.0,177.6 480.0,177.6 504.5,161.9 424.5,161.9" fill="#f8bb54" data-shade="1"/>
+<rect x="400.0" y="177.6" width="80.0" height="152.4" fill="#f59e0b"/>
+<rect x="400.0" y="177.6" width="80.0" height="152.4" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="480.0,330.0 480.0,177.6 504.5,161.9 504.5,314.2" fill="#865606" data-shade="1"/>
+<text x="452.0" y="155.6" font-size="15" fill="#5a676e" text-anchor="middle" font-weight="bold">10.1 m</text>
+<text x="440.0" y="354.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">14.2 MHz</text>
+<text x="440.0" y="372.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">20 m band</text>
+<ellipse cx="602.2" cy="335.0" rx="58.2" ry="6.3" fill="#000000" fill-opacity="0.4"/>
+<polygon points="550.0,212.4 630.0,212.4 654.5,196.6 574.5,196.6" fill="#f8bb54" data-shade="1"/>
+<rect x="550.0" y="212.4" width="80.0" height="117.6" fill="#f59e0b"/>
+<rect x="550.0" y="212.4" width="80.0" height="117.6" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="630.0,330.0 630.0,212.4 654.5,196.6 654.5,314.2" fill="#865606" data-shade="1"/>
+<text x="602.0" y="190.4" font-size="15" fill="#5a676e" text-anchor="middle" font-weight="bold">5.08 m</text>
+<text x="590.0" y="354.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">28.15 MHz</text>
+<text x="590.0" y="372.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">10 m band</text>
+<ellipse cx="752.2" cy="335.0" rx="58.2" ry="6.3" fill="#000000" fill-opacity="0.4"/>
+<polygon points="700.0,296.0 780.0,296.0 804.5,280.2 724.5,280.2" fill="#7ecfa0" data-shade="1"/>
+<rect x="700.0" y="296.0" width="80.0" height="34.0" fill="#48bb78"/>
+<rect x="700.0" y="296.0" width="80.0" height="34.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="780.0,330.0 780.0,296.0 804.5,280.2 804.5,314.2" fill="#276642" data-shade="1"/>
+<text x="752.0" y="274.0" font-size="15" fill="#5a676e" text-anchor="middle" font-weight="bold">0.98 m</text>
+<text x="740.0" y="354.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">146 MHz</text>
+<text x="740.0" y="372.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">2 m band</text>
+<text x="450.0" y="405.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">143 is 150 (a free-space half wavelength) shortened about 5% for end effect. Bars on a log scale.</text>
+</svg>

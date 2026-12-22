@@ -1,0 +1,36 @@
+---
+// Notices to Mariners: the Coast Guard's name for the updates it issues to its charts. Here, every page
+// newest first by its front-matter date. Pages carried over from the old sites keep the date they were
+// first published there, so this is "when it was written", not "when it arrived".
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { SECTIONS, type SectionKey } from '../data/sections';
+
+const pages = (await getCollection('pages'))
+  .filter((p) => p.data.kind !== 'topic')
+  .map((p) => ({ title: p.data.heading, url: `/${p.id}/`, section: p.data.section as SectionKey, date: p.data.date.slice(0, 10) }))
+  .sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
+const months = new Map<string, typeof pages>();
+for (const p of pages) {
+  const m = p.date.slice(0, 7);
+  if (!months.has(m)) months.set(m, []);
+  months.get(m)!.push(p);
+}
+const monthName = (m: string) => new Date(`${m}-15T12:00:00Z`).toLocaleDateString('en-CA', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+<Base title="Notices to Mariners | Flux & Filament" description="Every article on Flux & Filament, newest first: the site's notices to mariners, named after the updates the Coast Guard issues to its charts.">
+  <div class="voyage-page notices">
+    <h1>Notices to Mariners</h1>
+    <p class="lede">The Canadian Coast Guard's <a href="https://www.notmar.gc.ca/">Notices to Mariners</a> give sailors "the necessary information to update all of your charts and nautical publications". These are this site's: every article, newest first. Articles that came from the old Exploring sites keep the date they were first written there.</p>
+    {[...months].map(([m, list]) => (
+      <section>
+        <h2>{monthName(m)}</h2>
+        <ul class="voyage-list">
+          {list.map((p) => (
+            <li><a href={p.url}>{p.title}</a> <span class="notice-meta" style={`--mark: ${SECTIONS[p.section].colour}`}>{SECTIONS[p.section].name}, {p.date}</span></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Base>

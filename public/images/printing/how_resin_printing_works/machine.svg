@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>A resin printer in cross-section. At the bottom a 405 nanometre LED shines up through an LCD screen whose lit pixels form one layer's shape. Above it, a vat of liquid resin with a clear film for a floor. The part hangs upside down from a build platform above, and the newest layer hardens against the film where the light passes; then the platform lifts by one layer.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="780" height="500" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="400.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">A resin printer builds the part upside down, one flash of light at a time</text>
+<rect x="180" y="430" width="240" height="26" rx="4" fill="#c1bcb3"/>
+<line x1="210" y1="428" x2="198" y2="372" stroke="#6b7cff" stroke-width="3" stroke-opacity="0.25"/>
+<line x1="240" y1="428" x2="232" y2="372" stroke="#6b7cff" stroke-width="3" stroke-opacity="0.25"/>
+<line x1="270" y1="428" x2="266" y2="372" stroke="#6b7cff" stroke-width="3" stroke-opacity="0.85"/>
+<line x1="300" y1="428" x2="300" y2="372" stroke="#6b7cff" stroke-width="3" stroke-opacity="0.85"/>
+<line x1="330" y1="428" x2="334" y2="372" stroke="#6b7cff" stroke-width="3" stroke-opacity="0.85"/>
+<line x1="360" y1="428" x2="368" y2="372" stroke="#6b7cff" stroke-width="3" stroke-opacity="0.25"/>
+<line x1="390" y1="428" x2="402" y2="372" stroke="#6b7cff" stroke-width="3" stroke-opacity="0.25"/>
+<rect x="170" y="362" width="260" height="10" fill="#e6e3dd"/>
+<rect x="264" y="362" width="72" height="10" fill="#6b7cff"/>
+<rect x="150" y="250" width="12" height="108" fill="#718096"/><rect x="438" y="250" width="12" height="108" fill="#718096"/>
+<rect x="162" y="292" width="276" height="62" fill="#7f5ab6" fill-opacity="0.55"/>
+<rect x="162" y="354" width="276" height="4" fill="#e2e8f0"/>
+<rect x="292" y="90" width="16" height="120" fill="#a0aec0"/>
+<rect x="210" y="210" width="180" height="16" rx="3" fill="#a0aec0"/>
+<polygon points="254,226 346,226 336,352 264,352" fill="#5a3d8a"/>
+<rect x="264" y="346" width="72" height="6" fill="#f59e0b"/>
+<line x1="370" y1="140" x2="370" y2="100" stroke="#1a202c" stroke-width="2"/>
+<line x1="370.0" y1="160.0" x2="370.0" y2="104.0" stroke="#f59e0b" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="380.0" y="150.0" font-size="13" fill="#5a676e" text-anchor="start" font-weight="normal">lifts one layer</text>
+<polyline points="512,111 490,116 395,116" fill="none" stroke="#73848d" stroke-dasharray="3 3"/>
+<text x="520.0" y="116.0" font-size="14" fill="#5a676e" text-anchor="start" font-weight="bold">build platform</text>
+<text x="520.0" y="134.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">climbs one layer each cycle</text>
+<polyline points="512,227 490,228 395,228" fill="none" stroke="#73848d" stroke-dasharray="3 3"/>
+<text x="520.0" y="232.0" font-size="14" fill="#5a676e" text-anchor="start" font-weight="bold">the part</text>
+<text x="520.0" y="250.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">hangs from the platform, upside down</text>
+<polyline points="512,291 490,300 450,300" fill="none" stroke="#73848d" stroke-dasharray="3 3"/>
+<text x="520.0" y="296.0" font-size="14" fill="#5a676e" text-anchor="start" font-weight="bold">liquid resin in the vat</text>
+<text x="520.0" y="314.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">hardens wherever light reaches it</text>
+<polyline points="512,345 490,356 450,356" fill="none" stroke="#73848d" stroke-dasharray="3 3"/>
+<text x="520.0" y="350.0" font-size="14" fill="#5a676e" text-anchor="start" font-weight="bold">a clear film</text>
+<text x="520.0" y="368.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">the vat's floor; each layer peels off it</text>
+<polyline points="512,399 490,367 450,367" fill="none" stroke="#73848d" stroke-dasharray="3 3"/>
+<text x="520.0" y="404.0" font-size="14" fill="#5a676e" text-anchor="start" font-weight="bold">LCD screen</text>
+<text x="520.0" y="422.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">lit pixels let light through: one layer's shape</text>
+<polyline points="512,453 490,443 450,443" fill="none" stroke="#73848d" stroke-dasharray="3 3"/>
+<text x="520.0" y="458.0" font-size="14" fill="#5a676e" text-anchor="start" font-weight="bold">405 nm LED, 60 W</text>
+<text x="520.0" y="476.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">violet light, below visible blue</text>
+<text x="400.0" y="500.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">Schematic of the Kudo3D Bean, after its manual. Not to scale.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>An azimuthal map centred on Halifax, with north at the top. The short-path bearing to Auckland, New Zealand, is 259 degrees, west-southwest; the long path, the other way round the Earth, is 79 degrees, 180 degrees from the short path. Straight lines from the centre of an azimuthal map are great circles, so every bearing from home reads directly.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="15" y="15" width="870" height="430" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="48.0" font-size="16" fill="#846003" text-anchor="middle" font-weight="bold">Bearings from an azimuthal map centred on Halifax</text>
+<circle cx="330" cy="255" r="140" fill="#d0e2f1" stroke="#4299e1" stroke-width="2"/>
+<circle cx="330" cy="255" r="46" fill="none" stroke="#2e6b9d" stroke-width="1" stroke-dasharray="4 4"/>
+<circle cx="330" cy="255" r="92" fill="none" stroke="#2e6b9d" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="330.0" y="93.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="bold">N 0°</text>
+<text x="496.0" y="259.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="bold">E 90°</text>
+<text x="330.0" y="425.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="bold">S 180°</text>
+<text x="164.0" y="259.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="bold">W 270°</text>
+<circle cx="330" cy="255" r="6" fill="#f59e0b"/>
+<text x="340.0" y="245.0" font-size="12" fill="#7a5802" text-anchor="start" font-weight="bold">Halifax</text>
+<line x1="330" y1="255" x2="199.4" y2="280.4" stroke="#48bb78" stroke-width="4"/>
+<text x="193.4" y="308.4" font-size="12" fill="#286b44" text-anchor="middle" font-weight="bold">short path 259°</text>
+<line x1="330" y1="255" x2="460.6" y2="229.6" stroke="#fb4a4a" stroke-width="4"/>
+<text x="470.6" y="217.6" font-size="12" fill="#d00505" text-anchor="start" font-weight="bold">long path 79°</text>
+<text x="640.0" y="160.0" font-size="13" fill="#5a676e" text-anchor="start" font-weight="bold">to Auckland, New Zealand:</text>
+<text x="640.0" y="190.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">short path: 259°, west-southwest</text>
+<text x="640.0" y="212.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">long path: 79°, the other way</text>
+<text x="640.0" y="234.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">round the Earth: 180° apart</text>
+<text x="640.0" y="256.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal"></text>
+<text x="640.0" y="278.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">the map's straight lines from the</text>
+<text x="640.0" y="300.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">centre are great circles: every</text>
+<text x="640.0" y="322.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">bearing from home reads directly</text>
+</svg>

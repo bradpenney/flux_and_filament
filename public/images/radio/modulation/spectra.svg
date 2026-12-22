@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>The same voice transmitted four ways, drawn to scale on a frequency axis 20 kilohertz wide centred on the carrier frequency. CW occupies about 0.1 to 0.5 kilohertz. Upper-sideband SSB occupies about 2.4 to 3 kilohertz, all above the carrier. AM occupies 6 kilohertz: a carrier with a sideband on each side. FM with 5 kilohertz deviation occupies about 16 kilohertz. Narrowest to widest: CW, SSB, AM, FM. Below 28 megahertz RBR-4 allows 6 kilohertz, so FM voice stays on 10 metres and up.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="15" y="15" width="870" height="490" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="48.0" font-size="16" fill="#846003" text-anchor="middle" font-weight="bold">The same voice, four ways: what each mode occupies on the dial</text>
+<line x1="210" y1="130" x2="850" y2="130" stroke="#9d978d" stroke-width="1.5"/>
+<text x="40.0" y="112.0" font-size="14" fill="#2a7348" text-anchor="start" font-weight="bold">CW</text>
+<text x="40.0" y="132.0" font-size="11" fill="#5a676e" text-anchor="start" font-weight="normal" font-style="italic">about 0.1–0.5 kHz</text>
+<polygon points="525.2,76.0 534.8,76.0 544.6,69.7 535.0,69.7" fill="#7ecfa0" data-shade="1"/>
+<rect x="525.2" y="76.0" width="9.6" height="54.0" fill="#48bb78"/>
+<rect x="525.2" y="76.0" width="9.6" height="54.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="534.8,130.0 534.8,76.0 544.6,69.7 544.6,123.7" fill="#276642" data-shade="1"/>
+<line x1="530.0" y1="55" x2="530.0" y2="134" stroke="#73848d" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="210" y1="225" x2="850" y2="225" stroke="#9d978d" stroke-width="1.5"/>
+<text x="40.0" y="207.0" font-size="14" fill="#7541e1" text-anchor="start" font-weight="bold">SSB (upper)</text>
+<text x="40.0" y="227.0" font-size="11" fill="#5a676e" text-anchor="start" font-weight="normal" font-style="italic">about 2.4–3 kHz</text>
+<polygon points="539.6,178.2 626.0,178.2 635.8,171.9 549.4,171.9" fill="#bba1f0" data-shade="1"/>
+<rect x="539.6" y="178.2" width="86.4" height="46.8" fill="#9f7aea"/>
+<rect x="539.6" y="178.2" width="86.4" height="46.8" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="626.0,225.0 626.0,178.2 635.8,171.9 635.8,218.7" fill="#574380" data-shade="1"/>
+<line x1="530.0" y1="150" x2="530.0" y2="229" stroke="#73848d" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="210" y1="320" x2="850" y2="320" stroke="#9d978d" stroke-width="1.5"/>
+<text x="40.0" y="302.0" font-size="14" fill="#8f5c06" text-anchor="start" font-weight="bold">AM</text>
+<text x="40.0" y="322.0" font-size="11" fill="#5a676e" text-anchor="start" font-weight="normal" font-style="italic">6 kHz: carrier + two sidebands</text>
+<polygon points="434.0,284.0 520.4,284.0 530.2,277.7 443.8,277.7" fill="#f8bb54" data-shade="1"/>
+<rect x="434.0" y="284.0" width="86.4" height="36.0" fill="#f59e0b"/>
+<rect x="434.0" y="284.0" width="86.4" height="36.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="520.4,320.0 520.4,284.0 530.2,277.7 530.2,313.7" fill="#865606" data-shade="1"/>
+<polygon points="527.4,262.4 532.6,262.4 542.4,256.1 537.2,256.1" fill="#f8bb54" data-shade="1"/>
+<rect x="527.4" y="262.4" width="5.1" height="57.6" fill="#f59e0b"/>
+<rect x="527.4" y="262.4" width="5.1" height="57.6" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="532.6,320.0 532.6,262.4 542.4,256.1 542.4,313.7" fill="#865606" data-shade="1"/>
+<polygon points="539.6,284.0 626.0,284.0 635.8,277.7 549.4,277.7" fill="#f8bb54" data-shade="1"/>
+<rect x="539.6" y="284.0" width="86.4" height="36.0" fill="#f59e0b"/>
+<rect x="539.6" y="284.0" width="86.4" height="36.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="626.0,320.0 626.0,284.0 635.8,277.7 635.8,313.7" fill="#865606" data-shade="1"/>
+<line x1="530.0" y1="245" x2="530.0" y2="324" stroke="#73848d" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="210" y1="415" x2="850" y2="415" stroke="#9d978d" stroke-width="1.5"/>
+<text x="40.0" y="397.0" font-size="14" fill="#1b68a8" text-anchor="start" font-weight="bold">FM, 5 kHz deviation</text>
+<text x="40.0" y="417.0" font-size="11" fill="#5a676e" text-anchor="start" font-weight="normal" font-style="italic">about 16 kHz</text>
+<polygon points="274.0,388.0 786.0,388.0 795.8,381.7 283.8,381.7" fill="#7ab7ea" data-shade="1"/>
+<rect x="274.0" y="388.0" width="512.0" height="27.0" fill="#4299e1"/>
+<rect x="274.0" y="388.0" width="512.0" height="27.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="786.0,415.0 786.0,388.0 795.8,381.7 795.8,408.7" fill="#24547b" data-shade="1"/>
+<line x1="530.0" y1="340" x2="530.0" y2="419" stroke="#73848d" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="274.0" y="470.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">-8 kHz</text>
+<text x="402.0" y="470.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">-4 kHz</text>
+<text x="530.0" y="470.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">carrier frequency</text>
+<text x="658.0" y="470.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">+4 kHz</text>
+<text x="786.0" y="470.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">+8 kHz</text>
+<text x="450.0" y="496.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">Narrowest to widest: CW, SSB, AM, FM. Below 28 MHz RBR-4 allows 6 kHz, so FM voice stays on 10 m and up.</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Your friend is talking through a repeater. If you tune to the repeater's input frequency and can hear your friend's signal directly, without the repeater, you're close enough to move to a simplex channel and free the repeater for others.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="15" y="15" width="870" height="350" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="48.0" font-size="16" fill="#846003" text-anchor="middle" font-weight="bold">Checking whether you can go simplex: listen on the repeater's input</text>
+<line x1="450" y1="210" x2="450" y2="110" stroke="#73848d" stroke-width="5"/>
+<polygon points="425.0,202.0 475.0,202.0 489.0,193.0 439.0,193.0" fill="#bba1f0" data-shade="1"/>
+<rect x="425.0" y="202.0" width="50.0" height="26.0" fill="#9f7aea"/>
+<rect x="425.0" y="202.0" width="50.0" height="26.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="475.0,228.0 475.0,202.0 489.0,193.0 489.0,219.0" fill="#574380" data-shade="1"/>
+<text x="450.0" y="100.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="bold">repeater</text>
+<line x1="150" y1="300" x2="150" y2="260" stroke="#73848d" stroke-width="4"/>
+<text x="150.0" y="322.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="bold">your friend, on the repeater</text>
+<line x1="750" y1="300" x2="750" y2="260" stroke="#73848d" stroke-width="4"/>
+<text x="750.0" y="322.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="bold">you</text>
+<line x1="155" y1="262" x2="440" y2="130" stroke="#f59e0b" stroke-width="3"/>
+<text x="260.0" y="175.0" font-size="11" fill="#8f5c06" text-anchor="end" font-weight="bold">input</text>
+<line x1="160" y1="270" x2="740" y2="270" stroke="#48bb78" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="450.0" y="290.0" font-size="12" fill="#2a7348" text-anchor="middle" font-weight="bold">you hear their input signal directly?</text>
+<rect x="235.0" y="331.0" width="430" height="28" rx="14.0" fill="#48bb78"/>
+<rect x="235.0" y="331.0" width="430" height="28" rx="14.0" fill="url(#gloss)"/>
+<text x="450.0" y="349.3" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">yes: move to a simplex channel and free the repeater</text>
+</svg>

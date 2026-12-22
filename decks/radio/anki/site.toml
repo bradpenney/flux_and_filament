@@ -1,0 +1,28 @@
+# The Radio section's per-article flashcards, built by the shared builder
+# (source_code/exploring_toolkit), run from the toolkit's own environment:
+#
+#     python3 tools/decks.py            # build the decks, sync each page's deck front matter
+#     python3 tools/decks.py --check    # fail if a deck or a page's front matter is stale
+#
+# Moved from exploring_radio/anki/ on 2026-12-22 and renamed: the decks were
+# "Exploring Radio", now "Flux & Filament::Radio". FROZEN, so re-importing
+# updates cards in place: model_id, guid_namespace, tag_prefix, every topic
+# name, and each published article's title in its card source.
+name = "Flux & Filament::Radio"
+url = "https://fluxandfilament.io/radio"
+model_id = 1765000201
+guid_namespace = "exploring-radio"
+tag_prefix = "ExploringRadio"
+docs_dir = "../../src/content/radio"
+downloads_dir = "../../public/downloads/radio"
+snippet_dir = ""   # pages carry their deck in front matter instead, written by tools/decks.py
+guide_page = "tools/flashcards.md"
+topics = [
+    "Getting Licensed",
+    "Radio Fundamentals",
+    "Antennas & Feedlines",
+    "Propagation",
+    "On the Air",
+    "Station & Safety",
+    "Digital Modes & SDR",
+]

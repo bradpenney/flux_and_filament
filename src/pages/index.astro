@@ -1,0 +1,54 @@
+---
+// The top level: the chart and the sections. Topics appear when you open a
+// section, articles when you open a topic.
+import Base from '../layouts/Base.astro';
+import chart from '../assets/chart.svg?raw';
+import chartTall from '../assets/chart-tall.svg?raw'; // a phone shows this one
+import { SECTIONS, type SectionKey } from '../data/sections';
+import { STRUCTURE, VOYAGES, count } from '../data/structure';
+// the sections by name, from sections.json, so a new one is named here without an edit
+// in running text: 'amateur radio', '3D printing'; all-capital words (CNC, 3D) keep their capitals
+const prose = (n: string) => (n === 'Radio' ? 'amateur radio' : n.split(' ').map((w) => (/^[A-Z0-9]+$/.test(w) ? w : w.toLowerCase())).join(' '));
+const names = Object.values(SECTIONS).map((s) => prose(s.name));
+const list = names.length > 1 ? `${names.slice(0, -1).join(', ')} and ${names.at(-1)}` : names[0];
+const List = list.charAt(0).toUpperCase() + list.slice(1);
+---
+<Base title="Flux & Filament" description={`${List.replace('amateur radio', 'Canadian amateur radio')}, written up at an Atlantic maker's bench and organised to be learned in order.`}>
+  <div class="home">
+    <h1 class="visually-hidden">Flux &amp; Filament</h1>
+    <figure class="chart-wrap" set:html={chart + chartTall} />
+    <div class="home-body">
+      <p class="home-intro">{List}, written up as I learn them at the bench in Nova Scotia. Pick a section to see its topics; open a topic to see how its articles build on each other.</p>
+
+      <h2 class="rule-title">Sections</h2>
+      <!-- a chart's legend: each section's own chart, its name and what it holds -->
+      <ul class="legend">
+        {(Object.keys(SECTIONS) as SectionKey[]).map((key) => {
+          const s = SECTIONS[key];
+          const st = STRUCTURE[key];
+          return (
+            <li class="legend-entry" style={`--mark: ${s.colour}`}>
+              <a class="legend-thumb" href={`/${key}/`} tabindex="-1" aria-hidden="true"><img src={`/charts/${key}.svg`} alt="" loading="lazy" /></a>
+              <h3><a href={`/${key}/`}>{s.name}</a></h3>
+              <p class="legend-text">{s.blurb}</p>
+              <p class="legend-meta">{st.topics.length} {st.topics.length === 1 ? 'topic' : 'topics'}, {count(st)} articles</p>
+            </li>
+          );
+        })}
+      </ul>
+
+      <section class="home-voyages" aria-labelledby="voyages-title">
+        <h2 id="voyages-title" class="rule-title">Voyages</h2>
+        <p class="voyages-intro">Routes that cross sections, for when one depends on another.</p>
+        <ul class="voyage-row">
+          {VOYAGES.map((t) => (
+            <li>
+              <a class="voyage-name" href={`/voyages/${t.slug}/`}>{t.name}</a>
+              <p>{t.summary}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </div>
+  </div>
+</Base>

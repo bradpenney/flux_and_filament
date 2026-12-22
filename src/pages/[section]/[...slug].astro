@@ -1,0 +1,149 @@
+---
+// Articles and topic pages. A topic page is a converted Overview: its intro,
+// its route map and its stages, each stage's articles as cards.
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Calculators from '../../components/Calculators.astro';
+import SectionNav from '../../components/SectionNav.astro';
+import { SECTIONS, type SectionKey } from '../../data/sections';
+import { entry, locate, onVoyages, topicOf, type Page } from '../../data/structure';
+import { usedBy } from '../../data/usedby';
+
+export async function getStaticPaths() {
+  const pages = await getCollection('pages');
+  return pages.map((page) => {
+    const [section, ...rest] = page.id.split('/');
+    const slug = rest.join('/'); // a shelf page sits in a folder: tools/breadboards
+    return { params: { section, slug }, props: { page } };
+  });
+}
+
+const { page } = Astro.props;
+const key = page.data.section as SectionKey;
+const slug = page.id.split('/').slice(1).join('/');
+const isTopic = page.data.kind === 'topic';
+const { Content, headings } = await render(page);
+const users = await usedBy(page.id.split('/')[0], page.id.split('/').slice(1).join('/'));
+const section = SECTIONS[key];
+const contents = headings.filter((h) => h.depth === 2);
+
+const topic = isTopic ? topicOf(key, slug) : null;
+const place = isTopic ? null : locate(key, slug);
+if (!topic && !place && page.data.kind !== 'standalone') throw new Error(`${page.id} is not in ${key}'s nav: add it to src/data/sections.json`);
+// a voyage can call at this page, or at the topic it belongs to
+const overviewSlug = topic ? slug : place?.topic.overview?.slug;
+const voyages = onVoyages(key, slug).length ? onVoyages(key, slug) : overviewSlug ? onVoyages(key, overviewSlug) : [];
+const viaTopic = !isTopic && onVoyages(key, slug).length === 0;
+---
+<Base title={`${page.data.title} | Flux & Filament`} description={page.data.description} section={key}>
+  <div class="article-grid">
+    <aside class="article-nav">
+      <SectionNav section={key} current={slug} />
+    </aside>
+
+    <article class={`article${isTopic ? ' is-topic' : ''}`} data-pagefind-body>
+      <details class="nav-fold">
+        <summary>{section.name}: every topic</summary>
+        <SectionNav section={key} current={slug} />
+      </details>
+
+      <header class="article-head">
+        <p class="trail">
+          <a href={`/${key}/`}>{section.name}</a>
+          {topic && <span class="pos">Topic {topic.position} of {topic.total}</span>}
+          {place && <>
+            <span aria-hidden="true">›</span>
+            {place.topic.overview ? <a href={place.topic.overview.url}>{place.topic.name}</a> : <span>{place.topic.name}</span>}
+            {!place.shelf && <span class="pos">{place.position} of {place.total}</span>}
+          </>}
+          {page.data.level && <span class="level">{page.data.level}</span>}
+          {voyages.map((t) => (
+            <span class="voyage-note" data-pagefind-ignore>
+              {viaTopic ? <>Its topic is port {t.stop} of {t.total} on the <a href={`/voyages/${t.voyage.slug}/`}>{t.voyage.name}</a> voyage</>
+                        : <><a href={`/voyages/${t.voyage.slug}/`}>{t.voyage.name}</a> voyage, port {t.stop} of {t.total}</>}
+            </span>
+          ))}
+        </p>
+        <h1>{page.data.heading}</h1>
+      </header>
+
+      <div class="prose">
+        <Content />
+      </div>
+
+      {users.length > 0 && (
+        <aside class="used-by" aria-labelledby="used-by-title" data-pagefind-ignore>
+          <h2 id="used-by-title">Used in other sections</h2>
+          <p>Pages in other sections that link here:</p>
+          {users.map((g) => (
+            <p class="used-by-group" style={`--mark: ${SECTIONS[g.section].colour}`}>
+              <span class="used-by-section">{SECTIONS[g.section].name}</span>
+              {g.pages.map((u, i) => <>{i > 0 && ', '}<a href={u.url}>{u.title}</a></>)}
+            </p>
+          ))}
+        </aside>
+      )}
+
+      {!viaTopic && voyages.filter((t) => t.prev || t.next).map((t) => (
+        <p class="voyage-pager" data-pagefind-ignore>
+          On the <a href={`/voyages/${t.voyage.slug}/`}>{t.voyage.name}</a> voyage:
+          {t.prev && <> before this, <a href={t.prev.url}>{t.prev.title}</a>{t.next ? ';' : '.'}</>}
+          {t.next && <> {t.prev ? 'next' : 'next,'} <a href={t.next.url}>{t.next.title}</a>.</>}
+        </p>
+      ))}
+
+      <nav class="pager" aria-label="Reading order" data-pagefind-ignore>
+        {topic && topic.prev && (
+          <a class="pager-prev" href={entry(topic.prev).url}>
+            <span class="pager-label">Previous topic</span>
+            <span class="pager-title">{topic.prev.name}</span>
+          </a>
+        )}
+        {topic && topic.next && (
+          <a class="pager-next" href={entry(topic.next).url}>
+            <span class="pager-label">Next topic</span>
+            <span class="pager-title">{topic.next.name}</span>
+          </a>
+        )}
+        {place && place.prev && (
+          <a class="pager-prev" href={place.prev.url}>
+            <span class="pager-label">{place.prev === place.topic.overview ? 'Back to the topic' : 'Previous'}</span>
+            <span class="pager-title">{place.prev === place.topic.overview ? place.topic.name : place.prev.title}</span>
+          </a>
+        )}
+        {place && place.next && (
+          <a class="pager-next" href={place.next.url}>
+            <span class="pager-label">Next in {place.topic.name}</span>
+            <span class="pager-title">{place.next.title}</span>
+          </a>
+        )}
+        {place && !place.next && place.nextTopic && (
+          <a class="pager-next" href={entry(place.nextTopic).url}>
+            <span class="pager-label">Next topic</span>
+            <span class="pager-title">{place.nextTopic.name}</span>
+          </a>
+        )}
+      </nav>
+    </article>
+
+    <aside class="contents" aria-label="On this page" data-pagefind-ignore>
+      <p class="contents-title">On this page</p>
+      <ol>
+        {contents.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+      </ol>
+      {page.data.deck && <p class="contents-deck"><a href={page.data.deck.file} download>{page.data.deck.cards} flashcards for Anki</a></p>}
+    </aside>
+  </div>
+  <Calculators />
+  {!isTopic && (
+    <script is:inline>
+      // Position fix: remember this article as read, in this browser only (the section chart reads it back)
+      try {
+        const read = new Set(JSON.parse(localStorage.getItem('ff-read') || '[]'));
+        read.add(location.pathname);
+        localStorage.setItem('ff-read', JSON.stringify([...read]));
+        localStorage.setItem('ff-last', location.pathname);
+      } catch (e) {}
+    </script>
+  )}
+</Base>

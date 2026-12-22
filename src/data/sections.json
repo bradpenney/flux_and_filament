@@ -1,0 +1,491 @@
+{
+  "_about": "Every section of the site, in nav order. To add one: add an entry here, with an island on the LaHave chart for the section and one for each of its topics (python3 tools/islands.py lists the free ones; no island stands for two things). colour should differ from the others. Its pages are written in src/content/<key>/, and \"nav\" gives its topics in order: each has a name, an overview page (or none) and its pages, as slugs or {slug, title} where the nav label is shorter than the page's heading; \"shelf\": true marks a reference shelf beside the topics, and \"start\" names a Start Here page. The overview's '## 1. Stage' lists set the stages. \"repo\" and \"old\" record where a section came from (the exploring_* site it was merged from on 2026-12-22): the redirects use them.",
+  "sections": {
+    "electronics": {
+      "name": "Electronics",
+      "colour": "#b8322a",
+      "blurb": "Voltage, current and the parts that shape them, then microcontrollers that put code into the physical world.",
+      "old": "https://electronics.bradpenney.io",
+      "repo": "exploring_electronics",
+      "island": {
+        "at": [
+          -64.35,
+          44.207
+        ],
+        "label": [
+          10,
+          -6
+        ]
+      },
+      "soundings": [
+        "220 Ω",
+        "5 V",
+        "20 mA",
+        "pin 13",
+        "1 kΩ",
+        "0.7 V"
+      ],
+      "topic_islands": [
+        [
+          -64.35,
+          44.207
+        ],
+        [
+          -64.3413,
+          44.2178
+        ],
+        [
+          -64.348,
+          44.2204
+        ],
+        [
+          -64.3578,
+          44.2238
+        ],
+        [
+          -64.3658,
+          44.2276
+        ],
+        [
+          -64.3745,
+          44.2263
+        ]
+      ],
+      "nav": [
+        {
+          "name": "Circuit Foundations",
+          "overview": {
+            "slug": "circuit_foundations",
+            "title": "Overview"
+          },
+          "pages": [
+            "conductors_and_insulators",
+            "what_is_electricity",
+            "metric_prefixes",
+            "voltage",
+            "current",
+            "resistance",
+            "ohms_law",
+            "open_short_fuses",
+            "ac_dc",
+            "magnetism",
+            "series_and_parallel",
+            "voltage_divider",
+            "capacitors",
+            "inductors"
+          ]
+        },
+        {
+          "name": "Reading Circuits",
+          "pages": [
+            "reading_schematics"
+          ]
+        },
+        {
+          "name": "Components",
+          "overview": {
+            "slug": "components",
+            "title": "Overview"
+          },
+          "pages": [
+            "resistor_color_codes",
+            "resistor_types",
+            "diodes_and_leds",
+            "transistors",
+            "vacuum_tubes",
+            "temperature_sensors",
+            "package_types"
+          ]
+        },
+        {
+          "name": "Microcontrollers",
+          "overview": {
+            "slug": "microcontrollers",
+            "title": "Overview"
+          },
+          "pages": [
+            "what_is_an_arduino",
+            "digital_io",
+            "blink_an_led",
+            "pull_resistors",
+            "analog_input",
+            "threshold_output"
+          ]
+        },
+        {
+          "name": "Communication",
+          "overview": {
+            "slug": "communication",
+            "title": "Overview"
+          },
+          "pages": [
+            "serial_communication",
+            "i2c",
+            "spi"
+          ]
+        },
+        {
+          "name": "Power",
+          "overview": {
+            "slug": "power",
+            "title": "Overview"
+          },
+          "pages": [
+            "batteries",
+            "voltage_regulators"
+          ]
+        },
+        {
+          "name": "Practical Tools",
+          "shelf": true,
+          "overview": {
+            "slug": "practical_tools",
+            "title": "Overview"
+          },
+          "pages": [
+            "tools/breadboards",
+            "tools/arduino_cli",
+            "tools/multimeter",
+            "tools/bench_power_supply",
+            "tools/soldering",
+            "tools/flashcards"
+          ]
+        }
+      ]
+    },
+    "radio": {
+      "name": "Radio",
+      "colour": "#a3166a",
+      "blurb": "Canadian amateur radio: the ISED Basic qualification, antennas and feedlines, propagation, and getting on the air.",
+      "old": "https://radio.bradpenney.io",
+      "repo": "exploring_radio",
+      "island": {
+        "at": [
+          -64.2745,
+          44.2325
+        ],
+        "label": [
+          0,
+          56
+        ]
+      },
+      "soundings": [
+        "6 dB",
+        "2.15 dBi",
+        "146.520",
+        "S9",
+        "−73 dBm",
+        "50 Ω"
+      ],
+      "topic_islands": [
+        [
+          -64.2748,
+          44.2336
+        ],
+        [
+          -64.3371,
+          44.2275
+        ],
+        [
+          -64.3466,
+          44.2516
+        ],
+        [
+          -64.3635,
+          44.2443
+        ],
+        [
+          -64.3662,
+          44.249
+        ],
+        [
+          -64.3687,
+          44.2558
+        ]
+      ],
+      "start": {
+        "slug": "start_here",
+        "title": "Start Here"
+      },
+      "nav": [
+        {
+          "name": "Getting Licensed",
+          "overview": {
+            "slug": "getting_licensed",
+            "title": "Overview"
+          },
+          "pages": [
+            {
+              "slug": "getting_your_certificate",
+              "title": "Getting Your Certificate"
+            },
+            {
+              "slug": "what_you_may_transmit",
+              "title": "What You May Transmit"
+            },
+            {
+              "slug": "what_you_may_say",
+              "title": "What You May Say"
+            },
+            {
+              "slug": "across_borders",
+              "title": "Across Borders"
+            },
+            {
+              "slug": "who_enforces_the_rules",
+              "title": "Who Enforces the Rules"
+            },
+            {
+              "slug": "antennas_and_neighbours",
+              "title": "Antennas and Neighbours"
+            }
+          ]
+        },
+        {
+          "name": "Radio Fundamentals",
+          "overview": {
+            "slug": "radio_fundamentals",
+            "title": "Overview"
+          },
+          "pages": [
+            {
+              "slug": "what_is_a_radio_wave",
+              "title": "What Is a Radio Wave?"
+            },
+            {
+              "slug": "decibels",
+              "title": "Decibels"
+            },
+            {
+              "slug": "reactance_and_impedance",
+              "title": "Reactance and Impedance"
+            },
+            {
+              "slug": "resonance",
+              "title": "Resonance and Tuned Circuits"
+            },
+            {
+              "slug": "modulation",
+              "title": "Modulation"
+            },
+            {
+              "slug": "transmitters_and_receivers",
+              "title": "Transmitters and Receivers"
+            }
+          ]
+        },
+        {
+          "name": "Antennas & Feedlines",
+          "overview": {
+            "slug": "antennas_and_feedlines",
+            "title": "Overview"
+          },
+          "pages": [
+            {
+              "slug": "feedlines",
+              "title": "Feedlines"
+            },
+            {
+              "slug": "swr_and_matching",
+              "title": "SWR and Matching"
+            },
+            {
+              "slug": "dipoles_and_verticals",
+              "title": "Dipoles and Verticals"
+            },
+            {
+              "slug": "beam_antennas",
+              "title": "Beam Antennas"
+            }
+          ]
+        },
+        {
+          "name": "Propagation",
+          "overview": {
+            "slug": "propagation",
+            "title": "Overview"
+          },
+          "pages": [
+            {
+              "slug": "ground_and_line_of_sight",
+              "title": "Ground Wave and Line of Sight"
+            },
+            {
+              "slug": "ionosphere_and_skip",
+              "title": "The Ionosphere and Skip"
+            },
+            {
+              "slug": "sun_and_propagation",
+              "title": "The Sun and Propagation"
+            }
+          ]
+        },
+        {
+          "name": "On the Air",
+          "overview": {
+            "slug": "on_the_air",
+            "title": "Overview"
+          },
+          "pages": [
+            "amateurs_code",
+            {
+              "slug": "repeaters_and_simplex",
+              "title": "Repeaters and Simplex"
+            },
+            {
+              "slug": "making_a_voice_contact",
+              "title": "Making a Voice Contact"
+            },
+            {
+              "slug": "morse_and_q_codes",
+              "title": "Morse Code and Q-Codes"
+            },
+            {
+              "slug": "emergencies_on_the_air",
+              "title": "Emergencies on the Air"
+            },
+            {
+              "slug": "logs_maps_and_time",
+              "title": "Logs, Maps, and Time"
+            }
+          ]
+        },
+        {
+          "name": "Station & Safety",
+          "overview": {
+            "slug": "station_and_safety",
+            "title": "Overview"
+          },
+          "pages": [
+            {
+              "slug": "setting_up_a_station",
+              "title": "Setting Up a Station"
+            },
+            {
+              "slug": "shack_safety",
+              "title": "Shack Safety"
+            },
+            {
+              "slug": "why_interference_happens",
+              "title": "Why Interference Happens"
+            },
+            {
+              "slug": "curing_interference",
+              "title": "Curing Interference"
+            }
+          ]
+        },
+        {
+          "name": "Practical Tools",
+          "shelf": true,
+          "pages": [
+            "tools/flashcards",
+            {
+              "slug": "tools/ised_basic_anki_deck",
+              "title": "Exam Prep: The ISED Question Bank"
+            }
+          ]
+        }
+      ]
+    },
+    "cnc": {
+      "name": "CNC",
+      "colour": "#3a7690",
+      "blurb": "An open-source CNC router workflow from first principles: FreeCAD, toolpaths, the G-code they produce, and the machine.",
+      "old": "https://cnc.bradpenney.io",
+      "repo": "exploring_cnc",
+      "island": {
+        "at": [
+          -64.3363,
+          44.2348
+        ],
+        "label": [
+          8,
+          -34
+        ]
+      },
+      "soundings": [
+        "G21",
+        "G54",
+        "Z0",
+        "X0 Y0",
+        "F1200"
+      ],
+      "topic_islands": [
+        [
+          -64.3375,
+          44.236
+        ],
+        [
+          -64.3364,
+          44.2483
+        ]
+      ],
+      "nav": [
+        {
+          "name": "Machine Foundations",
+          "pages": [
+            "axes_and_coordinate_systems"
+          ]
+        },
+        {
+          "name": "Reading G-code",
+          "pages": [
+            "reading_gcode_basics"
+          ]
+        }
+      ]
+    },
+    "printing": {
+      "name": "3D Printing",
+      "colour": "#2c7a4b",
+      "blurb": "Printing on a Bambu Lab A1 mini and a Kudo3D Bean: how a part is built in melted lines or with light, the plastics, slicing, and a first good print.",
+      "island": {
+        "at": [
+          -64.3729,
+          44.2368
+        ],
+        "label": [
+          0,
+          44
+        ]
+      },
+      "soundings": [
+        "0.4 mm",
+        "220 °C",
+        "PLA",
+        "0.2 mm",
+        "65 °C"
+      ],
+      "topic_islands": [
+        [
+          -64.3729,
+          44.2368
+        ],
+        [
+          -64.3707,
+          44.246
+        ]
+      ],
+      "nav": [
+        {
+          "name": "Printing Basics",
+          "overview": "printing_basics",
+          "pages": [
+            "how_fdm_printing_works",
+            "filament_materials",
+            "slicing",
+            "first_print"
+          ]
+        },
+        {
+          "name": "Resin Printing",
+          "overview": "resin_printing",
+          "pages": [
+            "how_resin_printing_works"
+          ]
+        }
+      ]
+    }
+  }
+}

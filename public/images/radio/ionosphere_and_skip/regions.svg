@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>The ionosphere's regions by day and night, heights approximate. By day: the D region at about 60 to 90 kilometres, which absorbs low HF; the E region at about 90 to 150 kilometres; and the F region split into F1, about 150 to 220 kilometres, and F2, about 220 to 450 kilometres, which gives the longest skip. By night: the D region is gone, the E region is weak, and F1 and F2 merge into a single F region. Solar extreme ultraviolet and X-rays create the ions by day; at night they recombine.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="15" y="15" width="870" height="470" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="48.0" font-size="16" fill="#846003" text-anchor="middle" font-weight="bold">The ionosphere's regions, by day and by night (heights approximate)</text>
+<line x1="110" y1="440.0" x2="800" y2="440.0" stroke="#9d978d" stroke-width="1"/>
+<text x="100.0" y="444.0" font-size="11" fill="#5a676e" text-anchor="end" font-weight="normal">0 km</text>
+<line x1="110" y1="372.7" x2="800" y2="372.7" stroke="#9d978d" stroke-width="1"/>
+<text x="100.0" y="376.7" font-size="11" fill="#5a676e" text-anchor="end" font-weight="normal">100 km</text>
+<line x1="110" y1="305.4" x2="800" y2="305.4" stroke="#9d978d" stroke-width="1"/>
+<text x="100.0" y="309.4" font-size="11" fill="#5a676e" text-anchor="end" font-weight="normal">200 km</text>
+<line x1="110" y1="238.1" x2="800" y2="238.1" stroke="#9d978d" stroke-width="1"/>
+<text x="100.0" y="242.1" font-size="11" fill="#5a676e" text-anchor="end" font-weight="normal">300 km</text>
+<line x1="110" y1="170.8" x2="800" y2="170.8" stroke="#9d978d" stroke-width="1"/>
+<text x="100.0" y="174.8" font-size="11" fill="#5a676e" text-anchor="end" font-weight="normal">400 km</text>
+<line x1="110" y1="103.5" x2="800" y2="103.5" stroke="#9d978d" stroke-width="1"/>
+<text x="100.0" y="107.5" font-size="11" fill="#5a676e" text-anchor="end" font-weight="normal">500 km</text>
+<text x="275.0" y="80.0" font-size="15" fill="#846003" text-anchor="middle" font-weight="bold">Day</text>
+<rect x="150" y="379.4" width="250" height="20.2" rx="6" fill="#fc8181" opacity="1.0"/>
+<text x="275.0" y="394.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">D: absorbs low HF</text>
+<rect x="150" y="339.0" width="250" height="40.4" rx="6" fill="#f59e0b" opacity="1.0"/>
+<text x="275.0" y="364.2" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">E</text>
+<rect x="150" y="291.9" width="250" height="47.1" rx="6" fill="#38b2ac" opacity="1.0"/>
+<text x="275.0" y="320.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">F1</text>
+<rect x="150" y="137.1" width="250" height="154.8" rx="6" fill="#9f7aea" opacity="1.0"/>
+<text x="275.0" y="219.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">F2: longest skip</text>
+<text x="655.0" y="80.0" font-size="15" fill="#846003" text-anchor="middle" font-weight="bold">Night</text>
+<text x="655.0" y="394.5" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">D gone</text>
+<rect x="530" y="339.0" width="250" height="40.4" rx="6" fill="#f59e0b" opacity="0.45"/>
+<text x="655.0" y="364.2" font-size="13" fill="#1f2b31" text-anchor="middle" font-weight="bold">E (weak)</text>
+<rect x="530" y="137.1" width="250" height="195.2" rx="6" fill="#9f7aea" opacity="1.0"/>
+<text x="655.0" y="239.7" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">F (F1 and F2 merge)</text>
+<text x="450.0" y="480.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">Solar extreme UV and X-rays create the ions by day; at night they recombine, from the bottom up.</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>A final amplifier takes 200 watts of DC in and delivers 125 watts of RF out; the remaining 75 watts become heat. Efficiency is RF out divided by DC in: 125 divided by 200, 62.5 percent. The rest warms the heat sink.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="15" y="15" width="870" height="330" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="48.0" font-size="16" fill="#846003" text-anchor="middle" font-weight="bold">Where the power goes in a final amplifier</text>
+<ellipse cx="224.0" cy="275.0" rx="80.0" ry="7.2" fill="#000000" fill-opacity="0.4"/>
+<polygon points="150.0,114.0 270.0,114.0 298.0,96.0 178.0,96.0" fill="#7ab7ea" data-shade="1"/>
+<rect x="150.0" y="114.0" width="120.0" height="156.0" fill="#4299e1"/>
+<rect x="150.0" y="114.0" width="120.0" height="156.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="270.0,270.0 270.0,114.0 298.0,96.0 298.0,252.0" fill="#24547b" data-shade="1"/>
+<text x="215.0" y="94.0" font-size="15" fill="#5a676e" text-anchor="middle" font-weight="bold">200 W DC in</text>
+<ellipse cx="594.0" cy="275.0" rx="80.0" ry="7.2" fill="#000000" fill-opacity="0.4"/>
+<polygon points="520.0,172.5 640.0,172.5 668.0,154.5 548.0,154.5" fill="#7ecfa0" data-shade="1"/>
+<rect x="520.0" y="172.5" width="120.0" height="97.5" fill="#48bb78"/>
+<rect x="520.0" y="172.5" width="120.0" height="97.5" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="640.0,270.0 640.0,172.5 668.0,154.5 668.0,252.0" fill="#276642" data-shade="1"/>
+<polygon points="520.0,114.0 640.0,114.0 668.0,96.0 548.0,96.0" fill="#fca6a6" data-shade="1"/>
+<rect x="520.0" y="114.0" width="120.0" height="58.5" fill="#fc8181"/>
+<rect x="520.0" y="114.0" width="120.0" height="58.5" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="640.0,172.5 640.0,114.0 668.0,96.0 668.0,154.5" fill="#8a4646" data-shade="1"/>
+<text x="690.0" y="221.2" font-size="14" fill="#2a7348" text-anchor="start" font-weight="bold">125 W RF out</text>
+<text x="690.0" y="143.2" font-size="14" fill="#d00505" text-anchor="start" font-weight="bold">75 W heat</text>
+<text x="450.0" y="310.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">Efficiency = RF out ÷ DC in = 125 ÷ 200 = 62.5%. The rest warms the heat sink.</text>
+</svg>

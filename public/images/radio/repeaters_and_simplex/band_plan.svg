@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>The 2 metre band from 144 to 148 megahertz, laid out according to the Radio Amateurs of Canada band plan approved in 2020. APRS is at 144.390 megahertz. Repeater outputs are at 145.100 to 145.500 and 146.610 to 147.390 megahertz; repeater inputs at 146.010 to 146.370 and 147.600 to 147.990 megahertz; satellites at 145.800 to 146.000; FM simplex at 146.400 to 146.595, with 146.520 the national calling frequency. Inputs and outputs are paired 600 kilohertz apart. The band edges are law under RBR-4; the segments are a voluntary band plan.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="15" y="15" width="870" height="440" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="48.0" font-size="16" fill="#846003" text-anchor="middle" font-weight="bold">The Canadian 2 m band plan (RAC, 2020): where repeaters and simplex live</text>
+<rect x="60" y="200" width="780" height="60" rx="6" fill="#cdc9c1"/>
+<rect x="274.5" y="200" width="78.0" height="60" fill="#4299e1" opacity="0.85"/>
+<text x="313.5" y="235.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">outputs</text>
+<rect x="411.0" y="200" width="39.0" height="60" fill="#a0aec0" opacity="0.85"/>
+<text x="430.5" y="235.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">sat</text>
+<rect x="451.9" y="200" width="70.2" height="60" fill="#f59e0b" opacity="0.85"/>
+<text x="487.0" y="235.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">inputs</text>
+<rect x="528.0" y="200" width="38.0" height="60" fill="#48bb78" opacity="0.85"/>
+<text x="547.0" y="235.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">simplex</text>
+<rect x="569.0" y="200" width="152.1" height="60" fill="#4299e1" opacity="0.85"/>
+<text x="645.0" y="235.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">outputs</text>
+<rect x="762.0" y="200" width="76.1" height="60" fill="#f59e0b" opacity="0.85"/>
+<text x="800.0" y="235.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">inputs</text>
+<text x="60.0" y="282.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">144 MHz</text>
+<text x="255.0" y="282.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">145 MHz</text>
+<text x="450.0" y="282.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">146 MHz</text>
+<text x="645.0" y="282.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">147 MHz</text>
+<text x="840.0" y="282.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">148 MHz</text>
+<line x1="551.4" y1="200" x2="551.4" y2="160" stroke="#48bb78" stroke-width="2"/>
+<text x="551.4" y="152.0" font-size="12" fill="#2a7348" text-anchor="middle" font-weight="bold">146.520 calling</text>
+<line x1="136.0" y1="200" x2="136.0" y2="160" stroke="#38b2ac" stroke-width="2"/>
+<text x="136.0" y="152.0" font-size="12" fill="#24706d" text-anchor="middle" font-weight="bold">144.390 APRS</text>
+<path d="M 487.0 262 Q 545.5 360 604.0 262" fill="none" stroke="#73848d" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="545.5" y="342.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="bold">600 kHz</text>
+<path d="M 683.0 262 Q 741.5 360 800.0 262" fill="none" stroke="#73848d" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="741.5" y="342.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="bold">600 kHz</text>
+<text x="450.0" y="440.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">Band edges 144–148 MHz are law (RBR-4); the segments are a voluntary band plan. Unlabelled areas: weak-signal and digital modes.</text>
+</svg>

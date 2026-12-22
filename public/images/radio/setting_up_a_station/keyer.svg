@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>An electronic keyer times the dits and dahs for you. The letters C Q sent twice. Hand-sent on a straight key, an illustrative version, the elements vary in length and spacing. Sent by a keyer, every dah is three dits long, the gaps inside a letter are one dit, and the gap between letters is three dits, the proportions of ITU-R M.1677-1. You squeeze the paddle; the keyer sends perfectly proportioned characters at the speed you set.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="15" y="15" width="870" height="370" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="48.0" font-size="16" fill="#846003" text-anchor="middle" font-weight="bold">An electronic keyer times the dits and dahs for you</text>
+<text x="70.0" y="76.0" font-size="13" fill="#5b686f" text-anchor="start" font-weight="bold">Hand-sent on a straight key (illustrative)</text>
+<line x1="70" y1="136" x2="830" y2="136" stroke="#7d8d95"/>
+<rect x="67.0" y="98" width="89.0" height="36" rx="3" fill="#718096" fill-opacity="0.85"/>
+<rect x="185.7" y="98" width="31.2" height="36" rx="3" fill="#718096" fill-opacity="0.85"/>
+<rect x="228.5" y="98" width="105.1" height="36" rx="3" fill="#718096" fill-opacity="0.85"/>
+<rect x="343.6" y="98" width="37.9" height="36" rx="3" fill="#718096" fill-opacity="0.85"/>
+<rect x="467.4" y="98" width="85.3" height="36" rx="3" fill="#718096" fill-opacity="0.85"/>
+<rect x="571.4" y="98" width="94.0" height="36" rx="3" fill="#718096" fill-opacity="0.85"/>
+<rect x="695.8" y="98" width="33.3" height="36" rx="3" fill="#718096" fill-opacity="0.85"/>
+<rect x="747.7" y="98" width="100.7" height="36" rx="3" fill="#718096" fill-opacity="0.85"/>
+<text x="70.0" y="216.0" font-size="13" fill="#8f5c06" text-anchor="start" font-weight="bold">Keyer: dah = 3 dits, 1-dit gaps, 3 dits between letters</text>
+<line x1="70" y1="276" x2="830" y2="276" stroke="#7d8d95"/>
+<rect x="70.0" y="238" width="84.4" height="36" rx="3" fill="#f59e0b" fill-opacity="0.85"/>
+<rect x="182.6" y="238" width="28.1" height="36" rx="3" fill="#f59e0b" fill-opacity="0.85"/>
+<rect x="238.9" y="238" width="84.4" height="36" rx="3" fill="#f59e0b" fill-opacity="0.85"/>
+<rect x="351.5" y="238" width="28.1" height="36" rx="3" fill="#f59e0b" fill-opacity="0.85"/>
+<rect x="464.1" y="238" width="84.4" height="36" rx="3" fill="#f59e0b" fill-opacity="0.85"/>
+<rect x="576.7" y="238" width="84.4" height="36" rx="3" fill="#f59e0b" fill-opacity="0.85"/>
+<rect x="689.3" y="238" width="28.1" height="36" rx="3" fill="#f59e0b" fill-opacity="0.85"/>
+<rect x="745.6" y="238" width="84.4" height="36" rx="3" fill="#f59e0b" fill-opacity="0.85"/>
+<line x1="70.0" y1="280" x2="70.0" y2="292" stroke="#7d8d95"/>
+<line x1="98.1" y1="280" x2="98.1" y2="286" stroke="#7d8d95"/>
+<line x1="126.3" y1="280" x2="126.3" y2="286" stroke="#7d8d95"/>
+<line x1="154.4" y1="280" x2="154.4" y2="286" stroke="#7d8d95"/>
+<line x1="182.6" y1="280" x2="182.6" y2="286" stroke="#7d8d95"/>
+<line x1="210.7" y1="280" x2="210.7" y2="292" stroke="#7d8d95"/>
+<line x1="238.9" y1="280" x2="238.9" y2="286" stroke="#7d8d95"/>
+<line x1="267.0" y1="280" x2="267.0" y2="286" stroke="#7d8d95"/>
+<line x1="295.2" y1="280" x2="295.2" y2="286" stroke="#7d8d95"/>
+<line x1="323.3" y1="280" x2="323.3" y2="286" stroke="#7d8d95"/>
+<line x1="351.5" y1="280" x2="351.5" y2="292" stroke="#7d8d95"/>
+<line x1="379.6" y1="280" x2="379.6" y2="286" stroke="#7d8d95"/>
+<line x1="407.8" y1="280" x2="407.8" y2="286" stroke="#7d8d95"/>
+<line x1="435.9" y1="280" x2="435.9" y2="286" stroke="#7d8d95"/>
+<line x1="464.1" y1="280" x2="464.1" y2="286" stroke="#7d8d95"/>
+<line x1="492.2" y1="280" x2="492.2" y2="292" stroke="#7d8d95"/>
+<line x1="520.4" y1="280" x2="520.4" y2="286" stroke="#7d8d95"/>
+<line x1="548.5" y1="280" x2="548.5" y2="286" stroke="#7d8d95"/>
+<line x1="576.7" y1="280" x2="576.7" y2="286" stroke="#7d8d95"/>
+<line x1="604.8" y1="280" x2="604.8" y2="286" stroke="#7d8d95"/>
+<line x1="633.0" y1="280" x2="633.0" y2="292" stroke="#7d8d95"/>
+<line x1="661.1" y1="280" x2="661.1" y2="286" stroke="#7d8d95"/>
+<line x1="689.3" y1="280" x2="689.3" y2="286" stroke="#7d8d95"/>
+<line x1="717.4" y1="280" x2="717.4" y2="286" stroke="#7d8d95"/>
+<line x1="745.6" y1="280" x2="745.6" y2="286" stroke="#7d8d95"/>
+<line x1="773.7" y1="280" x2="773.7" y2="292" stroke="#7d8d95"/>
+<line x1="801.9" y1="280" x2="801.9" y2="286" stroke="#7d8d95"/>
+<line x1="830.0" y1="280" x2="830.0" y2="286" stroke="#7d8d95"/>
+<text x="70.0" y="310.0" font-size="10" fill="#5a676e" text-anchor="start" font-weight="normal" font-style="italic">one tick = one dit</text>
+<text x="224.8" y="340.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">C  (–·–·)</text>
+<text x="647.0" y="340.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">Q  (––·–)</text>
+<text x="450.0" y="372.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">You squeeze the paddle; the keyer sends perfectly proportioned characters at the speed you set.</text>
+</svg>

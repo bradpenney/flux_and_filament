@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>A superheterodyne receiver tuned to 3.540 megahertz. The antenna feeds the RF amplifier, the front end, which must be low-noise. The mixer combines the 3.540 megahertz signal with a 3.995 megahertz local oscillator, which sets the received frequency, and converts it to the 455 kilohertz intermediate frequency. The IF filter provides the selectivity and the IF amplifier most of the gain. The detector, a product detector fed by the beat frequency oscillator for SSB and CW, or an FM detector, recovers the audio, and the AF amplifier, which carries the volume control, squelch and any audio filter, drives the speaker. 3.995 minus 3.540 is 0.455 megahertz: every station is moved to the same IF, so one fixed filter and amplifier serve them all.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#a0aec0"/></marker></defs>
+<rect x="15" y="15" width="870" height="490" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="48.0" font-size="16" fill="#846003" text-anchor="middle" font-weight="bold">A superheterodyne receiver, tuned to 3.540 MHz</text>
+<text x="60.0" y="105.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">antenna</text>
+<path d="M 60 115 L 60 147 M 48 115 L 60 129 L 72 115" stroke="#73848d" stroke-width="2.5" fill="none"/>
+<line x1="64" y1="145" x2="98" y2="145" stroke="#73848d" stroke-width="2.5" marker-end="url(#ah)"/>
+<polygon points="100.0,119.0 230.0,119.0 245.4,109.1 115.4,109.1" fill="#70a1ca" data-shade="1"/>
+<rect x="100.0" y="119.0" width="130.0" height="46.0" fill="#347ab4"/>
+<rect x="100.0" y="119.0" width="130.0" height="46.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="230.0,165.0 230.0,119.0 245.4,109.1 245.4,155.1" fill="#1c4363" data-shade="1"/>
+<text x="165.0" y="147.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">RF amplifier</text>
+<text x="165.0" y="185.0" font-size="10" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">front end: low noise</text>
+<line x1="256" y1="145" x2="300" y2="145" stroke="#73848d" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="278.0" y="137.0" font-size="10" fill="#846003" text-anchor="middle" font-weight="bold">3.540 MHz</text>
+<polygon points="302.0,119.0 412.0,119.0 427.4,109.1 317.4,109.1" fill="#a590cf" data-shade="1"/>
+<rect x="302.0" y="119.0" width="110.0" height="46.0" fill="#7f61bb"/>
+<rect x="302.0" y="119.0" width="110.0" height="46.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="412.0,165.0 412.0,119.0 427.4,109.1 427.4,155.1" fill="#453566" data-shade="1"/>
+<text x="357.0" y="147.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">mixer</text>
+<line x1="438" y1="145" x2="482" y2="145" stroke="#73848d" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="460.0" y="137.0" font-size="10" fill="#846003" text-anchor="middle" font-weight="bold">455 kHz</text>
+<polygon points="484.0,119.0 604.0,119.0 619.4,109.1 499.4,109.1" fill="#6bafac" data-shade="1"/>
+<rect x="484.0" y="119.0" width="120.0" height="46.0" fill="#2c8e89"/>
+<rect x="484.0" y="119.0" width="120.0" height="46.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="604.0,165.0 604.0,119.0 619.4,109.1 619.4,155.1" fill="#184e4b" data-shade="1"/>
+<text x="544.0" y="147.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">IF filter</text>
+<text x="544.0" y="185.0" font-size="10" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">selectivity</text>
+<line x1="630" y1="145" x2="674" y2="145" stroke="#73848d" stroke-width="2.5" marker-end="url(#ah)"/>
+<polygon points="676.0,119.0 806.0,119.0 821.4,109.1 691.4,109.1" fill="#6bafac" data-shade="1"/>
+<rect x="676.0" y="119.0" width="130.0" height="46.0" fill="#2c8e89"/>
+<rect x="676.0" y="119.0" width="130.0" height="46.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="806.0,165.0 806.0,119.0 821.4,109.1 821.4,155.1" fill="#184e4b" data-shade="1"/>
+<text x="741.0" y="147.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">IF amplifier</text>
+<text x="741.0" y="185.0" font-size="10" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">most of the gain</text>
+<polygon points="302.0,229.0 412.0,229.0 427.4,219.1 317.4,219.1" fill="#d5a452" data-shade="1"/>
+<rect x="302.0" y="229.0" width="110.0" height="46.0" fill="#c47e08"/>
+<rect x="302.0" y="229.0" width="110.0" height="46.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="412.0,275.0 412.0,229.0 427.4,219.1 427.4,265.1" fill="#6b4504" data-shade="1"/>
+<text x="357.0" y="248.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">local</text>
+<text x="357.0" y="263.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">oscillator</text>
+<text x="357.0" y="295.0" font-size="10" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">sets the frequency</text>
+<line x1="357" y1="227" x2="357" y2="171" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="372.0" y="211.0" font-size="10" fill="#846003" text-anchor="start" font-weight="bold">3.995 MHz</text>
+<path d="M 741 193 L 741 310 L 700 310" stroke="#73848d" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<polygon points="560.0,290.0 700.0,290.0 715.4,280.1 575.4,280.1" fill="#74b48f" data-shade="1"/>
+<rect x="560.0" y="290.0" width="140.0" height="46.0" fill="#399560"/>
+<rect x="560.0" y="290.0" width="140.0" height="46.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="700.0,336.0 700.0,290.0 715.4,280.1 715.4,326.1" fill="#1f5134" data-shade="1"/>
+<text x="630.0" y="309.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">detector</text>
+<text x="630.0" y="324.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">(product or FM)</text>
+<polygon points="560.0,394.0 700.0,394.0 715.4,384.1 575.4,384.1" fill="#d5a452" data-shade="1"/>
+<rect x="560.0" y="394.0" width="140.0" height="46.0" fill="#c47e08"/>
+<rect x="560.0" y="394.0" width="140.0" height="46.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="700.0,440.0 700.0,394.0 715.4,384.1 715.4,430.1" fill="#6b4504" data-shade="1"/>
+<text x="630.0" y="413.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">beat frequency</text>
+<text x="630.0" y="428.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">oscillator (BFO)</text>
+<text x="630.0" y="460.0" font-size="10" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">SSB/CW only</text>
+<line x1="630" y1="392" x2="630" y2="344" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="556" y1="314" x2="446" y2="314" stroke="#73848d" stroke-width="2.5" marker-end="url(#ah)"/>
+<polygon points="310.0,290.0 440.0,290.0 455.4,280.1 325.4,280.1" fill="#d99494" data-shade="1"/>
+<rect x="310.0" y="290.0" width="130.0" height="46.0" fill="#c96767"/>
+<rect x="310.0" y="290.0" width="130.0" height="46.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="440.0,336.0 440.0,290.0 455.4,280.1 455.4,326.1" fill="#6e3838" data-shade="1"/>
+<text x="375.0" y="318.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">AF amplifier</text>
+<text x="375.0" y="356.0" font-size="10" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">volume, squelch, audio filter</text>
+<line x1="306" y1="314" x2="236" y2="314" stroke="#73848d" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 200 294 L 218 294 L 232 280 L 232 348 L 218 334 L 200 334 Z" fill="#a1a1a1"/>
+<text x="214.0" y="370.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">speaker</text>
+<text x="450.0" y="495.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">Mixer: 3.995 − 3.540 = 0.455 MHz. Every station is moved to the same IF, so one fixed filter and amplifier serve them all.</text>
+</svg>

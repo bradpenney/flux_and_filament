@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 490" width="900" height="490" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Working through a complaint, in order. In your home: first check your own equipment, since a cure at home costs no neighbour anything; then make your station clean with a low-pass filter, covers on, ferrites and a log. With the neighbour: listen, then test together, noting when, which bands and which device; then filters at their end, which they choose and install, or approve. ISED: a district office deals with harmful interference only and can measure on site; EMCAB-2 decides responsibility, above 1.83 volts per metre the transmitter, below it the device. Most complaints end in the second lane, with a filter and a neighbour on good terms.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="15" y="15" width="870" height="460" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="48.0" font-size="16" fill="#846003" text-anchor="middle" font-weight="bold">Working through a complaint: the order matters</text>
+<rect x="40" y="84" width="820" height="108" rx="12" fill="#f59e0b" fill-opacity="0.06" stroke="#f59e0b" stroke-opacity="0.5"/>
+<text x="60.0" y="108.0" font-size="13" fill="#8f5c06" text-anchor="start" font-weight="bold">Your home</text>
+<rect x="220" y="106" width="300" height="64" rx="10" fill="#f59e0b" fill-opacity="0.16" stroke="#f59e0b" stroke-width="2"/>
+<circle cx="244" cy="138" r="13" fill="#f59e0b"/>
+<text x="244.0" y="143.0" font-size="12" fill="#1a202c" text-anchor="middle" font-weight="bold">1</text>
+<text x="266.0" y="132.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="bold">Check your own equipment first</text>
+<text x="266.0" y="150.0" font-size="10" fill="#5a676e" text-anchor="start" font-weight="normal" font-style="italic">a cure at home costs no neighbour anything</text>
+<line x1="522.0" y1="138.0" x2="538.0" y2="138.0" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="540" y="106" width="300" height="64" rx="10" fill="#f59e0b" fill-opacity="0.16" stroke="#f59e0b" stroke-width="2"/>
+<circle cx="564" cy="138" r="13" fill="#f59e0b"/>
+<text x="564.0" y="143.0" font-size="12" fill="#1a202c" text-anchor="middle" font-weight="bold">2</text>
+<text x="586.0" y="132.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="bold">Make your station clean</text>
+<text x="586.0" y="150.0" font-size="10" fill="#5a676e" text-anchor="start" font-weight="normal" font-style="italic">low-pass filter, covers, ferrites, a log</text>
+<path d="M840,170 C860,194 240,188 240,228" fill="none" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="40" y="208" width="820" height="108" rx="12" fill="#48bb78" fill-opacity="0.06" stroke="#48bb78" stroke-opacity="0.5"/>
+<text x="60.0" y="232.0" font-size="13" fill="#2a7348" text-anchor="start" font-weight="bold">With the neighbour</text>
+<rect x="220" y="230" width="300" height="64" rx="10" fill="#48bb78" fill-opacity="0.16" stroke="#48bb78" stroke-width="2"/>
+<circle cx="244" cy="262" r="13" fill="#48bb78"/>
+<text x="244.0" y="267.0" font-size="12" fill="#1a202c" text-anchor="middle" font-weight="bold">3</text>
+<text x="266.0" y="256.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="bold">Listen, then test together</text>
+<text x="266.0" y="274.0" font-size="10" fill="#5a676e" text-anchor="start" font-weight="normal" font-style="italic">when, which bands, which device</text>
+<line x1="522.0" y1="262.0" x2="538.0" y2="262.0" stroke="#48bb78" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="540" y="230" width="300" height="64" rx="10" fill="#48bb78" fill-opacity="0.16" stroke="#48bb78" stroke-width="2"/>
+<circle cx="564" cy="262" r="13" fill="#48bb78"/>
+<text x="564.0" y="267.0" font-size="12" fill="#1a202c" text-anchor="middle" font-weight="bold">4</text>
+<text x="586.0" y="256.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="bold">Filters at their end</text>
+<text x="586.0" y="274.0" font-size="10" fill="#5a676e" text-anchor="start" font-weight="normal" font-style="italic">they choose and install, or approve</text>
+<path d="M840,294 C860,318 240,312 240,352" fill="none" stroke="#48bb78" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="40" y="332" width="820" height="108" rx="12" fill="#9f7aea" fill-opacity="0.06" stroke="#9f7aea" stroke-opacity="0.5"/>
+<text x="60.0" y="356.0" font-size="13" fill="#7541e1" text-anchor="start" font-weight="bold">ISED</text>
+<rect x="220" y="354" width="300" height="64" rx="10" fill="#9f7aea" fill-opacity="0.16" stroke="#9f7aea" stroke-width="2"/>
+<circle cx="244" cy="386" r="13" fill="#9f7aea"/>
+<text x="244.0" y="391.0" font-size="12" fill="#1a202c" text-anchor="middle" font-weight="bold">5</text>
+<text x="266.0" y="380.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="bold">Harmful interference only</text>
+<text x="266.0" y="398.0" font-size="10" fill="#5a676e" text-anchor="start" font-weight="normal" font-style="italic">a district office can measure on site</text>
+<line x1="522.0" y1="386.0" x2="538.0" y2="386.0" stroke="#9f7aea" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="540" y="354" width="300" height="64" rx="10" fill="#9f7aea" fill-opacity="0.16" stroke="#9f7aea" stroke-width="2"/>
+<circle cx="564" cy="386" r="13" fill="#9f7aea"/>
+<text x="564.0" y="391.0" font-size="12" fill="#1a202c" text-anchor="middle" font-weight="bold">6</text>
+<text x="586.0" y="380.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="bold">EMCAB-2 decides</text>
+<text x="586.0" y="398.0" font-size="10" fill="#5a676e" text-anchor="start" font-weight="normal" font-style="italic">above 1.83 V/m: the transmitter; below: the device</text>
+<text x="450.0" y="466.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">Most complaints end in the second lane, with a filter and a neighbour on good terms.</text>
+</svg>

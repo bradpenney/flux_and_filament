@@ -1,0 +1,103 @@
+---
+// A section: its chart, then one card per topic. Articles are not listed
+// here; they appear when you open a topic.
+import Base from '../../layouts/Base.astro';
+import { SECTIONS, type SectionKey } from '../../data/sections';
+import { STRUCTURE, VOYAGES, count, entry, type Page } from '../../data/structure';
+
+export function getStaticPaths() {
+  return Object.keys(SECTIONS).map((section) => ({ params: { section } }));
+}
+
+const charts = import.meta.glob('../../assets/maps/*.svg', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+const key = Astro.params.section as SectionKey;
+const section = SECTIONS[key];
+const s = STRUCTURE[key];
+const chart = charts[`../../assets/maps/${key}.svg`] + (charts[`../../assets/maps/${key}-tall.svg`] ?? ''); // wide, then the phone's
+const voyages = VOYAGES.filter((t) => t.legs.some((l) => l.section === key));
+const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
+// for the position fix: each island's link and the articles it stands for
+const fix = s.topics.map((t) => ({ href: entry(t).url, pages: t.pages.map((p) => p.url) }));
+---
+<Base title={`${section.name} | Flux & Filament`} description={section.blurb} section={key}>
+  <div class="section-page">
+    <header class="section-head">
+      <h1>{section.name}</h1>
+      <p class="lede">{section.blurb}</p>
+    </header>
+
+    <figure class="map-wrap" set:html={chart} />
+    <p class="fix-note" hidden>Position fix: an island fills in as you read its articles, and the ring marks the topic you read last. It's kept in this browser only. <button type="button" class="fix-clear">Clear</button></p>
+    <script type="application/json" id="fix-data" set:html={JSON.stringify(fix)} />
+    <script is:inline>
+      // Position fix: reading progress from localStorage (written by each article page); nothing leaves the browser
+      (() => {
+        let read = [], last = null;
+        try { read = JSON.parse(localStorage.getItem('ff-read') || '[]'); last = localStorage.getItem('ff-last'); } catch (e) { return; }
+        const seen = new Set(read);
+        const data = JSON.parse(document.getElementById('fix-data').textContent);
+        let any = false;
+        for (const t of data) {
+          const n = t.pages.filter((u) => seen.has(u)).length;
+          if (!n && !t.pages.includes(last)) continue;
+          any = true;
+          for (const a of document.querySelectorAll(`.section-chart a.isle[href="${t.href}"]`)) {
+            const shape = a.querySelector('.isle-shape');
+            if (shape && n) shape.setAttribute('fill-opacity', n === t.pages.length ? '0.5' : '0.22');
+            for (const c of a.querySelectorAll('.isle-count')) c.textContent = `${n} of ${t.pages.length} read`;
+            a.setAttribute('aria-label', `${a.getAttribute('aria-label')}, ${n} of ${t.pages.length} articles read`);
+            if (t.pages.includes(last)) {
+              const buoy = a.querySelector('circle');
+              const ring = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+              ring.setAttribute('cx', buoy.getAttribute('cx')); ring.setAttribute('cy', buoy.getAttribute('cy'));
+              ring.setAttribute('r', String(Number(buoy.getAttribute('r')) + 5));
+              ring.setAttribute('class', 'fix-ring');
+              buoy.after(ring);
+              a.setAttribute('aria-label', `${a.getAttribute('aria-label')}; your position, the topic you read last`);
+            }
+          }
+        }
+        const note = document.querySelector('.fix-note');
+        if (any) note.hidden = false;
+        note.querySelector('.fix-clear').addEventListener('click', () => {
+          try { localStorage.removeItem('ff-read'); localStorage.removeItem('ff-last'); } catch (e) {}
+          location.reload();
+        });
+      })();
+    </script>
+
+    {(s.start || voyages.length > 0) && (
+      <div class="section-ways">
+        {s.start && <p><a class="way" href={s.start.url}>Start here</a> The map of the whole section, and what to read first.</p>}
+        {voyages.map((t) => <p><a class="way" href={`/voyages/${t.slug}/`}>{t.name}</a> {t.summary}</p>)}
+      </div>
+    )}
+
+    <h2 class="rule-title">The topics, in order</h2>
+    <ol class="topic-cards">
+      {s.topics.map((t, i) => {
+        const to = entry(t);
+        return (
+          <li class="card">
+            <p class="card-n"><span class="visually-hidden">Topic </span>{i + 1}</p>
+            <h3><a href={to.url}>{t.name}</a></h3>
+            {t.summary && <p class="card-text">{t.summary}</p>}
+            {t.stages.length > 1 && (
+              <ol class="card-stages">{t.stages.map((st) => <li>{st.name}</li>)}</ol>
+            )}
+            <p class="card-meta">{plural(t.pages.length, 'article')}{t.stages.length > 1 ? ` in ${t.stages.length} stages` : ''}</p>
+          </li>
+        );
+      })}
+    </ol>
+
+    {s.shelf && (
+      <section class="shelf" aria-labelledby="shelf-title">
+        <h2 id="shelf-title">{s.shelf.overview ? <a href={s.shelf.overview.url}>{s.shelf.name}</a> : s.shelf.name}</h2>
+        <p>Reference pages to keep beside the bench, in no particular order: {plural(s.shelf.pages.length, 'page')}.</p>
+        {!s.shelf.overview && <ul>{s.shelf.pages.map((p) => <li><a href={p.url}>{p.title}</a></li>)}</ul>}
+      </section>
+    )}
+
+  </div>
+</Base>

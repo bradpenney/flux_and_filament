@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Two panels. Coax straight to a dipole: the dipole is balanced and the coax unbalanced, so current flows on the outside of the shield, the feedline radiates, and RF can come back into the shack. With a balun at the feed point, between the coax and the antenna: the current stays inside the coax and only the antenna radiates.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="15" y="15" width="425" height="400" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<rect x="460" y="15" width="425" height="400" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="227.0" y="50.0" font-size="15" fill="#846003" text-anchor="middle" font-weight="bold">Coax straight to a dipole</text>
+<line x1="45" y1="110" x2="217" y2="110" stroke="#d08a4a" stroke-width="5"/>
+<line x1="237" y1="110" x2="410" y2="110" stroke="#d08a4a" stroke-width="5"/>
+<text x="95.0" y="96.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">dipole: balanced</text>
+<rect x="220" y="112" width="14" height="188" fill="#1a1a1a" stroke="#737373"/>
+<text x="247.0" y="280.0" font-size="11" fill="#5a676e" text-anchor="start" font-weight="normal" font-style="italic">coax: unbalanced</text>
+<path d="M 237 150 q 12 -10 24 0 q 12 10 24 0" fill="none" stroke="#fb4a4a" stroke-width="2.5"/>
+<path d="M 237 184 q 12 -10 24 0 q 12 10 24 0" fill="none" stroke="#fb4a4a" stroke-width="2.5"/>
+<path d="M 237 218 q 12 -10 24 0 q 12 10 24 0" fill="none" stroke="#fb4a4a" stroke-width="2.5"/>
+<path d="M 237 252 q 12 -10 24 0 q 12 10 24 0" fill="none" stroke="#fb4a4a" stroke-width="2.5"/>
+<path d="M 237 286 q 12 -10 24 0 q 12 10 24 0" fill="none" stroke="#fb4a4a" stroke-width="2.5"/>
+<text x="209.0" y="200.0" font-size="11" fill="#d00505" text-anchor="end" font-weight="bold">current on the</text>
+<text x="209.0" y="216.0" font-size="11" fill="#d00505" text-anchor="end" font-weight="bold">outside of the shield</text>
+<rect x="67.0" y="346.0" width="320" height="28" rx="14.0" fill="#fc8181"/>
+<rect x="67.0" y="346.0" width="320" height="28" rx="14.0" fill="url(#gloss)"/>
+<text x="227.0" y="364.3" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">the feedline radiates; RF in the shack</text>
+<text x="672.0" y="50.0" font-size="15" fill="#846003" text-anchor="middle" font-weight="bold">With a balun at the feed point</text>
+<line x1="490" y1="110" x2="662" y2="110" stroke="#d08a4a" stroke-width="5"/>
+<line x1="682" y1="110" x2="855" y2="110" stroke="#d08a4a" stroke-width="5"/>
+<text x="540.0" y="96.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal" font-style="italic">dipole: balanced</text>
+<polygon points="650.0,112.0 694.0,112.0 706.6,103.9 662.6,103.9" fill="#bba1f0" data-shade="1"/>
+<rect x="650.0" y="112.0" width="44.0" height="28.0" fill="#9f7aea"/>
+<rect x="650.0" y="112.0" width="44.0" height="28.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="694.0,140.0 694.0,112.0 706.6,103.9 706.6,131.9" fill="#574380" data-shade="1"/>
+<text x="716.0" y="130.0" font-size="12" fill="#7541e1" text-anchor="start" font-weight="bold">balun</text>
+<line x1="666" y1="110" x2="666" y2="112" stroke="#d08a4a" stroke-width="3"/>
+<rect x="665" y="142" width="14" height="158" fill="#1a1a1a" stroke="#737373"/>
+<text x="692.0" y="280.0" font-size="11" fill="#5a676e" text-anchor="start" font-weight="normal" font-style="italic">coax: unbalanced</text>
+<rect x="492.0" y="346.0" width="360" height="28" rx="14.0" fill="#48bb78"/>
+<rect x="492.0" y="346.0" width="360" height="28" rx="14.0" fill="url(#gloss)"/>
+<text x="672.0" y="364.3" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">current stays inside; only the antenna radiates</text>
+</svg>

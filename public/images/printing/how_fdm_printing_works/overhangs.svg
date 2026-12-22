@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Walls leaning out at 0, 30, 45, 55 and 70 degrees from vertical, drawn as stacks of printed lines: each line steps out over the one below, so at 45 degrees about half of each line is over air, at 55 degrees (PLA Basic's stated limit) about two-thirds, and at 70 degrees all of it.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="780" height="360" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="400.0" y="46.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">Each line steps out over the one below it</text>
+<rect x="65.0" y="230.0" width="21.0" height="10.0" rx="5.0" fill="#38a169" stroke="#21603f" stroke-width="1"/>
+<rect x="65.0" y="220.0" width="21.0" height="10.0" rx="5.0" fill="#38a169" stroke="#21603f" stroke-width="1"/>
+<rect x="65.0" y="210.0" width="21.0" height="10.0" rx="5.0" fill="#38a169" stroke="#21603f" stroke-width="1"/>
+<rect x="65.0" y="200.0" width="21.0" height="10.0" rx="5.0" fill="#38a169" stroke="#21603f" stroke-width="1"/>
+<rect x="65.0" y="190.0" width="21.0" height="10.0" rx="5.0" fill="#38a169" stroke="#21603f" stroke-width="1"/>
+<line x1="55" y1="240" x2="155" y2="240" stroke="#73848d" stroke-width="2"/>
+<text x="103.0" y="270.0" font-size="16" fill="#5a676e" text-anchor="middle" font-weight="bold">0°</text>
+<text x="103.0" y="292.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="normal">0% on air</text>
+<rect x="205.0" y="230.0" width="21.0" height="10.0" rx="5.0" fill="#38a169" stroke="#21603f" stroke-width="1"/>
+<rect x="210.8" y="220.0" width="21.0" height="10.0" rx="5.0" fill="#38a169" stroke="#21603f" stroke-width="1"/>
+<rect x="216.5" y="210.0" width="21.0" height="10.0" rx="5.0" fill="#38a169" stroke="#21603f" stroke-width="1"/>
+<rect x="222.3" y="200.0" width="21.0" height="10.0" rx="5.0" fill="#38a169" stroke="#21603f" stroke-width="1"/>
+<rect x="228.1" y="190.0" width="21.0" height="10.0" rx="5.0" fill="#38a169" stroke="#21603f" stroke-width="1"/>
+<line x1="195" y1="240" x2="295" y2="240" stroke="#73848d" stroke-width="2"/>
+<text x="243.0" y="270.0" font-size="16" fill="#5a676e" text-anchor="middle" font-weight="bold">30°</text>
+<text x="243.0" y="292.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="normal">27% on air</text>
+<rect x="345.0" y="230.0" width="21.0" height="10.0" rx="5.0" fill="#38a169" stroke="#21603f" stroke-width="1"/>
+<rect x="355.0" y="220.0" width="21.0" height="10.0" rx="5.0" fill="#38a169" stroke="#21603f" stroke-width="1"/>
+<rect x="365.0" y="210.0" width="21.0" height="10.0" rx="5.0" fill="#38a169" stroke="#21603f" stroke-width="1"/>
+<rect x="375.0" y="200.0" width="21.0" height="10.0" rx="5.0" fill="#38a169" stroke="#21603f" stroke-width="1"/>
+<rect x="385.0" y="190.0" width="21.0" height="10.0" rx="5.0" fill="#38a169" stroke="#21603f" stroke-width="1"/>
+<line x1="335" y1="240" x2="435" y2="240" stroke="#73848d" stroke-width="2"/>
+<text x="383.0" y="270.0" font-size="16" fill="#5a676e" text-anchor="middle" font-weight="bold">45°</text>
+<text x="383.0" y="292.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="normal">48% on air</text>
+<rect x="490.0" y="230.0" width="21.0" height="10.0" rx="5.0" fill="#38a169" stroke="#21603f" stroke-width="1"/>
+<rect x="504.3" y="220.0" width="21.0" height="10.0" rx="5.0" fill="#38a169" stroke="#21603f" stroke-width="1"/>
+<rect x="518.6" y="210.0" width="21.0" height="10.0" rx="5.0" fill="#38a169" stroke="#21603f" stroke-width="1"/>
+<rect x="532.8" y="200.0" width="21.0" height="10.0" rx="5.0" fill="#38a169" stroke="#21603f" stroke-width="1"/>
+<rect x="547.1" y="190.0" width="21.0" height="10.0" rx="5.0" fill="#38a169" stroke="#21603f" stroke-width="1"/>
+<line x1="480" y1="240" x2="580" y2="240" stroke="#73848d" stroke-width="2"/>
+<text x="528.0" y="270.0" font-size="16" fill="#5a676e" text-anchor="middle" font-weight="bold">55°</text>
+<text x="528.0" y="292.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="normal">68% on air</text>
+<rect x="635.0" y="230.0" width="21.0" height="10.0" rx="5.0" fill="#fc8181" stroke="#974d4d" stroke-width="1"/>
+<rect x="662.5" y="220.0" width="21.0" height="10.0" rx="5.0" fill="#fc8181" stroke="#974d4d" stroke-width="1"/>
+<rect x="689.9" y="210.0" width="21.0" height="10.0" rx="5.0" fill="#fc8181" stroke="#974d4d" stroke-width="1"/>
+<rect x="717.4" y="200.0" width="21.0" height="10.0" rx="5.0" fill="#fc8181" stroke="#974d4d" stroke-width="1"/>
+<rect x="744.9" y="190.0" width="21.0" height="10.0" rx="5.0" fill="#fc8181" stroke="#974d4d" stroke-width="1"/>
+<line x1="625" y1="240" x2="725" y2="240" stroke="#73848d" stroke-width="2"/>
+<text x="673.0" y="270.0" font-size="16" fill="#5a676e" text-anchor="middle" font-weight="bold">70°</text>
+<text x="673.0" y="292.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="normal">all on air</text>
+<rect x="464" y="116" width="128" height="200" rx="10" fill="none" stroke="#f59e0b" stroke-width="1.6" stroke-dasharray="6 5"/>
+<text x="528.0" y="106.0" font-size="14" fill="#8f5c06" text-anchor="middle" font-weight="bold">PLA Basic's limit</text>
+<text x="400.0" y="352.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">Angle from vertical; lines 0.42 mm wide, 0.2 mm tall (drawn 50 times life size)</text>
+</svg>

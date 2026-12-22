@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import { SECTIONS } from '../../data/sections';
+import { VOYAGES } from '../../data/structure';
+---
+<Base title="Voyages | Flux & Filament" description="Voyages through Flux & Filament: routes that cross sections, each a reading order from a home port to a destination.">
+  <div class="voyage-page">
+    <h1>Voyages</h1>
+    <p class="lede">A section reads in order on its own. A voyage is a route that crosses sections, calling at the pages one section needs from another, in order, so you don't have to chart that course yourself.</p>
+    <ul class="voyage-list">
+      {VOYAGES.map((t) => (
+        <li>
+          <a href={`/voyages/${t.slug}/`}>{t.name}</a>
+          <p>{t.summary}</p>
+          <p class="section-facts">{t.legs.map((l) => `${l.stops.length} ${l.stops.length === 1 ? 'port' : 'ports'} of call in ${SECTIONS[l.section].name}`).join(', then ')}</p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</Base>
