@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev --port 4471",
-    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build --force && pagefind --site dist && python3 tools/audit.py && python3 tools/redirects.py --check",
+    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build --force && pagefind --site dist && python3 tools/sitemap.py && python3 tools/audit.py && python3 tools/redirects.py --check",
     "audit:phone": "python3 tools/audit.py --phone",
     "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview --host 0.0.0.0 --port 4471",
     "og": "python3 tools/og.py",

@@ -204,3 +204,5 @@ grammar; Radio descriptions trimmed (in `exploring_radio`); CNC spellings fixed 
   26.12.1 (Cloudflare's image has Python 3.14, so the audit can run there). README rewritten.
 - Secrets/PII scan of all 646 files to be committed: clean.
 - NEXT needs Brad's yes: first commit; GitHub repo (public/private?); then Cloudflare, DNS, redirects.
+- 2026-12-22: first commit 9768daa pushed to the new PUBLIC repo github.com/bradpenney/flux_and_filament (Brad: public, direct to main, no PRs). Signature verified by GitHub. Next: Brad connects the repo in Cloudflare Workers Builds (no GHA needed).
+- 2026-12-22 live: 102/102 pages match dist; search, og tags, 404, decks OK. Added tools/sitemap.py (in build) + public/robots.txt. DNS (via DDNS token, Brad asked): proxied AAAA 100:: for fluxandfilament.com, www.fluxandfilament.com, www.fluxandfilament.io. Certs cover apex + *.zone. Brad still to add: 2 redirect rules + Always Use HTTPS (token can't edit rules/settings).
