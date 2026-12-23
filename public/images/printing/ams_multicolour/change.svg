@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Six steps of a filament change from red to blue, each drawn as filament entering a nozzle. 1, cut: a blade severs the red filament above the nozzle. 2, retract: the AMS pulls the red back to its slot, leaving red only below the cut. 3, feed: the AMS pushes blue down to the extruder. 4, flush: the red left below the cut is pushed out beside the plate, a blob grading from red to blue. 5, wipe: the nozzle moves across a wiper. 6, prime: it prints a layer on the prime tower, then returns to the part.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="880" height="360" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">One filament change, red to blue</text>
+<text x="90.0" y="88.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">1. Cut</text>
+<rect x="83" y="108" width="14" height="70" fill="#fc8181" stroke="#a7a298" stroke-width="1"/>
+<path d="M 72 178 h 36 v 26 l -14 18 h -8 l -14 -18 z" fill="#73848d" stroke="#a7a298" stroke-width="1.5"/>
+<path d="M 83 180 h 14 v 26 l -5 12 h -4 l -5 -12 z" fill="#fc8181"/>
+<line x1="68" y1="164" x2="112" y2="158" stroke="#1a202c" stroke-width="3"/>
+<text x="116.0" y="172.0" font-size="11" fill="#5a676e" text-anchor="start" font-weight="normal">cut</text>
+<text x="90.0" y="314.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">the toolhead's blade</text>
+<text x="90.0" y="330.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">severs the red</text>
+<line x1="130.0" y1="160.0" x2="190.0" y2="160.0" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="234.0" y="88.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">2. Retract</text>
+<rect x="227" y="108" width="14" height="70" fill="none" stroke="#73848d" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M 216 178 h 36 v 26 l -14 18 h -8 l -14 -18 z" fill="#73848d" stroke="#a7a298" stroke-width="1.5"/>
+<path d="M 227 180 h 14 v 26 l -5 12 h -4 l -5 -12 z" fill="#fc8181"/>
+<text x="234.0" y="314.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">the AMS pulls the red</text>
+<text x="234.0" y="330.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">back to its slot</text>
+<line x1="274.0" y1="160.0" x2="334.0" y2="160.0" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="378.0" y="88.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">3. Feed</text>
+<rect x="371" y="108" width="14" height="70" fill="#3182ce" stroke="#a7a298" stroke-width="1"/>
+<path d="M 360 178 h 36 v 26 l -14 18 h -8 l -14 -18 z" fill="#73848d" stroke="#a7a298" stroke-width="1.5"/>
+<path d="M 371 180 h 14 v 26 l -5 12 h -4 l -5 -12 z" fill="#fc8181"/>
+<text x="378.0" y="314.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">the AMS pushes the</text>
+<text x="378.0" y="330.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">blue to the extruder</text>
+<line x1="418.0" y1="160.0" x2="478.0" y2="160.0" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="522.0" y="88.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">4. Flush</text>
+<rect x="515" y="108" width="14" height="70" fill="#3182ce" stroke="#a7a298" stroke-width="1"/>
+<path d="M 504 178 h 36 v 26 l -14 18 h -8 l -14 -18 z" fill="#73848d" stroke="#a7a298" stroke-width="1.5"/>
+<path d="M 515 180 h 14 v 26 l -5 12 h -4 l -5 -12 z" fill="#3182ce"/>
+<defs><linearGradient id="purge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3182ce"/><stop offset="1" stop-color="#fc8181"/></linearGradient></defs>
+<path d="M 518 228 q -14 20 -6 44 q 10 18 24 0 q 6 -22 -10 -44 z" fill="url(#purge)" stroke="#a7a298" stroke-width="1"/>
+<text x="522.0" y="314.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">red left below the cut</text>
+<text x="522.0" y="330.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">is pushed out,</text>
+<text x="522.0" y="346.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">beside the plate</text>
+<line x1="562.0" y1="160.0" x2="622.0" y2="160.0" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="666.0" y="88.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">5. Wipe</text>
+<rect x="659" y="108" width="14" height="70" fill="#3182ce" stroke="#a7a298" stroke-width="1"/>
+<path d="M 648 178 h 36 v 26 l -14 18 h -8 l -14 -18 z" fill="#73848d" stroke="#a7a298" stroke-width="1.5"/>
+<path d="M 659 180 h 14 v 26 l -5 12 h -4 l -5 -12 z" fill="#3182ce"/>
+<rect x="636" y="232" width="60" height="10" rx="3" fill="#73848d" stroke="#a7a298"/>
+<line x1="640.0" y1="252.0" x2="692.0" y2="252.0" stroke="#a7a298" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="666.0" y="314.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">the nozzle cleans</text>
+<text x="666.0" y="330.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">on the wiper</text>
+<line x1="706.0" y1="160.0" x2="766.0" y2="160.0" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="810.0" y="88.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">6. Prime</text>
+<rect x="803" y="108" width="14" height="70" fill="#3182ce" stroke="#a7a298" stroke-width="1"/>
+<path d="M 792 178 h 36 v 26 l -14 18 h -8 l -14 -18 z" fill="#73848d" stroke="#a7a298" stroke-width="1.5"/>
+<path d="M 803 180 h 14 v 26 l -5 12 h -4 l -5 -12 z" fill="#3182ce"/>
+<rect x="788" y="270" width="44" height="8" fill="#74858d" stroke="#a7a298" stroke-width="0.8"/>
+<rect x="788" y="261" width="44" height="8" fill="#74858d" stroke="#a7a298" stroke-width="0.8"/>
+<rect x="788" y="252" width="44" height="8" fill="#74858d" stroke="#a7a298" stroke-width="0.8"/>
+<rect x="788" y="243" width="44" height="8" fill="#74858d" stroke="#a7a298" stroke-width="0.8"/>
+<rect x="788" y="234" width="44" height="8" fill="#5a9bd7" stroke="#a7a298" stroke-width="0.8"/>
+<text x="810.0" y="314.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">a layer on the</text>
+<text x="810.0" y="330.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">prime tower,</text>
+<text x="810.0" y="346.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">then the part</text>
+</svg>

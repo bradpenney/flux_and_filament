@@ -126,7 +126,7 @@ Someone plans to print ABS on a P2S in a small bedroom, since the printer has a 
 
 ## What's Next
 
-A jam from a hot chamber is one way a print fails, and one of many. **[Troubleshooting Prints](/printing/troubleshooting/)** works back from what a failed print looks like to where it went wrong.
+The P2S Combo's other half is its AMS. **[Multi-Colour Printing with an AMS](/printing/ams_multicolour/)** explains how one nozzle prints four colours, where the flushed filament goes, and how to waste less of it.
 
 ## Further Reading
 

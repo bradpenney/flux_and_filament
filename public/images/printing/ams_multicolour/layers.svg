@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Two drawings of one part with four colour bands. Stood up, the bands are horizontal, so each layer is a single colour and the printer changes filament only where a band starts: three changes in the whole print. Laid on its side, every layer crosses all four bands, so each layer needs three changes; in Bambu's example that meant 22 times the waste and 11 times the print time.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="880" height="380" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">The same striped part, stood up and laid down</text>
+<rect x="150.0" y="240" width="70.0" height="10" fill="#fc8181" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="150.0" y="230" width="70.0" height="10" fill="#fc8181" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="150.0" y="220" width="70.0" height="10" fill="#fc8181" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="150.0" y="210" width="70.0" height="10" fill="#fc8181" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="150.0" y="200" width="70.0" height="10" fill="#f7fafc" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="150.0" y="190" width="70.0" height="10" fill="#f7fafc" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="150.0" y="180" width="70.0" height="10" fill="#f7fafc" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="150.0" y="170" width="70.0" height="10" fill="#f7fafc" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="150.0" y="160" width="70.0" height="10" fill="#3182ce" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="150.0" y="150" width="70.0" height="10" fill="#3182ce" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="150.0" y="140" width="70.0" height="10" fill="#3182ce" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="150.0" y="130" width="70.0" height="10" fill="#3182ce" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="150.0" y="120" width="70.0" height="10" fill="#f59e0b" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="150.0" y="110" width="70.0" height="10" fill="#f59e0b" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="150.0" y="100" width="70.0" height="10" fill="#f59e0b" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="150.0" y="90" width="70.0" height="10" fill="#f59e0b" stroke="#a7a298" stroke-width="0.6"/>
+<text x="185.0" y="280.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">Stood up</text>
+<text x="185.0" y="300.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">one colour on each layer</text>
+<text x="185.0" y="318.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">a change only where a stripe starts:</text>
+<text x="185.0" y="336.0" font-size="12" fill="#21603f" text-anchor="middle" font-weight="bold">3 changes in the whole print</text>
+<circle cx="236" cy="210" r="4" fill="#f59e0b"/>
+<circle cx="236" cy="170" r="4" fill="#f59e0b"/>
+<circle cx="236" cy="130" r="4" fill="#f59e0b"/>
+<rect x="480.0" y="240" width="75.0" height="10" fill="#fc8181" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="555.0" y="240" width="75.0" height="10" fill="#f7fafc" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="630.0" y="240" width="75.0" height="10" fill="#3182ce" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="705.0" y="240" width="75.0" height="10" fill="#f59e0b" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="480.0" y="230" width="75.0" height="10" fill="#fc8181" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="555.0" y="230" width="75.0" height="10" fill="#f7fafc" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="630.0" y="230" width="75.0" height="10" fill="#3182ce" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="705.0" y="230" width="75.0" height="10" fill="#f59e0b" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="480.0" y="220" width="75.0" height="10" fill="#fc8181" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="555.0" y="220" width="75.0" height="10" fill="#f7fafc" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="630.0" y="220" width="75.0" height="10" fill="#3182ce" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="705.0" y="220" width="75.0" height="10" fill="#f59e0b" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="480.0" y="210" width="75.0" height="10" fill="#fc8181" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="555.0" y="210" width="75.0" height="10" fill="#f7fafc" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="630.0" y="210" width="75.0" height="10" fill="#3182ce" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="705.0" y="210" width="75.0" height="10" fill="#f59e0b" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="480.0" y="200" width="75.0" height="10" fill="#fc8181" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="555.0" y="200" width="75.0" height="10" fill="#f7fafc" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="630.0" y="200" width="75.0" height="10" fill="#3182ce" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="705.0" y="200" width="75.0" height="10" fill="#f59e0b" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="480.0" y="190" width="75.0" height="10" fill="#fc8181" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="555.0" y="190" width="75.0" height="10" fill="#f7fafc" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="630.0" y="190" width="75.0" height="10" fill="#3182ce" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="705.0" y="190" width="75.0" height="10" fill="#f59e0b" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="480.0" y="180" width="75.0" height="10" fill="#fc8181" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="555.0" y="180" width="75.0" height="10" fill="#f7fafc" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="630.0" y="180" width="75.0" height="10" fill="#3182ce" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="705.0" y="180" width="75.0" height="10" fill="#f59e0b" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="480.0" y="170" width="75.0" height="10" fill="#fc8181" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="555.0" y="170" width="75.0" height="10" fill="#f7fafc" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="630.0" y="170" width="75.0" height="10" fill="#3182ce" stroke="#a7a298" stroke-width="0.6"/>
+<rect x="705.0" y="170" width="75.0" height="10" fill="#f59e0b" stroke="#a7a298" stroke-width="0.6"/>
+<text x="630.0" y="280.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">Laid on its side</text>
+<text x="630.0" y="300.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">all four colours on every layer</text>
+<text x="630.0" y="318.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">3 changes on every layer</text>
+<text x="630.0" y="336.0" font-size="12" fill="#d00505" text-anchor="middle" font-weight="bold">Bambu's example: 22 times the waste, 11 times the time</text>
+<circle cx="555" cy="245" r="2.4" fill="#f59e0b"/>
+<circle cx="630" cy="245" r="2.4" fill="#f59e0b"/>
+<circle cx="705" cy="245" r="2.4" fill="#f59e0b"/>
+<circle cx="555" cy="235" r="2.4" fill="#f59e0b"/>
+<circle cx="630" cy="235" r="2.4" fill="#f59e0b"/>
+<circle cx="705" cy="235" r="2.4" fill="#f59e0b"/>
+<circle cx="555" cy="225" r="2.4" fill="#f59e0b"/>
+<circle cx="630" cy="225" r="2.4" fill="#f59e0b"/>
+<circle cx="705" cy="225" r="2.4" fill="#f59e0b"/>
+<circle cx="555" cy="215" r="2.4" fill="#f59e0b"/>
+<circle cx="630" cy="215" r="2.4" fill="#f59e0b"/>
+<circle cx="705" cy="215" r="2.4" fill="#f59e0b"/>
+<circle cx="555" cy="205" r="2.4" fill="#f59e0b"/>
+<circle cx="630" cy="205" r="2.4" fill="#f59e0b"/>
+<circle cx="705" cy="205" r="2.4" fill="#f59e0b"/>
+<circle cx="555" cy="195" r="2.4" fill="#f59e0b"/>
+<circle cx="630" cy="195" r="2.4" fill="#f59e0b"/>
+<circle cx="705" cy="195" r="2.4" fill="#f59e0b"/>
+<circle cx="555" cy="185" r="2.4" fill="#f59e0b"/>
+<circle cx="630" cy="185" r="2.4" fill="#f59e0b"/>
+<circle cx="705" cy="185" r="2.4" fill="#f59e0b"/>
+<circle cx="555" cy="175" r="2.4" fill="#f59e0b"/>
+<circle cx="630" cy="175" r="2.4" fill="#f59e0b"/>
+<circle cx="705" cy="175" r="2.4" fill="#f59e0b"/>
+<circle cx="440" cy="372" r="4" fill="#f59e0b"/>
+<text x="450.0" y="376.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">a filament change</text>
+</svg>
