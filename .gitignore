@@ -3,3 +3,6 @@ dist/
 .astro/
 __pycache__/
 decks/*/anki/out/
+
+# narration renders (the bucket holds the published copies)
+audio/out/

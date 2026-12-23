@@ -1,0 +1,176 @@
+#!/usr/bin/env python3
+"""Narrate articles: spoken scripts in audio/scripts/ -> MP3s in the private R2 bucket flux-audio.
+
+    cd audio && poetry run python render.py radio/feedlines      # render, encode, upload one script
+    cd audio && poetry run python render.py --all                # every script whose text changed
+    python3 audio/render.py --check                              # stdlib only: fail if any MP3 is stale
+
+A script is plain text, one spoken paragraph per block. Lines starting with '#' are spoken
+headings, with a longer pause around them; '[pause N]' is N seconds of silence. Front matter
+gives the title and the article it was written from.
+
+The voice is Kokoro (kokoro-onnx, on the CPU), British male "bm_george" (Brad's pick, 2026-12-23).
+Model files live in ~/.cache/flux-audio. Output: 64 kbps mono MP3, about 0.5 MB a minute.
+
+src/data/audio.json is the manifest the site reads: for each article path, the script's hash,
+the voice, the duration and the size. --check compares hashes, so a script edited without
+re-rendering fails `npm run check`.
+
+Uploads read ~/.config/flux-audio/r2.env (R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY,
+a token limited to the flux-audio bucket) and hand them to rclone through its environment; they
+are never printed.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+SCRIPTS = HERE / "scripts"
+OUT = HERE / "out"                      # local MP3s, gitignored
+MANIFEST = ROOT / "src" / "data" / "audio.json"
+MODEL = Path.home() / ".cache" / "flux-audio"
+CREDS = Path.home() / ".config" / "flux-audio" / "r2.env"
+BUCKET = "flux-audio"
+
+VOICE, LANG, SPEED = "bm_george", "en-gb", 1.0
+GAP, HEADING_GAP = 0.55, 1.1           # seconds of silence after a paragraph, and around a heading
+
+
+def parse(text: str) -> tuple[dict, list[tuple[str, object]]]:
+    """Front matter, then ('say', text) / ('heading', text) / ('pause', seconds) items."""
+    meta = {}
+    if text.startswith("---\n"):
+        head, text = text[4:].split("\n---\n", 1)
+        for line in head.splitlines():
+            k, _, v = line.partition(":")
+            meta[k.strip()] = v.strip()
+    items = []
+    for block in re.split(r"\n\s*\n", text.strip()):
+        block = " ".join(block.split())
+        if m := re.fullmatch(r"\[pause (\d+(?:\.\d+)?)\]", block):
+            items.append(("pause", float(m.group(1))))
+        elif block.startswith("#"):
+            items.append(("heading", block.lstrip("#").strip()))
+        elif block:
+            items.append(("say", block))
+    return meta, items
+
+
+def digest(text: str) -> str:
+    return hashlib.sha256(f"{VOICE}|{LANG}|{SPEED}|{text}".encode()).hexdigest()[:16]
+
+
+def load_manifest() -> dict:
+    return json.loads(MANIFEST.read_text()) if MANIFEST.exists() else {}
+
+
+def key_of(script: Path) -> str:
+    """radio/feedlines (the R2 key without .mp3, and the article's path without slashes)."""
+    return script.relative_to(SCRIPTS).with_suffix("").as_posix()
+
+
+def render(script: Path) -> dict:
+    import numpy as np  # noqa: PLC0415 - only the render path needs the heavy imports
+    import soundfile as sf  # noqa: PLC0415
+    from kokoro_onnx import Kokoro  # noqa: PLC0415
+
+    text = script.read_text()
+    meta, items = parse(text)
+    kokoro = Kokoro(str(MODEL / "kokoro-v1.0.onnx"), str(MODEL / "voices-v1.0.bin"))
+    rate = 24000
+    silence = lambda s: np.zeros(int(rate * s), dtype=np.float32)  # noqa: E731
+    parts = [silence(0.4)]
+    for i, (kind, value) in enumerate(items):
+        if kind == "pause":
+            parts.append(silence(value))
+            continue
+        samples, rate = kokoro.create(value, voice=VOICE, speed=SPEED, lang=LANG)
+        if kind == "heading":
+            parts += [silence(HEADING_GAP - GAP), samples.astype(np.float32), silence(HEADING_GAP)]
+        else:
+            parts += [samples.astype(np.float32), silence(GAP)]
+        print(f"  {i + 1}/{len(items)}", end="\r", flush=True)
+    audio = np.concatenate(parts)
+    OUT.mkdir(exist_ok=True)
+    mp3 = OUT / f"{key_of(script).replace('/', '__')}.mp3"
+    with tempfile.NamedTemporaryFile(suffix=".wav") as wav:
+        sf.write(wav.name, audio, rate)
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", wav.name, "-ac", "1", "-b:a", "64k",
+                        "-metadata", f"title={meta.get('title', key_of(script))}",
+                        "-metadata", "artist=Flux & Filament", "-metadata", "album=Flux & Filament",
+                        str(mp3)], check=True)
+    seconds = round(len(audio) / rate)
+    print(f"  {key_of(script)}: {seconds // 60}:{seconds % 60:02d}, {mp3.stat().st_size / 1e6:.1f} MB")
+    return {"hash": digest(text), "voice": VOICE, "seconds": seconds, "bytes": mp3.stat().st_size,
+            "title": meta.get("title", ""), "file": mp3}
+
+
+def upload(mp3: Path, key: str) -> None:
+    env = dict(os.environ)
+    for line in CREDS.read_text().splitlines():
+        k, _, v = line.partition("=")
+        if k.strip():
+            env[k.strip()] = v.strip()
+    env.update({
+        "RCLONE_CONFIG_R2_TYPE": "s3", "RCLONE_CONFIG_R2_PROVIDER": "Cloudflare",
+        "RCLONE_CONFIG_R2_ACCESS_KEY_ID": env["R2_ACCESS_KEY_ID"],
+        "RCLONE_CONFIG_R2_SECRET_ACCESS_KEY": env["R2_SECRET_ACCESS_KEY"],
+        "RCLONE_CONFIG_R2_ENDPOINT": f"https://{env['R2_ACCOUNT_ID']}.r2.cloudflarestorage.com",
+        "RCLONE_CONFIG_R2_NO_CHECK_BUCKET": "true",
+    })
+    r = subprocess.run(["rclone", "copyto", "--header-upload", "Content-Type: audio/mpeg", str(mp3),
+                        f"r2:{BUCKET}/{key}.mp3"], env=env, capture_output=True, text=True)
+    if r.returncode:
+        sys.exit(f"upload failed for {key} (rclone exit {r.returncode}); output withheld, it may hold the endpoint")
+    print(f"  uploaded {key}.mp3")
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("keys", nargs="*", help="scripts to render, as section/slug")
+    ap.add_argument("--all", action="store_true", help="render every script whose text changed")
+    ap.add_argument("--check", action="store_true", help="fail if any script differs from its rendered MP3; render nothing")
+    ap.add_argument("--no-upload", action="store_true", help="render locally only")
+    args = ap.parse_args()
+
+    manifest = load_manifest()
+    scripts = sorted(SCRIPTS.rglob("*.md"))
+    if args.check:
+        stale = [key_of(s) for s in scripts if manifest.get(f"/{key_of(s)}/", {}).get("hash") != digest(s.read_text())]
+        orphans = [k for k in manifest if not (SCRIPTS / f"{k.strip('/')}.md").exists()]
+        for k in stale:
+            print(f"audio: stale or never rendered: {k} (cd audio && poetry run python render.py {k})")
+        for k in orphans:
+            print(f"audio: in the manifest with no script: {k}")
+        if not stale and not orphans:
+            print(f"audio: in step ({len(scripts)} scripts)")
+        return 1 if stale or orphans else 0
+
+    todo = [SCRIPTS / f"{k}.md" for k in args.keys]
+    if args.all:
+        todo = [s for s in scripts if manifest.get(f"/{key_of(s)}/", {}).get("hash") != digest(s.read_text())]
+    for s in todo:
+        if not s.exists():
+            sys.exit(f"no script: {s}")
+        print(f"rendering {key_of(s)}")
+        info = render(s)
+        if not args.no_upload:
+            upload(info.pop("file"), key_of(s))
+        else:
+            info.pop("file")
+        manifest[f"/{key_of(s)}/"] = info
+        MANIFEST.write_text(json.dumps(dict(sorted(manifest.items())), indent=2) + "\n")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

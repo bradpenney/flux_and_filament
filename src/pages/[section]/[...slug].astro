@@ -4,6 +4,7 @@
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Calculators from '../../components/Calculators.astro';
+import Listen from '../../components/Listen.astro';
 import SectionNav from '../../components/SectionNav.astro';
 import { SECTIONS, type SectionKey } from '../../data/sections';
 import { entry, locate, onVoyages, topicOf, type Page } from '../../data/structure';
@@ -66,6 +67,8 @@ const viaTopic = !isTopic && onVoyages(key, slug).length === 0;
         </p>
         <h1>{page.data.heading}</h1>
       </header>
+
+      <Listen section={key} slug={slug} isTopic={isTopic} />
 
       <div class="prose">
         <Content />

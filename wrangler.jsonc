@@ -20,6 +20,10 @@
   "d1_databases": [
     { "binding": "DB", "database_name": "flux-logbook", "database_id": "622b7430-ba7b-4d58-860b-78853df9f674" }
   ],
+  // narration MP3s (audio/ in this repo uploads them); private, served only through /api/audio/
+  "r2_buckets": [
+    { "binding": "AUDIO", "bucket_name": "flux-audio" }
+  ],
   "vars": {
     "ACCESS_TEAM": "bradpenney.cloudflareaccess.com",
     "ACCESS_AUD": "212b4b7356734249a18e0b4322d1207e27f5b7e1b688b163271d2c25f2d71a7d"

@@ -163,3 +163,69 @@ test('everything else is the static site', async () => {
   const r = await call(e, '/electronics/dc_motors/');
   assert.equal(await r.text(), 'page');
 });
+
+// R2 stand-in: get(key, { range: Headers }) parsing bytes=a-b, a- and -n the way R2 reports them
+function fakeR2(files) {
+  return {
+    async get(key, opts = {}) {
+      const data = files[key];
+      if (!data) return null;
+      const size = data.length;
+      let range;
+      const h = opts.range?.get?.('range');
+      if (h) {
+        const m = /^bytes=(\d*)-(\d*)$/.exec(h);
+        if (!m || (m[1] && +m[1] >= size)) throw new Error('unsatisfiable');
+        if (m[1] === '') range = { suffix: +m[2] };
+        else range = m[2] === '' ? { offset: +m[1] } : { offset: +m[1], length: Math.min(+m[2], size - 1) - +m[1] + 1 };
+      }
+      const off = range ? (range.suffix !== undefined ? size - range.suffix : range.offset) : 0;
+      const len = range ? (range.length ?? (range.suffix ?? size - off)) : size;
+      return { size, range, httpEtag: '"e1"', body: new Blob([data.slice(off, off + len)]).stream() };
+    },
+  };
+}
+const MP3 = new Uint8Array(Array.from({ length: 100 }, (_, i) => i));
+const audioEnv = () => ({ ...env(), AUDIO: fakeR2({ 'radio/feedlines.mp3': MP3 }) });
+const get = async (e, path, headers = {}) => worker.fetch(new Request(`${ORIGIN}${path}`, { headers }), e);
+
+test('audio is for signed-in readers only', async () => {
+  const r = await get(audioEnv(), '/api/audio/radio/feedlines.mp3');
+  assert.equal(r.status, 401);
+});
+
+test('audio: the whole file, and ranges for seeking', async () => {
+  const e = audioEnv();
+  const jwt = { 'cf-access-jwt-assertion': await token() };
+  let r = await get(e, '/api/audio/radio/feedlines.mp3', jwt);
+  assert.equal(r.status, 200);
+  assert.equal(r.headers.get('content-type'), 'audio/mpeg');
+  assert.equal(r.headers.get('accept-ranges'), 'bytes');
+  assert.match(r.headers.get('cache-control'), /^private/);
+  assert.equal((await r.arrayBuffer()).byteLength, 100);
+  for (const [h, cr, n, first] of [['bytes=0-1', 'bytes 0-1/100', 2, 0], ['bytes=90-', 'bytes 90-99/100', 10, 90],
+    ['bytes=-5', 'bytes 95-99/100', 5, 95], ['bytes=10-500', 'bytes 10-99/100', 90, 10]]) {
+    r = await get(e, '/api/audio/radio/feedlines.mp3', { ...jwt, range: h });
+    assert.equal(r.status, 206, h);
+    assert.equal(r.headers.get('content-range'), cr, h);
+    assert.equal(r.headers.get('content-length'), String(n), h);
+    const b = new Uint8Array(await r.arrayBuffer());
+    assert.equal(b.length, n, h);
+    assert.equal(b[0], first, h);
+  }
+  r = await get(e, '/api/audio/radio/feedlines.mp3', { ...jwt, range: 'bytes=500-' });
+  assert.equal(r.status, 416);
+});
+
+test('audio: missing files, bad paths and writes are refused', async () => {
+  const e = audioEnv();
+  const jwt = await token();
+  for (const p of ['/api/audio/radio/nothing.mp3', '/api/audio/radio/../secret.mp3', '/api/audio/radio/feedlines.wav', '/api/audio/feedlines']) {
+    const r = await get(e, p, { 'cf-access-jwt-assertion': jwt });
+    assert.equal(r.status, 404, p);
+  }
+  const r = await call(e, '/api/audio/radio/feedlines.mp3', { method: 'PUT', jwt });
+  assert.equal(r.status, 405);
+  const none = await get({ ...env() }, '/api/audio/radio/feedlines.mp3', { 'cf-access-jwt-assertion': jwt });
+  assert.equal(none.status, 404);
+});

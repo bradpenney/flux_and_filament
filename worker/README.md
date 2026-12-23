@@ -10,6 +10,7 @@ topic's cards, and fills the section chart from the log instead of one browser's
 | `worker/index.js` | Runs first for `/api/*` only; everything else is `dist/` as before. Verifies the Cloudflare Access token, reads and writes the log in D1. |
 | `worker/schema.sql` | The one table: `(email, path, read_at)`. |
 | `worker/index.test.mjs` | `node --test worker/`: real RS256 tokens, forged and expired ones, cross-origin writes, open redirects. No dependencies. |
+| `GET /api/audio/<section>/<slug>.mp3` | Narration for signed-in readers, from the private R2 bucket `flux-audio` (binding `AUDIO`), with byte ranges for seeking. `audio/render.py` makes and uploads the MP3s; `src/components/Listen.astro` plays them in reading order and marks each read when it ends. |
 | `src/components/Logbook.astro` | The browser half. Asks the API only after "Sign in" has been used in that browser. |
 | Cloudflare Access | Does the signing in (a one-time code by email): no passwords or sessions in this code. |
 

@@ -1,0 +1,169 @@
+---
+// Listen: an article read aloud, then the next, like a podcast queue. Signed-in readers only
+// (Brad, 2026-12-23): the block stays hidden until components/Logbook.astro has confirmed a
+// sign-in, and the MP3s themselves come from /api/audio/, which refuses anyone else.
+//
+// The queue is this section's narrated articles in reading order (src/data/audio.json, written
+// by audio/render.py). Press play on an article and it starts there; on a topic page, at the
+// topic's first unread article. When one ends it's marked read in the logbook and the next unread
+// one starts, in the same <audio> element, so a locked phone keeps going. The lock screen and a
+// car's controls (Media Session) can play, pause, skip 15 s back or 30 s on, and change article.
+import audio from '../data/audio.json';
+import { STRUCTURE } from '../data/structure';
+import type { SectionKey } from '../data/sections';
+import { SECTIONS } from '../data/sections';
+
+interface Props { section: SectionKey; slug: string; isTopic: boolean }
+const { section, slug, isTopic } = Astro.props;
+const narrated = audio as Record<string, { seconds: number; title: string }>;
+const s = STRUCTURE[section];
+const queue = s.topics.flatMap((t) => t.pages.filter((p) => narrated[p.url]).map((p) => ({
+  path: p.url, title: p.title, topic: t.name, seconds: narrated[p.url].seconds,
+  src: `/api/audio${p.url.replace(/\/$/, '')}.mp3`,
+})));
+const here = `/${section}/${slug}/`;
+const topic = isTopic ? s.topics.find((t) => t.overview?.url === here) : null;
+const topicPaths = topic ? topic.pages.map((p) => p.url) : [];
+const show = isTopic ? queue.some((q) => topicPaths.includes(q.path)) : !!narrated[here];
+const mins = (n: number) => `${Math.round(n / 60)} min`;
+const minutes = isTopic ? mins(queue.filter((q) => topicPaths.includes(q.path)).reduce((a, q) => a + q.seconds, 0)) : show ? mins(narrated[here].seconds) : '';
+---
+{show && (
+  <section class="listen" hidden data-pagefind-ignore aria-label="Listen" data-here={here} data-topic={JSON.stringify(topicPaths)} data-section={SECTIONS[section].name}>
+    <button type="button" class="listen-play" aria-pressed="false">
+      <span class="listen-icon" aria-hidden="true">▶</span>
+      <span class="listen-label">{isTopic ? 'Listen to this topic' : 'Listen'}</span>
+    </button>
+    <div class="listen-body">
+      <p class="listen-now">{isTopic ? `${minutes} read aloud, from the first article you haven't read` : `Read aloud, ${minutes}. Marked read when it ends, then the next article plays.`}</p>
+      <div class="listen-bar" hidden>
+        <button type="button" class="listen-back" aria-label="Back 15 seconds">−15</button>
+        <input class="listen-seek" type="range" min="0" max="100" step="1" value="0" aria-label="Position" />
+        <button type="button" class="listen-fwd" aria-label="Forward 30 seconds">+30</button>
+        <span class="listen-time">0:00</span>
+        <button type="button" class="listen-speed" aria-label="Playback speed">1×</button>
+        <button type="button" class="listen-next" aria-label="Next article">Next ›</button>
+      </div>
+    </div>
+    <audio class="listen-audio" preload="none"></audio>
+    <script type="application/json" class="listen-queue" set:html={JSON.stringify(queue)} />
+  </section>
+)}
+<script is:inline>
+  (() => {
+    const box = document.querySelector('.listen');
+    if (!box) return;
+    const $ = (c) => box.querySelector(c);
+    const queue = JSON.parse($('.listen-queue').textContent);
+    const audio = $('.listen-audio');
+    const here = box.dataset.here;
+    const topic = JSON.parse(box.dataset.topic || '[]');
+    const speeds = [1, 1.15, 1.3, 1.5];
+    let read = new Set();
+    let current = -1;
+    let speed = 1;
+    try { speed = +localStorage.getItem('ff-listen-speed') || 1; } catch (e) {}
+    const clock = (t) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
+
+    // shown only once the logbook has confirmed a sign-in
+    document.addEventListener('ff-logbook', (e) => { read = new Set(e.detail.read); box.hidden = false; });
+
+    const nextUnread = (from) => {
+      for (let i = from; i < queue.length; i++) if (!read.has(queue[i].path)) return i;
+      return -1;
+    };
+    const start = () => {
+      if (topic.length) {
+        const i = queue.findIndex((q) => topic.includes(q.path) && !read.has(q.path));
+        return i >= 0 ? i : queue.findIndex((q) => topic.includes(q.path));
+      }
+      return queue.findIndex((q) => q.path === here);
+    };
+    const meta = (q) => {
+      if (!('mediaSession' in navigator)) return;
+      navigator.mediaSession.metadata = new MediaMetadata({ title: q.title, artist: 'Flux & Filament', album: `${box.dataset.section}: ${q.topic}` });
+    };
+    const load = (i, at = 0) => {
+      current = i;
+      const q = queue[i];
+      audio.src = q.src;
+      audio.playbackRate = speed;
+      if (at) audio.addEventListener('loadedmetadata', () => { audio.currentTime = at; }, { once: true });
+      meta(q);
+      $('.listen-now').innerHTML = '';
+      const a = document.createElement('a');
+      a.href = q.path; a.textContent = q.title;
+      $('.listen-now').append('Now playing: ', a, ` (${q.topic})`);
+      $('.listen-bar').hidden = false;
+      return audio.play().catch(() => {});
+    };
+    const markRead = async (q) => {
+      try {
+        const r = await fetch(`/api/progress?path=${encodeURIComponent(q.path)}`, { method: 'PUT', credentials: 'same-origin', redirect: 'manual' });
+        if (r.ok) { read.add(q.path); document.dispatchEvent(new CustomEvent('ff-mark', { detail: { path: q.path } })); }
+      } catch (e) {}
+    };
+    const advance = () => {
+      const i = nextUnread(current + 1);
+      if (i < 0) { $('.listen-now').textContent = 'That was the last narrated article in this section.'; playing(false); return; }
+      load(i);
+    };
+
+    const playing = (on) => {
+      $('.listen-play').setAttribute('aria-pressed', on ? 'true' : 'false');
+      $('.listen-icon').textContent = on ? '❚❚' : '▶';
+      $('.listen-label').textContent = on ? 'Pause' : 'Play';
+    };
+    $('.listen-play').addEventListener('click', () => {
+      if (current < 0) {
+        let at = 0, i = start();
+        try {   // resume where this article was left, if it was
+          const saved = JSON.parse(localStorage.getItem('ff-listen') || 'null');
+          if (saved && queue[i] && saved.path === queue[i].path) at = saved.t;
+        } catch (e) {}
+        if (i >= 0) load(i, at);
+      } else if (audio.paused) audio.play().catch(() => {});
+      else audio.pause();
+    });
+    audio.addEventListener('play', () => playing(true));
+    audio.addEventListener('pause', () => playing(false));
+    audio.addEventListener('ended', async () => { const q = queue[current]; advance(); await markRead(q); });
+    audio.addEventListener('error', () => {
+      if (current < 0) return;
+      $('.listen-now').textContent = "Couldn't load the audio. Your sign-in may have run out: sign in again from the foot of the page.";
+    });
+    let saveAt = 0;
+    audio.addEventListener('timeupdate', () => {
+      const d = audio.duration || queue[current]?.seconds || 0;
+      $('.listen-seek').value = d ? String(Math.round((audio.currentTime / d) * 100)) : '0';
+      $('.listen-time').textContent = `${clock(audio.currentTime)} / ${clock(d)}`;
+      if (Date.now() - saveAt > 5000 && current >= 0) {
+        saveAt = Date.now();
+        try { localStorage.setItem('ff-listen', JSON.stringify({ path: queue[current].path, t: Math.floor(audio.currentTime) })); } catch (e) {}
+      }
+    });
+    $('.listen-seek').addEventListener('input', (e) => { if (audio.duration) audio.currentTime = (e.target.value / 100) * audio.duration; });
+    const skip = (s) => { audio.currentTime = Math.max(0, Math.min((audio.duration || 0) - 1, audio.currentTime + s)); };
+    $('.listen-back').addEventListener('click', () => skip(-15));
+    $('.listen-fwd').addEventListener('click', () => skip(30));
+    $('.listen-next').addEventListener('click', () => advance());
+    const speedLabel = () => { $('.listen-speed').textContent = `${speed}×`; };
+    speedLabel();
+    $('.listen-speed').addEventListener('click', () => {
+      speed = speeds[(speeds.indexOf(speed) + 1) % speeds.length];
+      audio.playbackRate = speed;
+      speedLabel();
+      try { localStorage.setItem('ff-listen-speed', String(speed)); } catch (e) {}
+    });
+    if ('mediaSession' in navigator) {
+      const ms = navigator.mediaSession;
+      const on = (action, fn) => { try { ms.setActionHandler(action, fn); } catch (e) {} };
+      on('play', () => audio.play());
+      on('pause', () => audio.pause());
+      on('seekbackward', () => skip(-15));
+      on('seekforward', () => skip(30));
+      on('nexttrack', () => advance());
+      on('previoustrack', () => { if (audio.currentTime > 5 || current <= 0) audio.currentTime = 0; else load(current - 1); });
+    }
+  })();
+</script>

@@ -8,7 +8,7 @@
     "audit:phone": "python3 tools/audit.py --phone",
     "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview --host 0.0.0.0 --port 4471",
     "og": "python3 tools/og.py",
-    "check": "python3 tools/structure.py --check && python3 tools/maps.py --check && python3 tools/chart.py --check && python3 tools/islands.py --check && python3 tools/logo.py --check && python3 tools/decks.py --check",
+    "check": "python3 tools/structure.py --check && python3 tools/maps.py --check && python3 tools/chart.py --check && python3 tools/islands.py --check && python3 tools/logo.py --check && python3 tools/decks.py --check && python3 audio/render.py --check",
     "decks": "python3 tools/decks.py"
   },
   "dependencies": {

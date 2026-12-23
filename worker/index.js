@@ -13,8 +13,11 @@
 //   DELETE /api/progress?path=…  unmark it
 //   DELETE /api/progress?all=1   erase this reader's whole log (the privacy notice's self-service delete)
 //   GET    /api/progress?download=1   the same JSON as a file, for keeping a copy
+//   GET    /api/audio/<section>/<slug>.mp3   an article's narration, signed-in readers only; honours
+//                                            Range, which iPhones need to play and seek
 //
-// Storage: D1, one row per (email, path); worker/schema.sql.
+// Storage: D1, one row per (email, path); worker/schema.sql. Narration: the private R2 bucket
+// flux-audio (binding AUDIO), uploaded by audio/ in this repo; it has no public URL.
 
 const PATH_RE = /^\/[a-z0-9_-]+\/(?:[a-z0-9_-]+\/)+$/;   // a page's pathname: /section/slug/ or /section/tools/slug/
 const MAX_PATH = 200;
@@ -82,6 +85,7 @@ async function api(request, env, url) {
     return new Response(null, { status: 302, headers: { location: new URL(safe, url.origin).href, 'cache-control': 'no-store' } });
   }
 
+  if (url.pathname.startsWith('/api/audio/')) return audio(request, env, url);
   if (url.pathname !== '/api/progress') return json({ error: 'not found' }, 404);
 
   if (request.method === 'GET') {
@@ -111,6 +115,34 @@ async function api(request, env, url) {
   }
   await env.DB.prepare('DELETE FROM progress WHERE email = ?1 AND path = ?2').bind(email, path).run();
   return json({ path, read: false });
+}
+
+// An article's narration from R2. Range requests get 206 and the slice; R2 parses the header.
+const AUDIO_RE = /^\/api\/audio\/([a-z0-9_-]+\/(?:[a-z0-9_-]+\/)*[a-z0-9_-]+\.mp3)$/;
+async function audio(request, env, url) {
+  if (request.method !== 'GET' && request.method !== 'HEAD') return json({ error: 'method not allowed' }, 405);
+  const m = AUDIO_RE.exec(url.pathname);
+  if (!m || !env.AUDIO) return json({ error: 'not found' }, 404);
+  const ranged = request.headers.has('range');
+  let obj;
+  try { obj = await env.AUDIO.get(m[1], ranged ? { range: request.headers } : {}); }
+  catch { return new Response(null, { status: 416, headers: { 'cache-control': 'no-store' } }); }   // unsatisfiable range
+  if (!obj) return json({ error: 'not found' }, 404);
+  const headers = new Headers({
+    'content-type': 'audio/mpeg',
+    'accept-ranges': 'bytes',
+    'cache-control': 'private, max-age=3600',   // this reader's browser only: never a shared cache
+    etag: obj.httpEtag,
+  });
+  let status = 200, length = obj.size;
+  if (ranged && obj.range) {
+    const offset = obj.range.offset ?? (obj.range.suffix !== undefined ? obj.size - obj.range.suffix : 0);
+    length = obj.range.length ?? (obj.range.suffix ?? obj.size - offset);
+    headers.set('content-range', `bytes ${offset}-${offset + length - 1}/${obj.size}`);
+    status = 206;
+  }
+  headers.set('content-length', String(length));
+  return new Response(request.method === 'HEAD' ? null : obj.body, { status, headers });
 }
 
 export default {

@@ -64,6 +64,12 @@
         foot.querySelector('.logbook-who').textContent = body.email;
         window.ffLogbook = Object.keys(read);
         paint();
+        // components/Listen.astro marks an article read when its narration ends
+        document.addEventListener('ff-mark', (e) => {
+          if (!(e.detail.path in read)) read[e.detail.path] = new Date().toISOString();
+          window.ffLogbook = Object.keys(read);
+          paint();
+        });
         foot.querySelector('.logbook-erase').addEventListener('click', async (ev) => {
           const n = Object.keys(read).length;
           if (!confirm(`Delete your whole reading log (${n} ${n === 1 ? 'article' : 'articles'})? This can't be undone.`)) return;
