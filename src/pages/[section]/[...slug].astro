@@ -72,9 +72,10 @@ const viaTopic = !isTopic && onVoyages(key, slug).length === 0;
       </div>
 
       {!isTopic && (
-        <div class="logbook-mark" hidden data-pagefind-ignore>
-          <button type="button" aria-pressed="false">Mark as read</button>
-          <p class="logbook-when"></p>
+        <div class="logbook-mark" data-pagefind-ignore>
+          <a class="logbook-mark-signin" href="/api/login?next=/">Sign in to mark as read</a>
+          <button type="button" aria-pressed="false" hidden>Mark as read</button>
+          <p class="logbook-when">Keep a reading log across devices: tick off articles and see your progress on the charts and in <a href="/logbook/">your logbook</a>. Every page reads the same without it; the <a href="/privacy/">privacy notice</a> says what signing in stores.</p>
         </div>
       )}
 

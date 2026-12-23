@@ -1,8 +1,8 @@
 ---
 // The logbook's browser half: an optional sign-in that keeps a record of the articles
 // you've marked read, the same on every device (worker/index.js is the other half).
-// Signed out, the site is exactly as it was. Signed in: a "Mark as read" button at the
-// end of each article, a tick beside each read page in the section contents and on a
+// Signed out, each article ends with an invitation to sign in and mark it read (Brad, 2026-12-24);
+// nothing else changes. Signed in: a "Mark as read" button in its place at the end of each article, a tick beside each read page in the section contents and on a
 // topic's cards, and the section chart filled from the logbook instead of this browser.
 // The API is only asked once "Sign in" has been used in this browser (ff-logbook), so
 // other readers' pages make no request.
@@ -15,8 +15,11 @@
   (() => {
     const foot = document.querySelector('.logbook-foot');
     const signin = foot.querySelector('.logbook-signin');
-    signin.href = `/api/login?next=${encodeURIComponent(location.pathname)}`;
-    signin.addEventListener('click', () => { try { localStorage.setItem('ff-logbook', '1'); } catch (e) {} });
+    const markSignin = document.querySelector('.logbook-mark-signin');
+    for (const a of [signin, markSignin].filter(Boolean)) {
+      a.href = `/api/login?next=${encodeURIComponent(location.pathname)}`;
+      a.addEventListener('click', () => { try { localStorage.setItem('ff-logbook', '1'); } catch (e) {} });
+    }
     foot.querySelector('.logbook-signout').addEventListener('click', () => { try { localStorage.removeItem('ff-logbook'); } catch (e) {} });
     let wanted = false;
     try { wanted = localStorage.getItem('ff-logbook') === '1'; } catch (e) {}
@@ -46,7 +49,8 @@
         button.setAttribute('aria-pressed', at ? 'true' : 'false');
         button.textContent = at ? 'Read ✓' : 'Mark as read';
         mark.querySelector('.logbook-when').textContent = at ? `Logged ${dateText(at)}. Press again to take it off the log.` : 'Adds this article to your reading log.';
-        mark.hidden = false;
+        mark.querySelector('.logbook-mark-signin').hidden = true;
+        button.hidden = false;
       }
       document.dispatchEvent(new CustomEvent('ff-logbook', { detail: { read: Object.keys(read) } }));
     };
@@ -86,6 +90,7 @@
       .catch(() => {
         // signed out, or the session ran out: Access answers with a redirect to its sign-in page
         signin.textContent = 'Sign in again';
+        if (markSignin) markSignin.textContent = 'Sign in again to mark as read';
       });
   })();
 </script>
