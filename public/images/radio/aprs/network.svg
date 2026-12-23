@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Two areas on the air and the internet between them. In one area, your station's packet goes through a digipeater, which repeats it on the same frequency, to an IGate, which passes it to the APRS Internet Service. Websites such as aprs.fi map that traffic without a radio. A message can travel on through APRS-IS to an IGate in another area and back onto the air to the station it's addressed to, which sends an acknowledgement back the same way.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="880" height="380" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">On the air, then across the internet</text>
+<rect x="30" y="70" width="250" height="300" rx="14" fill="#d9eaf9" stroke="#2f8ede" stroke-dasharray="6 4"/>
+<text x="155.0" y="92.0" font-size="12" fill="#275b87" text-anchor="middle" font-weight="bold">one area, on 144.390 MHz</text>
+<rect x="620" y="70" width="250" height="300" rx="14" fill="#d9eaf9" stroke="#2f8ede" stroke-dasharray="6 4"/>
+<text x="745.0" y="92.0" font-size="12" fill="#275b87" text-anchor="middle" font-weight="bold">another area</text>
+<rect x="80.0" y="112" width="150" height="56" rx="10" fill="#ace0c2" stroke="#399560" stroke-width="2"/>
+<text x="155.0" y="136.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">Your station</text>
+<text x="155.0" y="156.0" font-size="11" fill="#245d3c" text-anchor="middle" font-weight="normal">position, message</text>
+<rect x="55.0" y="212" width="200" height="56" rx="10" fill="#fad391" stroke="#c47e08" stroke-width="2"/>
+<text x="155.0" y="236.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">Digipeater</text>
+<text x="155.0" y="256.0" font-size="11" fill="#7a4f05" text-anchor="middle" font-weight="normal">repeats on the same frequency</text>
+<rect x="80.0" y="302" width="150" height="56" rx="10" fill="#a9d1f1" stroke="#347ab4" stroke-width="2"/>
+<text x="155.0" y="326.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">IGate</text>
+<text x="155.0" y="346.0" font-size="11" fill="#214c70" text-anchor="middle" font-weight="normal">radio ↔ internet</text>
+<rect x="370.0" y="212" width="160" height="56" rx="10" fill="#d4dae2" stroke="#808b99" stroke-width="2"/>
+<text x="450.0" y="236.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">APRS-IS</text>
+<text x="450.0" y="256.0" font-size="11" fill="#505760" text-anchor="middle" font-weight="normal">servers worldwide</text>
+<rect x="370.0" y="312" width="160" height="56" rx="10" fill="#d4dae2" stroke="#808b99" stroke-width="2"/>
+<text x="450.0" y="336.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">aprs.fi</text>
+<text x="450.0" y="356.0" font-size="11" fill="#505760" text-anchor="middle" font-weight="normal">maps, no radio needed</text>
+<rect x="670.0" y="302" width="150" height="56" rx="10" fill="#a9d1f1" stroke="#347ab4" stroke-width="2"/>
+<text x="745.0" y="326.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">IGate</text>
+<text x="745.0" y="346.0" font-size="11" fill="#214c70" text-anchor="middle" font-weight="normal">internet ↔ radio</text>
+<rect x="670.0" y="112" width="150" height="56" rx="10" fill="#ace0c2" stroke="#399560" stroke-width="2"/>
+<text x="745.0" y="136.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">Their station</text>
+<text x="745.0" y="156.0" font-size="11" fill="#245d3c" text-anchor="middle" font-weight="normal">sends the ack back</text>
+<line x1="155.0" y1="168.0" x2="155.0" y2="210.0" stroke="#4299e1" stroke-width="2.4" marker-end="url(#arrow)"/>
+<line x1="155.0" y1="268.0" x2="155.0" y2="300.0" stroke="#4299e1" stroke-width="2.4" marker-end="url(#arrow)"/>
+<line x1="232.0" y1="330.0" x2="368.0" y2="250.0" stroke="#73848d" stroke-width="2.4" marker-end="url(#arrow)"/>
+<line x1="450.0" y1="268.0" x2="450.0" y2="310.0" stroke="#73848d" stroke-width="2.4" marker-end="url(#arrow)"/>
+<line x1="532.0" y1="250.0" x2="668.0" y2="325.0" stroke="#73848d" stroke-width="2.4" marker-end="url(#arrow)"/>
+<line x1="745.0" y1="302.0" x2="745.0" y2="170.0" stroke="#4299e1" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="300.0" y="280.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">internet</text>
+</svg>

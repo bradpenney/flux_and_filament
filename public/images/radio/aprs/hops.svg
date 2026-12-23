@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Four stations in a row. WB2OSZ sends a packet with the path WIDE1-1,WIDE2-2. N2GH, a fill-in digipeater, uses up WIDE1-1 and puts its own call in its place, marked with an asterisk. W2UB, a wide-area digipeater, inserts its call and counts WIDE2-2 down to WIDE2-1. WA2NRE uses the last hop, leaving N2GH, W2UB, WA2NRE in the path and nothing left to repeat.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="880" height="400" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">WIDE1-1,WIDE2-2: each digipeater uses up part of the path</text>
+<circle cx="120" cy="140" r="30" fill="#a3ddbb" stroke="#399560" stroke-width="2.5"/>
+<text x="120.0" y="145.0" font-size="13" fill="#1a202c" text-anchor="middle" font-weight="bold">WB2OSZ</text>
+<text x="120.0" y="192.0" font-size="12" fill="#276642" text-anchor="middle" font-weight="bold">sends</text>
+<line x1="160.0" y1="140.0" x2="300.0" y2="140.0" stroke="#4299e1" stroke-width="2.6" marker-end="url(#arrow)"/>
+<circle cx="340" cy="140" r="30" fill="#face85" stroke="#c47e08" stroke-width="2.5"/>
+<text x="340.0" y="145.0" font-size="13" fill="#1a202c" text-anchor="middle" font-weight="bold">N2GH</text>
+<text x="340.0" y="192.0" font-size="12" fill="#865606" text-anchor="middle" font-weight="bold">fill-in: uses WIDE1-1</text>
+<line x1="380.0" y1="140.0" x2="520.0" y2="140.0" stroke="#4299e1" stroke-width="2.6" marker-end="url(#arrow)"/>
+<circle cx="560" cy="140" r="30" fill="#a0ccf0" stroke="#347ab4" stroke-width="2.5"/>
+<text x="560.0" y="145.0" font-size="13" fill="#1a202c" text-anchor="middle" font-weight="bold">W2UB</text>
+<text x="560.0" y="192.0" font-size="12" fill="#24547b" text-anchor="middle" font-weight="bold">wide: WIDE2-2 → WIDE2-1</text>
+<line x1="600.0" y1="140.0" x2="740.0" y2="140.0" stroke="#4299e1" stroke-width="2.6" marker-end="url(#arrow)"/>
+<circle cx="780" cy="140" r="30" fill="#a0ccf0" stroke="#347ab4" stroke-width="2.5"/>
+<text x="780.0" y="145.0" font-size="13" fill="#1a202c" text-anchor="middle" font-weight="bold">WA2NRE</text>
+<text x="780.0" y="192.0" font-size="12" fill="#24547b" text-anchor="middle" font-weight="bold">wide: last hop</text>
+<text x="60.0" y="236.0" font-size="14" fill="#5a676e" text-anchor="start" font-weight="bold">The path as each one sends it:</text>
+<text x="150.0" y="272.0" font-size="13" fill="#1a202c" text-anchor="end" font-weight="bold">WB2OSZ</text>
+<text x="170" y="272" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="16" font-weight="normal" fill="#1a202c" xml:space="preserve">WB2OSZ&gt;APDW18,WIDE1-1,WIDE2-2:…</text>
+<text x="150.0" y="302.0" font-size="13" fill="#1a202c" text-anchor="end" font-weight="bold">N2GH</text>
+<text x="170" y="302" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="16" font-weight="normal" fill="#1a202c" xml:space="preserve">WB2OSZ&gt;APDW18,N2GH*,WIDE2-2:…</text>
+<text x="150.0" y="332.0" font-size="13" fill="#1a202c" text-anchor="end" font-weight="bold">W2UB</text>
+<text x="170" y="332" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="16" font-weight="normal" fill="#1a202c" xml:space="preserve">WB2OSZ&gt;APDW18,N2GH,W2UB*,WIDE2-1:…</text>
+<text x="150.0" y="362.0" font-size="13" fill="#1a202c" text-anchor="end" font-weight="bold">WA2NRE</text>
+<text x="170" y="362" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="16" font-weight="normal" fill="#1a202c" xml:space="preserve">WB2OSZ&gt;APDW18,N2GH,W2UB,WA2NRE*:…</text>
+<text x="450.0" y="400.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">From WB2OSZ, Understanding APRS Packets. With no hops left, nobody repeats it again.</text>
+</svg>

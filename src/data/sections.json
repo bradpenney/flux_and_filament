@@ -412,6 +412,10 @@
             {
               "slug": "software_defined_radio",
               "title": "Software-Defined Radio"
+            },
+            {
+              "slug": "aprs",
+              "title": "APRS"
             }
           ]
         },

@@ -835,16 +835,22 @@
               "title": "Software-Defined Radio",
               "slug": "software_defined_radio",
               "url": "/radio/software_defined_radio/"
+            },
+            {
+              "title": "APRS",
+              "slug": "aprs",
+              "url": "/radio/aprs/"
             }
           ],
-          "lede": "Most radio on the other topics is voice or Morse, sent and received by circuits. This topic is about the two places a computer joins in: generating and decoding the signal itself, as the digital modes do, and replacing most of the receiver, as a software-defined radio (SDR) does. The first article covers topic B-003-015 of the Basic exam; the second goes beyond the exam.",
+          "lede": "Most radio on the other topics is voice or Morse, sent and received by circuits. This topic is about the two places a computer joins in: generating and decoding the signal itself, as the digital modes do, and replacing most of the receiver, as a software-defined radio (SDR) does. The first article covers topic B-003-015 of the Basic exam; the other two go beyond the exam.",
           "summary": "Most radio on the other topics is voice or Morse, sent and received by circuits.",
           "stages": [
             {
               "name": "Data and Software",
               "slugs": [
                 "digital_modes",
-                "software_defined_radio"
+                "software_defined_radio",
+                "aprs"
               ]
             }
           ]
@@ -1441,7 +1447,7 @@
               "url": "/radio/digital_modes_and_sdr/",
               "section": "radio",
               "why": "[Digital Modes](/radio/digital_modes/), on RTTY, PSK31, FT8 and packet radio (B-003-015), then [Software-Defined Radio](/radio/software_defined_radio/), which goes beyond the exam.",
-              "count": 2
+              "count": 3
             }
           ]
         }

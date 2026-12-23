@@ -134,7 +134,7 @@ Can a standard RTL-SDR with an R820T tuner receive FT8 on 14.074 MHz?
 
 ## What's Next
 
-That completes the [Digital Modes & SDR](/radio/digital_modes_and_sdr/) topic. The [Practical Tools](/radio/tools/flashcards/) shelf has the decks for every Radio article, and the full ISED question bank for exam practice.
+Tuned to 144.390 MHz, an SDR shows the short bursts of APRS, the packet radio that broadcasts positions and messages to everyone in range: **[APRS](/radio/aprs/)** reads them field by field. The [Practical Tools](/radio/tools/flashcards/) shelf has the decks for every Radio article, and the full ISED question bank for exam practice.
 
 ## Further Reading
 

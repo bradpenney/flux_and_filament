@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>An APRS position report split into fields. Addresses: the source W1KU-2, a call sign with SSID 2; APDW16, the device identifier for Dire Wolf version 1.6; and the digipeaters W1MRA and N3LLO-3, with an asterisk marking the one being heard. Information: an exclamation mark meaning a position without messaging; 4220.00N, 42 degrees 20 minutes north; a slash choosing the symbol table; 07138.00W, 71 degrees 38 minutes west; a hyphen, the house symbol; and a free-text comment.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="880" height="400" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">One APRS position report, field by field</text>
+<text x="60.0" y="92.0" font-size="14" fill="#5a676e" text-anchor="start" font-weight="bold">Addresses</text>
+<rect x="77.0" y="108" width="74.4" height="32" rx="5" fill="#b5e3c9" stroke="#48bb78"/>
+<text x="80" y="130" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="bold" fill="#1a202c" xml:space="preserve">W1KU-2</text>
+<line x1="114.2" y1="140" x2="114.2" y2="153" stroke="#48bb78" stroke-width="1.5"/>
+<text x="114.2" y="166.0" font-size="12" fill="#276642" text-anchor="middle" font-weight="bold">source: call sign, SSID 2</text>
+<rect x="163.4" y="108" width="17.4" height="32" rx="5" fill="#74858d" stroke="#73848d"/>
+<text x="166.4" y="130" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="bold" fill="#1a202c" xml:space="preserve">></text>
+<rect x="192.8" y="108" width="74.4" height="32" rx="5" fill="#d9dee5" stroke="#73848d"/>
+<text x="195.8" y="130" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="bold" fill="#1a202c" xml:space="preserve">APDW16</text>
+<line x1="230.0" y1="140" x2="230.0" y2="175" stroke="#73848d" stroke-width="1.5"/>
+<text x="230.0" y="188.0" font-size="12" fill="#585f69" text-anchor="middle" font-weight="bold">device: Dire Wolf 1.6</text>
+<rect x="279.2" y="108" width="17.4" height="32" rx="5" fill="#74858d" stroke="#73848d"/>
+<text x="282.20000000000005" y="130" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="bold" fill="#1a202c" xml:space="preserve">,</text>
+<rect x="308.6" y="108" width="165.6" height="32" rx="5" fill="#fbd89d" stroke="#f59e0b"/>
+<text x="311.6" y="130" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="bold" fill="#1a202c" xml:space="preserve">W1MRA,N3LLO-3*</text>
+<line x1="391.4" y1="140" x2="391.4" y2="153" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="391.4" y="166.0" font-size="12" fill="#865606" text-anchor="middle" font-weight="bold">digipeaters; * = the one heard</text>
+<rect x="486.2" y="108" width="17.4" height="32" rx="5" fill="#74858d" stroke="#73848d"/>
+<text x="489.20000000000005" y="130" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="bold" fill="#1a202c" xml:space="preserve">:</text>
+<text x="60.0" y="218.0" font-size="14" fill="#5a676e" text-anchor="start" font-weight="bold">Information</text>
+<rect x="77.0" y="244" width="17.4" height="32" rx="5" fill="#fdcccc" stroke="#fb4a4a"/>
+<text x="80" y="266" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="bold" fill="#1a202c" xml:space="preserve">!</text>
+<line x1="85.7" y1="276" x2="85.7" y2="333" stroke="#fb4a4a" stroke-width="1.5"/>
+<text x="79.7" y="346.0" font-size="12" fill="#8a4646" text-anchor="start" font-weight="bold">position, no messaging</text>
+<rect x="106.4" y="244" width="97.2" height="32" rx="5" fill="#b3d6f3" stroke="#4299e1"/>
+<text x="109.4" y="266" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="bold" fill="#1a202c" xml:space="preserve">4220.00N</text>
+<line x1="155.0" y1="276" x2="155.0" y2="289" stroke="#4299e1" stroke-width="1.5"/>
+<text x="155.0" y="302.0" font-size="12" fill="#24547b" text-anchor="middle" font-weight="bold">42° 20.00′ N</text>
+<rect x="215.6" y="244" width="17.4" height="32" rx="5" fill="#74858d" stroke="#73848d"/>
+<text x="218.60000000000002" y="266" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="bold" fill="#1a202c" xml:space="preserve">/</text>
+<line x1="224.3" y1="276" x2="224.3" y2="311" stroke="#73848d" stroke-width="1.5"/>
+<text x="224.3" y="324.0" font-size="12" fill="#585f69" text-anchor="middle" font-weight="bold">symbol table</text>
+<rect x="245.0" y="244" width="108.6" height="32" rx="5" fill="#b3d6f3" stroke="#4299e1"/>
+<text x="248.00000000000003" y="266" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="bold" fill="#1a202c" xml:space="preserve">07138.00W</text>
+<line x1="299.3" y1="276" x2="299.3" y2="289" stroke="#4299e1" stroke-width="1.5"/>
+<text x="299.3" y="302.0" font-size="12" fill="#24547b" text-anchor="middle" font-weight="bold">71° 38.00′ W</text>
+<rect x="365.6" y="244" width="17.4" height="32" rx="5" fill="#b5e3c9" stroke="#48bb78"/>
+<text x="368.6" y="266" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="bold" fill="#1a202c" xml:space="preserve">-</text>
+<line x1="374.3" y1="276" x2="374.3" y2="311" stroke="#48bb78" stroke-width="1.5"/>
+<text x="374.3" y="324.0" font-size="12" fill="#276642" text-anchor="middle" font-weight="bold">symbol: a house</text>
+<rect x="395.0" y="244" width="256.8" height="32" rx="5" fill="#d9dee5" stroke="#73848d"/>
+<text x="398.0" y="266" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="bold" fill="#1a202c" xml:space="preserve">PHG2020Northborough MA</text>
+<line x1="523.4" y1="276" x2="523.4" y2="289" stroke="#73848d" stroke-width="1.5"/>
+<text x="523.4" y="302.0" font-size="12" fill="#585f69" text-anchor="middle" font-weight="bold">comment</text>
+<text x="450.0" y="398.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">Example from WB2OSZ, Understanding APRS Packets. Degrees and minutes run together, as a GPS sends them.</text>
+</svg>
