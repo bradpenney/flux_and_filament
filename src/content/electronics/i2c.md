@@ -5,6 +5,11 @@ description: "How the I²C bus lets an Arduino talk to many sensors on two wires
 heading: "I²C"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/i2c.apkg
+  cards: 14
+  blurb: "SDA and SCL, open-drain outputs and pull-up resistors, choosing their value, the clock, START, STOP and ACK, 7-bit addresses, scanning a bus, and reading an MCP9808's temperature register."
+  detail: "11 concept cards and 3 practice problems. They join your *Flux & Filament* deck under *Electronics*, in *Communication*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/i2c.md by tools/convert.py. -->
@@ -13,7 +18,7 @@ section: electronics
 This article is in the **Communication** topic, after [Serial Communication](/electronics/serial_communication/). It uses [Pull-up and Pull-down Resistors](/electronics/pull_resistors/) and [Digital Pins](/electronics/digital_io/). No other prior knowledge required.
 :::
 
-An Arduino Uno can read eight temperature sensors using just two of its pins, the same two wires running past every sensor. Each sensor answers only when it's spoken to by name, and none of them ever talks over another. But leave out two small resistors and the same circuit does nothing at all: no sensor answers: depending on the library, the code either hangs waiting for a reply or reports a failure.
+An Arduino Uno can read eight temperature sensors using just two of its pins, the same two wires running past every sensor. Each sensor answers only when it's spoken to by name, and none of them ever talks over another. But leave out two small resistors and the same circuit does nothing at all: no sensor answers, and depending on the library, the code either hangs waiting for a reply or reports a failure.
 
 That's **I²C** (inter-integrated circuit, said "I-squared-C" or "I-two-C"), a bus Philips Semiconductors created around 1980 for chips on the same board to talk to each other. Two ideas explain it:
 
@@ -284,6 +289,8 @@ You need to connect six sensors to an Uno, all within 10 cm of it. Which bus, an
 - **Check voltages and addresses**
   Pull-ups set the HIGH voltage. Every device needs its own address.
 :::
+
+::flashcards
 
 ## What's Next
 

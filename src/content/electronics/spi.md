@@ -5,6 +5,11 @@ description: "How SPI works: two shift registers swapping bits on every clock, a
 heading: "SPI"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/spi.apkg
+  cards: 12
+  blurb: "SCK, COPI, CIPO and chip select, every transfer a swap between shift registers, why reading means sending, speed without acknowledgement, clock modes, and reading an MCP3008 converter."
+  detail: "10 concept cards and 2 practice problems. They join your *Flux & Filament* deck under *Electronics*, in *Communication*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/spi.md by tools/convert.py. -->
@@ -245,6 +250,8 @@ For each, which bus would you choose: a colour display that redraws the whole sc
 - **Choosing a bus**
   I²C saves pins, SPI saves time, serial talks to the computer.
 :::
+
+::flashcards
 
 ## What's Next
 

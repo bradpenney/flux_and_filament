@@ -5,6 +5,11 @@ description: "How serial (UART) works: one bit at a time, one wire per direction
 heading: "Serial Communication"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/serial_communication.apkg
+  cards: 13
+  blurb: "Characters as ASCII bytes, the UART's 8N1 frame, baud rate and what speed costs, why there's no clock and how much mismatch a link survives, wiring TX to RX, voltage levels, and reading serial."
+  detail: "10 concept cards and 3 practice problems. They join your *Flux & Filament* deck under *Electronics*, in *Communication*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/serial_communication.md by tools/convert.py. -->
@@ -221,6 +226,8 @@ Pins 0 and 1 carry the Uno's USB serial link, which is how uploads reach the chi
 - **Two-way serial**
   `Serial.available()` and `Serial.read()` take bytes from a 64-byte receive buffer.
 :::
+
+::flashcards
 
 ## What's Next
 

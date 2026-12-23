@@ -15,7 +15,7 @@ deck:
 <!-- Converted from exploring_electronics/docs/analog_input.md by tools/convert.py. -->
 
 :::about
-This article is in the **Microcontrollers** topic. It follows [Pull-up and Pull-down Resistors](/electronics/pull_resistors/) and assumes you're comfortable with [Digital Pins](/electronics/digital_io/). It wires up the sensor explained in [Temperature Sensors](/electronics/temperature_sensors/) — read that first, since this article uses its formula without re-deriving it.
+This article is in the **Microcontrollers** topic. It follows [Pull-up and Pull-down Resistors](/electronics/pull_resistors/) and assumes you're comfortable with [Digital Pins](/electronics/digital_io/). It wires up the sensor explained in [Temperature Sensors](/electronics/temperature_sensors/); read that first, since this article uses its formula without re-deriving it.
 :::
 
 Things that shouldn't overheat tend to live where nobody looks: a battery charger in a cupboard, electronics in a closet, a pump in a crawlspace. The only way to know it's hot in there is to open the door and check, by which point it may have been cooking for hours. What you want is a sensor in there that reports the temperature without anyone opening the door.
@@ -130,7 +130,7 @@ Voltage: $$(205 / 1024.0) \times 5.0 = 1.00\text{V}$$. Temperature: $$(1.00 - 0.
 ::::
 
 ::::question[2. Resolution limits]{collapsed}
-Two consecutive ADC steps are 1 apart — say `147` and `148`. How many volts, and how many degrees, does that one-step difference represent?
+Two consecutive ADC steps are 1 apart, say `147` and `148`. How many volts, and how many degrees, does that one-step difference represent?
 
 :::tip[Solution]{collapsed}
 One step is $$5.0 / 1024 \approx 0.0049\text{V}$$, about 4.9 mV. At 10 mV per °C, that's roughly **0.49°C per ADC step**, the finest change this setup can distinguish.

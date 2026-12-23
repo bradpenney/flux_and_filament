@@ -1,7 +1,7 @@
 ---
 date: "2026-07-03 09:00"
 title: "Resistor Colour Codes: Reading a Resistor's Value"
-description: "A resistor has no printed numbers — just coloured stripes. Learn what each band means and how to decode any resistor's value and tolerance on sight."
+description: "A resistor has no printed numbers, just coloured stripes. Learn what each band means and how to decode any resistor's value and tolerance on sight."
 heading: "Resistor Colour Codes"
 level: Beginner
 section: electronics
@@ -38,7 +38,7 @@ So resistors carry their value as a sequence of coloured bands, wrapped around t
 The common resistor has four bands, and each one answers a specific question, always in the same order: two digits, then a multiplier, then a tolerance.
 
 <figure>
-  <img src="/images/electronics/resistor_color_codes/resistor_bands.svg" alt="A resistor with four colour bands — red, red, brown, gold — each labelled with the value it represents: 2, 2, times 10, plus or minus 5 percent. An arrow above shows the reading direction, left to right. Below the resistor: 22 times 10 equals 220 ohms, plus or minus 5 percent." width="560" loading="lazy">
+  <img src="/images/electronics/resistor_color_codes/resistor_bands.svg" alt="A resistor with four colour bands (red, red, brown, gold), each labelled with the value it represents: 2, 2, times 10, plus or minus 5 percent. An arrow above shows the reading direction, left to right. Below the resistor: 22 times 10 equals 220 ohms, plus or minus 5 percent." width="560" loading="lazy">
   <figcaption>Red-red-brown-gold: the 220 Ω resistor from Digital Pins and Blink an LED. Two digits, a multiplier, and a tolerance.</figcaption>
 </figure>
 

@@ -1,7 +1,7 @@
 ---
 date: "2026-06-28 15:30"
 title: "Digital Pins: How a Microcontroller Reads and Switches"
-description: "A digital pin is either on or off — nothing in between. Learn how a microcontroller drives an LED and reads a button, and why each pin needs a resistor."
+description: "A digital pin is either on or off, with nothing in between. Learn how a microcontroller drives an LED and reads a button, and why each pin needs a resistor."
 heading: "Digital Pins"
 level: Beginner
 section: electronics
@@ -46,8 +46,8 @@ The Uno's HIGH is 5V, but many modern boards, including the `ESP32`, the Raspber
 
 Before a pin can do anything, you have to tell the microcontroller which of two jobs it should do:
 
-- **OUTPUT** — the pin *provides* voltage. The microcontroller drives it HIGH or LOW to switch something on or off, like an LED.
-- **INPUT** — the pin *senses* voltage. The microcontroller reads whether something outside is holding the pin HIGH or LOW, like a button being pressed.
+- **OUTPUT:** the pin *provides* voltage. The microcontroller drives it HIGH or LOW to switch something on or off, like an LED.
+- **INPUT:** the pin *senses* voltage. The microcontroller reads whether something outside is holding the pin HIGH or LOW, like a button being pressed.
 
 You set this once, when the program starts, with `pinMode()`. Get it backwards and nothing works: an output pin can't hear a button, and an input pin can't light an LED.
 
@@ -167,7 +167,7 @@ Voltage matters too: 5V from an Uno pin fed into a 3.3V board's pin can damage t
 ## Practice
 
 ::::question[1. The drifting input]{collapsed}
-You set a pin to INPUT and wire a button to it — just the button, nothing else. With the button untouched, `digitalRead()` returns HIGH and LOW seemingly at random. The button isn't even pressed. What's happening, and what's the fix?
+You set a pin to INPUT and wire a button to it: just the button, nothing else. With the button untouched, `digitalRead()` returns HIGH and LOW seemingly at random. The button isn't even pressed. What's happening, and what's the fix?
 
 :::tip[Solution]{collapsed}
 The pin is **floating**. While the button is open, nothing connects the pin to a definite voltage, so it drifts on stray electrical noise. Add a **pull-down resistor** (around 10 kΩ) from the pin to ground so the pin rests at a steady LOW when the button is open, or set the pin to `INPUT_PULLUP` to use the chip's built-in pull-up instead. Either way, the pin now has a defined state at all times.

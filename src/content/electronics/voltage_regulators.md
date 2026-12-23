@@ -5,6 +5,11 @@ description: "How a voltage regulator holds a steady output: linear regulators a
 heading: "Voltage Regulators"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/voltage_regulators.apkg
+  cards: 15
+  blurb: "Linear regulators and their heat, thermal resistance and heat sinks, dropout and LDOs, buck converters and what switching costs, and the stages of a linear power supply."
+  detail: "12 concept cards and 3 practice problems. They join your *Flux & Filament* deck under *Electronics*, in *Power*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/voltage_regulators.md by tools/convert.py. -->
@@ -248,6 +253,8 @@ For each, which would you choose: a battery-powered sensor that must run for mon
 - **Protection after the regulator**
   Overvoltage is sensed at the regulator's output; a crowbar shorts it and blows the fuse.
 :::
+
+::flashcards
 
 ## What's Next
 

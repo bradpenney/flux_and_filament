@@ -45,7 +45,7 @@ It helps to group them by what they do.
 - **Passive components**
   Shape current and voltage without needing power of their own. - **Resistor** (the zig-zag): limits current ([the physics](/electronics/resistance/), [reading its value](/electronics/resistor_color_codes/)) - **Capacitor** (two parallel lines): stores charge; a curved line means it's *polarized* - **Potentiometer** (a resistor with an arrow pointing at it): an adjustable resistor, the part behind most volume knobs - **Inductor** (a coil): stores energy in a magnetic field
 - **Power & connections**
-  Define where energy enters and how the circuit is switched. - **Battery** (alternating long and short lines): the voltage source; the **longer line is positive** - **Ground** (a stack of shrinking lines): the 0V reference every voltage is measured against - **Switch** — a line that lifts away to break the circuit - **Pushbutton** — a switch that only closes while you hold it down
+  Define where energy enters and how the circuit is switched. - **Battery** (alternating long and short lines): the voltage source; the **longer line is positive** - **Ground** (a stack of shrinking lines): the 0V reference every voltage is measured against - **Switch** (a line that lifts away to break the circuit): opens and closes the path - **Pushbutton**: a switch that only closes while you hold it down
 - **Semiconductors**
   Steer current in ways the passives can't. - **Diode** (a triangle pointing into a bar): current flows one way only, in the triangle-to-bar direction ([how diodes work](/electronics/diodes_and_leds/)) - **LED**: a diode that emits light, shown by the two arrows - **Transistor** (the symbol with three legs): an electronic switch or amplifier; just recognize it for now
 :::
@@ -73,7 +73,7 @@ On a busy schematic, lines have to cross each other. Two crossing lines might be
 
 <figure>
   <img src="/images/electronics/schematics/junction_vs_crossover.svg" alt="Two wire crossings side by side. On the left, a filled dot sits where the wires meet, labelled &quot;Connected.&quot; On the right, the same crossing has no dot, labelled &quot;Just crossing.&quot;" width="520" loading="lazy">
-  <figcaption>A dot at a crossing means the wires are joined into one electrical connection. No dot means they simply cross — no connection.</figcaption>
+  <figcaption>A dot at a crossing means the wires are joined into one electrical connection. No dot means they simply cross, with no connection.</figcaption>
 </figure>
 
 A **filled dot** at a junction means the wires are electrically joined, so current can move between them. **No dot** means the wires merely cross on the page. Miss the distinction and you'll read a circuit completely wrong, imagining connections that aren't there or missing ones that are.

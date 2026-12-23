@@ -5,6 +5,11 @@ description: "How cells and batteries work: EMF, capacity, internal resistance, 
 heading: "Cells and Batteries"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/batteries.apkg
+  cards: 16
+  blurb: "EMF, capacity and internal resistance, primary and secondary cells, series and parallel batteries, the chemistries and their trade-offs, why NiMH beats alkaline in a flash, and lithium-ion safety."
+  detail: "13 concept cards and 3 practice problems. They join your *Flux & Filament* deck under *Electronics*, in *Power*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/batteries.md by tools/convert.py. -->
@@ -233,6 +238,8 @@ What's the main advantage of lithium-based batteries over lead-acid for portable
 - **Lithium-ion safety**
   Right charger, never short or puncture, watch for heat, swelling, smell, or hissing.
 :::
+
+::flashcards
 
 ## What's Next
 

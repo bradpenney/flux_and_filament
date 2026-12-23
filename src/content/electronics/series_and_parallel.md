@@ -1,7 +1,7 @@
 ---
 date: "2026-06-02 21:56"
 title: "Series and Parallel Circuits"
-description: "Two wiring patterns underlie most circuits. Learn how series and parallel circuits work — why voltage divides in one and stays constant in the other."
+description: "Two wiring patterns underlie most circuits. Learn how series and parallel circuits work: why voltage divides in one and stays constant in the other."
 heading: "Series and Parallel Circuits"
 level: Beginner
 section: electronics

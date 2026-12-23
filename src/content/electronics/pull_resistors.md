@@ -153,7 +153,7 @@ While the button is held, the 220 Ω resistor carries the full supply across it:
 ::::
 
 ::::question[3. No resistor at all]{collapsed}
-On a different board you read a button with `pinMode(2, INPUT_PULLUP)` and no external resistor anywhere — yet the pin reads reliably. How?
+On a different board you read a button with `pinMode(2, INPUT_PULLUP)` and no external resistor anywhere, yet the pin reads reliably. How?
 
 :::tip[Solution]{collapsed}
 `INPUT_PULLUP` switches on a pull-up resistor **built into the microcontroller**, connected internally between the pin and the supply. It does the same job as an external pull-up, so the pin rests HIGH and reads LOW when the button connects it to ground, with no external part.

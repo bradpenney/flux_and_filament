@@ -133,7 +133,7 @@ Power the circuit and let it settle for a few seconds: all three LEDs should be 
 ## Practice
 
 ::::question[1. Reordering the ladder]{collapsed}
-Someone reorders the chain so the highest band is checked first, without changing anything else: `if (temperature < baselineTemp + 8) ...` runs before `if (temperature < baselineTemp + 4) ...`. At a reading of `baselineTemp + 2` — normally stage 0, nothing lit — what actually lights now?
+Someone reorders the chain so the highest band is checked first, without changing anything else: `if (temperature < baselineTemp + 8) ...` runs before `if (temperature < baselineTemp + 4) ...`. At a reading of `baselineTemp + 2`, normally stage 0 with nothing lit, what actually lights now?
 
 :::tip[Solution]{collapsed}
 Stage 2's LEDs (pins 4 and 5) light, which is wrong. `baselineTemp + 2` satisfies `< baselineTemp + 8`. That condition was written to mean "below +8 *and* the earlier tests failed"; moved to the front of the chain it just means "below +8," and a normal reading matches it immediately. Each `<` condition was written assuming the bands above it get checked first; reordering breaks that assumption without changing a single number.

@@ -1,7 +1,7 @@
 ---
 date: "2026-06-28 17:30"
 title: "Blink an LED: Build and Run Your First Arduino Sketch"
-description: "Wire a single-LED circuit on a breadboard and flash the Blink sketch to an Arduino — your first complete loop from wiring to running code on real hardware."
+description: "Wire a single-LED circuit on a breadboard and flash the Blink sketch to an Arduino: your first complete loop from wiring to running code on real hardware."
 heading: "Blink an LED"
 level: Beginner
 section: electronics
@@ -137,13 +137,13 @@ The **resistor is missing or bypassed**. Too much current flowed through the LED
 :::
 
 :::warning[Nothing happens, but Stage 1 worked]{collapsed}
-Your **wiring and your code disagree** about which pin. The jumper must run from the same pin number your code drives — pin 3 in the example. Confirm the jumper is in pin 3 and the code says `3`.
+Your **wiring and your code disagree** about which pin. The jumper must run from the same pin number your code drives, pin 3 in the example. Confirm the jumper is in pin 3 and the code says `3`.
 :::
 
 ## Practice
 
 ::::question[1. Blink faster]{collapsed}
-You want the LED to blink twice as fast — on and off every half-second. What do you change?
+You want the LED to blink twice as fast, on and off every half-second. What do you change?
 
 :::tip[Solution]{collapsed}
 Change both `delay(1000)` calls to `delay(500)`. The delay is in milliseconds, so 500 ms is half a second. The LED now spends half a second on and half a second off, blinking twice as fast.
@@ -151,7 +151,7 @@ Change both `delay(1000)` calls to `delay(500)`. The delay is in milliseconds, s
 ::::
 
 ::::question[2. A heartbeat]{collapsed}
-How would you make the LED flash a quick double-blink and then pause — on, off, on, off, then a longer rest — like a heartbeat?
+How would you make the LED flash a quick double-blink and then pause (on, off, on, off, then a longer rest), like a heartbeat?
 
 :::tip[Solution]{collapsed}
 Inside `loop()`, write two short on/off pairs followed by a long delay:
@@ -163,7 +163,7 @@ digitalWrite(3, HIGH); delay(150);
 digitalWrite(3, LOW);  delay(800);
 ```
 
-Because `loop()` repeats forever, that pattern plays over and over — two quick blinks, then a rest.
+Because `loop()` repeats forever, that pattern plays over and over: two quick blinks, then a rest.
 :::
 ::::
 

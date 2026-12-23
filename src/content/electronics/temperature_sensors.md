@@ -30,7 +30,7 @@ It never measures heat directly. It relies on a material property that changes p
 Drawn as a schematic, the three legs become three labelled pins:
 
 <figure>
-  <img src="/images/electronics/schematics/temp_sensor_ic.svg" alt="Schematic: a labelled box called Analog Temp Sensor with three pins — VDD on top, VOUT on the right, GND on the bottom." width="420" loading="lazy">
+  <img src="/images/electronics/schematics/temp_sensor_ic.svg" alt="Schematic: a labelled box called Analog Temp Sensor with three pins: VDD on top, VOUT on the right, GND on the bottom." width="420" loading="lazy">
   <figcaption>The pinout shared by most small analog temperature sensors: power in, ground, and one pin that reports a voltage proportional to temperature.</figcaption>
 </figure>
 

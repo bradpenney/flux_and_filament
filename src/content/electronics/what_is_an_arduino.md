@@ -151,7 +151,7 @@ A **semicolon**. `pinMode(3, OUTPUT)` needs to end with `;`, like every instruct
 You want a pin to be configured as an output exactly once, and you want the program to keep checking a button for as long as the board has power. Which function does each belong in?
 
 :::tip[Solution]{collapsed}
-Configuring the pin (`pinMode(...)`) is a one-time setup step, so it belongs in `setup()`. Checking the button is something that has to keep happening, so it belongs in `loop()` — which runs forever once `setup()` finishes.
+Configuring the pin (`pinMode(...)`) is a one-time setup step, so it belongs in `setup()`. Checking the button is something that has to keep happening, so it belongs in `loop()`, which runs forever once `setup()` finishes.
 :::
 ::::
 
@@ -159,7 +159,7 @@ Configuring the pin (`pinMode(...)`) is a one-time setup step, so it belongs in 
 Would you expect a function that calculates and returns the sum of two numbers to be declared `void`?
 
 :::tip[Solution]{collapsed}
-No. `void` means "hands nothing back." A function whose entire purpose is to return a sum has an answer to give back to whatever called it — so it would be declared with the type of that answer instead of `void`. You won't need to write one of these yet, but recognizing why `setup` and `loop` are `void` (they perform an action; they don't calculate an answer) is the useful part.
+No. `void` means "hands nothing back." A function whose entire purpose is to return a sum has an answer to give back to whatever called it, so it would be declared with the type of that answer instead of `void`. You won't need to write one of these yet, but recognizing why `setup` and `loop` are `void` (they perform an action; they don't calculate an answer) is the useful part.
 :::
 ::::
 
@@ -167,9 +167,9 @@ No. `void` means "hands nothing back." A function whose entire purpose is to ret
 
 :::recap
 - **The Board**
-  A USB port (power + code), a power jack, a reset button, pin headers along the edges, and a microcontroller chip — the part that actually runs your program.
+  A USB port (power + code), a power jack, a reset button, pin headers along the edges, and a microcontroller chip: the part that actually runs your program.
 - **The Microcontroller**
-  A tiny, dedicated computer: no operating system, no multitasking — just the one program you loaded, running forever from power-on.
+  A tiny, dedicated computer: no operating system, no multitasking, just the one program you loaded, running forever from power-on.
 - **The Sketch**
   An Arduino program, written in **C++**. Its code is text; the tools that build it are covered in [arduino-cli](/electronics/tools/arduino_cli/).
 - **The Skeleton**
@@ -180,7 +180,7 @@ No. `void` means "hands nothing back." A function whose entire purpose is to ret
 
 ## What's Next
 
-You know what's on the board and what a sketch's bare structure means. **[Digital Pins](/electronics/digital_io/)** puts that structure to work — driving an LED and reading a button through the pin headers you just learned to identify.
+You know what's on the board and what a sketch's bare structure means. **[Digital Pins](/electronics/digital_io/)** puts that structure to work, driving an LED and reading a button through the pin headers you just learned to identify.
 
 ## Further Reading
 

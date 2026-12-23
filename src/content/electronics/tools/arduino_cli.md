@@ -1,7 +1,7 @@
 ---
 date: "2026-06-28 14:30"
 title: "arduino-cli: Program an Arduino From the Command Line"
-description: "Compile and upload Arduino sketches from the terminal with arduino-cli — one command, no IDE. Install it, find your board, and flash code from your own editor."
+description: "Compile and upload Arduino sketches from the terminal with arduino-cli: one command, no IDE. Install it, find your board, and flash code from your own editor."
 heading: "arduino-cli"
 section: electronics
 ---
