@@ -88,7 +88,7 @@ The first layer is visible for the first few minutes of a print, and it can be j
 
 **Look at the plate.** If the lines look right but still don't grip, suspect the surface: grease and dirt on the plate stop plastic sticking even when it's pressed down properly. Prusa's handbook, for the plates coated in PEI (polyetherimide) on its own printers, recommends cleaning with isopropyl alcohol on an unscented paper towel, or warm water with a few drops of dish soap, with the plate cold, and not touching the surface with your hands or dirty tools afterwards.
 
-If the first layer is good and the print still fails later, the cause is somewhere higher up the stack. Rough, bubbly lines and fine strings point to a damp spool ([Filament Materials](/printing/filament_materials/#question-three-moisture) covers drying it). A sagging or messy overhang points to the overhang limits in [How FDM Printing Works](/printing/how_fdm_printing_works/#overhangs-a-layer-needs-something-underneath), and the support settings in [Slicing](/printing/slicing/).
+If the first layer is good and the print still fails later, the cause is somewhere higher up the stack. Rough, bubbly lines and fine strings point to a damp spool ([Drying and Storing Filament](/printing/drying_and_storage/) covers drying it). [Troubleshooting Prints](/printing/troubleshooting/) works through the other failures. A sagging or messy overhang points to the overhang limits in [How FDM Printing Works](/printing/how_fdm_printing_works/#overhangs-a-layer-needs-something-underneath), and the support settings in [Slicing](/printing/slicing/).
 
 ### Flow Ratio
 

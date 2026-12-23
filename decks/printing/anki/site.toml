@@ -19,4 +19,5 @@ guide_page = "../electronics/tools/flashcards.md"   # unused without snippets; t
 topics = [
     "Printing Basics",
     "Resin Printing",
+    "Materials and Fixes",
 ]

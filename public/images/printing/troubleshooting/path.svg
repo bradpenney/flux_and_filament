@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>The filament's path from spool to plate, with the faults Bambu's troubleshooting pages place along it. Spool: tangled or not turning freely. PTFE tube: kinked, worn, or debris inside. Extruder gears: worn or jammed, or very soft TPU or warm PLA flattened and stuck. Hotend and nozzle: too cold or too fast to melt, or fibre or debris in the nozzle. Plate: dirty, or the wrong plate chosen in the slicer.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="880" height="440" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">Along the filament's path: where each fault lives</text>
+<circle cx="110" cy="200" r="52" fill="#5fb387" stroke="#21603f" stroke-width="2"/>
+<circle cx="110" cy="200" r="16" fill="#e2e8f0" stroke="#73848d"/>
+<path d="M 162,200 C 230,160 360,160 440,200" fill="none" stroke="#728dab" stroke-width="12"/>
+<path d="M 162,200 C 230,160 360,160 440,200" fill="none" stroke="#38a169" stroke-width="4"/>
+<circle cx="480" cy="180" r="17" fill="#a0aec0" stroke="#a7a298" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="480" cy="220" r="17" fill="#a0aec0" stroke="#a7a298" stroke-width="2" stroke-dasharray="4 3"/>
+<line x1="440" y1="200" x2="600" y2="200" stroke="#38a169" stroke-width="4"/>
+<rect x="600" y="170" width="80" height="60" rx="4" fill="#8a96a3" stroke="#a7a298"/>
+<path d="M 680,188 L 712,200 L 680,212 Z" fill="#718096"/>
+<rect x="760" y="140" width="12" height="120" fill="#5a6470"/>
+<line x1="712" y1="200" x2="760" y2="200" stroke="#38a169" stroke-width="3" stroke-dasharray="4 3"/>
+<text x="110.0" y="284.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="bold">spool</text>
+<text x="300.0" y="284.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="bold">PTFE tube</text>
+<text x="480.0" y="284.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="bold">extruder gears</text>
+<text x="640.0" y="284.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="bold">hotend and nozzle</text>
+<text x="800.0" y="284.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="bold">plate</text>
+<text x="110.0" y="310.0" font-size="13" fill="#974d4d" text-anchor="middle" font-weight="bold">tangled or</text>
+<text x="110.0" y="328.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">won't turn freely</text>
+<text x="300.0" y="310.0" font-size="13" fill="#974d4d" text-anchor="middle" font-weight="bold">kinked, worn, or</text>
+<text x="300.0" y="328.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">debris inside</text>
+<text x="480.0" y="310.0" font-size="13" fill="#974d4d" text-anchor="middle" font-weight="bold">worn or jammed gears;</text>
+<text x="480.0" y="328.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">very soft TPU or warm PLA</text>
+<text x="480.0" y="346.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">flattened and stuck</text>
+<text x="640.0" y="310.0" font-size="13" fill="#974d4d" text-anchor="middle" font-weight="bold">too cold or too fast</text>
+<text x="640.0" y="328.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">to melt; fibre or</text>
+<text x="640.0" y="346.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">debris in the nozzle</text>
+<text x="800.0" y="310.0" font-size="13" fill="#974d4d" text-anchor="middle" font-weight="bold">dirty, or the wrong</text>
+<text x="800.0" y="328.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">plate in the slicer</text>
+<line x1="200.0" y1="96.0" x2="700.0" y2="96.0" stroke="#73848d" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="450.0" y="86.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">the filament travels from spool to plate</text>
+</svg>

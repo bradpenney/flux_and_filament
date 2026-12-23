@@ -53,7 +53,7 @@ The left side of the chart is where the finished part lives, and the datasheets 
 
 The three are measured differently, but they agree on the important thing. A rigid PLA part starts to give up somewhere in the mid-50s Celsius, and PETG holds out about 8 to 13 degrees longer. TPU has none of these numbers on its datasheet, because it's already flexible at room temperature; there is no stiffness to lose.
 
-That's the phone mount answered. A dashboard at 69 °C is well past PLA's 54 to 57 °C, so a PLA mount can slump; PETG, at 62 to 70 °C, is right on the edge. The Arizona figure is a hot extreme, but the margin is thin either way. Parts that live with real heat, in a car interior or an engine bay, belong to higher-temperature plastics such as ASA (acrylonitrile styrene acrylate) and polycarbonate, which are beyond these basics.
+That's the phone mount answered. A dashboard at 69 °C is well past PLA's 54 to 57 °C, so a PLA mount can slump; PETG, at 62 to 70 °C, is right on the edge. The Arizona figure is a hot extreme, but the margin is thin either way. Parts that live with real heat, in a car interior or an engine bay, belong to higher-temperature plastics such as ASA (acrylonitrile styrene acrylate) and polycarbonate, which are beyond these basics; [Engineering Filaments](/printing/engineering_filaments/) covers them.
 
 ## Question Two: Stiffness
 
@@ -81,7 +81,7 @@ The first two questions are about the finished part. The third is about the spoo
 
 All three plastics are **hygroscopic**: they absorb water from the air. Each datasheet gives the saturated water absorption at 25 °C and 55 percent humidity, an ordinary indoor day. For a 1 kg spool that's 4.3 g of water in PLA, 4.0 g in PETG, and 10.8 g in TPU. The hotend is far above water's 100 °C boiling point, so that water flashes to steam inside the melt, and the bursts show up as rough, bubbly lines and fine strings between parts.
 
-The fix is to dry the spool and store it dry. Bambu's datasheets give drying settings of 50 °C for 8 hours for PLA, 65 °C for PETG and 70 °C for TPU, in an oven with even, forced-air heat (the sheets rule out a microwave or a kitchen oven, which can damage the filament). Each sheet asks for storage below 20 percent humidity, which in practice means a sealed box or bag with desiccant. Notice that PLA's drying temperature is below its 54 °C softening point: drying any plastic hotter than it can take ruins it.
+The fix is to dry the spool and store it dry. Bambu's datasheets give drying settings of 50 °C for 8 hours for PLA, 65 °C for PETG and 70 °C for TPU, in an oven with even, forced-air heat (the sheets rule out a microwave or a kitchen oven, which can damage the filament). Each sheet asks for storage below 20 percent humidity, which in practice means a sealed box or bag with desiccant. Notice that PLA's drying temperature is below its 54 °C softening point: drying any plastic hotter than it can take ruins it. [Drying and Storing Filament](/printing/drying_and_storage/) covers the signs, the methods and storage in detail.
 
 ## Choosing a Plastic
 
@@ -183,5 +183,7 @@ Choosing the plastic picks a profile in the slicer. **[Slicing](/printing/slicin
 
 **Related Articles**
 
+- [Drying and Storing Filament](/printing/drying_and_storage/) — wet spools, drying settings by method, and storage
+- [Engineering Filaments](/printing/engineering_filaments/) — ABS, ASA, PC and nylon, for parts these three can't serve
 - [How FDM Printing Works](/printing/how_fdm_printing_works/) — the line, the layer, and why layers bond less well than lines
 - [Slicing](/printing/slicing/) — where the volumetric speed limits show up in a print's settings

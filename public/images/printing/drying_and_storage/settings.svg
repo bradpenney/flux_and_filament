@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Bambu's drying settings for its own filaments, on a scale from 40 to 110 degrees Celsius. Convection oven, then an enclosed printer's heatbed for 12 hours: PLA Basic 50 degrees for 8 hours, bed 60 to 70. PETG 60 to 65 for 8 hours, bed 75 to 85. TPU 95A HF 70 for 8 hours, bed 80 to 90. ABS and ASA 75 to 85 for 8 hours, bed 90 to 100. PC the same. PA6-CF and PAHT-CF 75 to 85 for 8 to 12 hours, bed 90 to 100. Dashed lines mark the AMS 2 Pro's 65 degree maximum and the 70 and 90 degree ratings of low- and high-temperature spools.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="880" height="480" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">Bambu's drying settings: oven, and an enclosed printer's bed</text>
+<line x1="460.7" y1="78" x2="460.7" y2="408" stroke="#4299e1" stroke-width="1.6" stroke-dasharray="6 4"/>
+<line x1="502.9" y1="78" x2="502.9" y2="408" stroke="#fb4a4a" stroke-width="1.6" stroke-dasharray="6 4"/>
+<line x1="671.4" y1="78" x2="671.4" y2="408" stroke="#fb4a4a" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="454.7" y="72.0" font-size="12" fill="#24547b" text-anchor="end" font-weight="bold">AMS 2 Pro: 65 °C at most</text>
+<text x="508.9" y="58.0" font-size="12" fill="#8a4646" text-anchor="start" font-weight="bold">spool rated 70 °C</text>
+<text x="677.4" y="72.0" font-size="12" fill="#8a4646" text-anchor="start" font-weight="bold">spool rated 90 °C</text>
+<text x="234.0" y="108.0" font-size="14" fill="#5a676e" text-anchor="end" font-weight="bold">PLA Basic</text>
+<text x="234.0" y="124.0" font-size="11" fill="#5a676e" text-anchor="end" font-weight="normal">oven 50 °C, 8 h</text>
+<text x="234.0" y="138.0" font-size="11" fill="#5a676e" text-anchor="end" font-weight="normal">bed 60–70 °C, 12 h</text>
+<circle cx="334.3" cy="109" r="6" fill="#38a169" stroke="#21603f"/>
+<rect x="418.6" y="119" width="84.3" height="12" rx="3" fill="#38a169" fill-opacity="0.35" stroke="#21603f"/>
+<text x="234.0" y="160.0" font-size="14" fill="#5a676e" text-anchor="end" font-weight="bold">PETG</text>
+<text x="234.0" y="176.0" font-size="11" fill="#5a676e" text-anchor="end" font-weight="normal">oven 60–65 °C, 8 h</text>
+<text x="234.0" y="190.0" font-size="11" fill="#5a676e" text-anchor="end" font-weight="normal">bed 75–85 °C, 12 h</text>
+<rect x="418.6" y="155" width="42.1" height="12" rx="6" fill="#3182ce" stroke="#1d4e7b"/>
+<rect x="545.0" y="171" width="84.3" height="12" rx="3" fill="#3182ce" fill-opacity="0.35" stroke="#1d4e7b"/>
+<text x="234.0" y="212.0" font-size="14" fill="#5a676e" text-anchor="end" font-weight="bold">TPU 95A HF</text>
+<text x="234.0" y="228.0" font-size="11" fill="#5a676e" text-anchor="end" font-weight="normal">oven 70 °C, 8 h</text>
+<text x="234.0" y="242.0" font-size="11" fill="#5a676e" text-anchor="end" font-weight="normal">bed 80–90 °C, 12 h</text>
+<circle cx="502.9" cy="213" r="6" fill="#d53f8c" stroke="#7f2554"/>
+<rect x="587.1" y="223" width="84.3" height="12" rx="3" fill="#d53f8c" fill-opacity="0.35" stroke="#7f2554"/>
+<text x="234.0" y="264.0" font-size="14" fill="#5a676e" text-anchor="end" font-weight="bold">ABS, ASA</text>
+<text x="234.0" y="280.0" font-size="11" fill="#5a676e" text-anchor="end" font-weight="normal">oven 75–85 °C, 8 h</text>
+<text x="234.0" y="294.0" font-size="11" fill="#5a676e" text-anchor="end" font-weight="normal">bed 90–100 °C, 12 h</text>
+<rect x="545.0" y="259" width="84.3" height="12" rx="6" fill="#d69e2e" stroke="#805e1b"/>
+<rect x="671.4" y="275" width="84.3" height="12" rx="3" fill="#d69e2e" fill-opacity="0.35" stroke="#805e1b"/>
+<text x="234.0" y="316.0" font-size="14" fill="#5a676e" text-anchor="end" font-weight="bold">PC</text>
+<text x="234.0" y="332.0" font-size="11" fill="#5a676e" text-anchor="end" font-weight="normal">oven 75–85 °C, 8 h</text>
+<text x="234.0" y="346.0" font-size="11" fill="#5a676e" text-anchor="end" font-weight="normal">bed 90–100 °C, 12 h</text>
+<rect x="545.0" y="311" width="84.3" height="12" rx="6" fill="#718096" stroke="#434c5a"/>
+<rect x="671.4" y="327" width="84.3" height="12" rx="3" fill="#718096" fill-opacity="0.35" stroke="#434c5a"/>
+<text x="234.0" y="368.0" font-size="14" fill="#5a676e" text-anchor="end" font-weight="bold">PA6-CF, PAHT-CF</text>
+<text x="234.0" y="384.0" font-size="11" fill="#5a676e" text-anchor="end" font-weight="normal">oven 75–85 °C, 8–12 h</text>
+<text x="234.0" y="398.0" font-size="11" fill="#5a676e" text-anchor="end" font-weight="normal">bed 90–100 °C, 12 h</text>
+<rect x="545.0" y="363" width="84.3" height="12" rx="6" fill="#c1bcb3" stroke="#2c333e"/>
+<rect x="671.4" y="379" width="84.3" height="12" rx="3" fill="#c1bcb3" fill-opacity="0.35" stroke="#2c333e"/>
+<line x1="250.0" y1="416" x2="250.0" y2="422" stroke="#73848d"/>
+<text x="250.0" y="438.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">40 °C</text>
+<line x1="334.3" y1="416" x2="334.3" y2="422" stroke="#73848d"/>
+<text x="334.3" y="438.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">50 °C</text>
+<line x1="418.6" y1="416" x2="418.6" y2="422" stroke="#73848d"/>
+<text x="418.6" y="438.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">60 °C</text>
+<line x1="502.9" y1="416" x2="502.9" y2="422" stroke="#73848d"/>
+<text x="502.9" y="438.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">70 °C</text>
+<line x1="587.1" y1="416" x2="587.1" y2="422" stroke="#73848d"/>
+<text x="587.1" y="438.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">80 °C</text>
+<line x1="671.4" y1="416" x2="671.4" y2="422" stroke="#73848d"/>
+<text x="671.4" y="438.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">90 °C</text>
+<line x1="755.7" y1="416" x2="755.7" y2="422" stroke="#73848d"/>
+<text x="755.7" y="438.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">100 °C</text>
+<line x1="840.0" y1="416" x2="840.0" y2="422" stroke="#73848d"/>
+<text x="840.0" y="438.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">110 °C</text>
+<text x="450.0" y="464.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">solid: in a convection oven.  pale: on an enclosed printer's heatbed, the spool in a box</text>
+</svg>

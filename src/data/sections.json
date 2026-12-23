@@ -499,7 +499,7 @@
     "printing": {
       "name": "3D Printing",
       "colour": "#2c7a4b",
-      "blurb": "Printing on a Bambu Lab A1 mini and a Kudo3D Bean: how a part is built in melted lines or with light, the plastics, slicing, and a first good print.",
+      "blurb": "Printing on a Bambu Lab A1 mini and a Kudo3D Bean: melted lines or light, the plastics, slicing, a first good print, and fixing the ones that fail.",
       "island": {
         "at": [
           -64.3729,
@@ -523,6 +523,10 @@
           44.2368
         ],
         [
+          -64.3753,
+          44.2487
+        ],
+        [
           -64.3707,
           44.246
         ]
@@ -537,6 +541,15 @@
             "slicing",
             "orientation_and_supports",
             "first_print"
+          ]
+        },
+        {
+          "name": "Materials and Fixes",
+          "overview": "materials_and_fixes",
+          "pages": [
+            "drying_and_storage",
+            "engineering_filaments",
+            "troubleshooting"
           ]
         },
         {

@@ -1033,6 +1033,43 @@
           ]
         },
         {
+          "name": "Materials and Fixes",
+          "overview": {
+            "title": "Materials and Fixes",
+            "slug": "materials_and_fixes",
+            "url": "/printing/materials_and_fixes/"
+          },
+          "pages": [
+            {
+              "title": "Drying and Storing Filament",
+              "slug": "drying_and_storage",
+              "url": "/printing/drying_and_storage/"
+            },
+            {
+              "title": "Engineering Filaments: ABS, ASA, PC and Nylon",
+              "slug": "engineering_filaments",
+              "url": "/printing/engineering_filaments/"
+            },
+            {
+              "title": "Troubleshooting Prints",
+              "slug": "troubleshooting",
+              "url": "/printing/troubleshooting/"
+            }
+          ],
+          "lede": "Printing Basics ends with a first print; this topic is about what comes after it. It starts with the water every spool absorbs and how to get it out, moves on to the plastics that do more than PLA and PETG and need an enclosed printer to do it, and ends by working back from a failed print to its cause.",
+          "summary": "Printing Basics ends with a first print; this topic is about what comes after it.",
+          "stages": [
+            {
+              "name": "Past the First Print",
+              "slugs": [
+                "drying_and_storage",
+                "engineering_filaments",
+                "troubleshooting"
+              ]
+            }
+          ]
+        },
+        {
           "name": "Resin Printing",
           "overview": {
             "title": "Resin Printing",
