@@ -260,6 +260,11 @@
               "title": "Building a Threshold Ladder",
               "slug": "threshold_output",
               "url": "/electronics/threshold_output/"
+            },
+            {
+              "title": "millis() and Interrupts",
+              "slug": "millis_and_interrupts",
+              "url": "/electronics/millis_and_interrupts/"
             }
           ],
           "lede": "A microcontroller is a tiny computer that runs one program and connects straight to circuits through its pins. This topic uses an Arduino Uno to go from an empty board to a project that measures temperature and shows the result on a row of LEDs.",
@@ -284,6 +289,12 @@
               "slugs": [
                 "analog_input",
                 "threshold_output"
+              ]
+            },
+            {
+              "name": "Doing Several Things at Once",
+              "slugs": [
+                "millis_and_interrupts"
               ]
             }
           ]

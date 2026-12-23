@@ -1,7 +1,7 @@
 ---
 date: "2026-10-02 23:00"
 title: "Microcontrollers: Making an Arduino Sense and React"
-description: "The Microcontrollers articles in reading order: the Arduino board and its code, digital pins, blinking an LED, buttons, analog sensors, and staged output."
+description: "The Microcontrollers articles in reading order: the Arduino and its code, digital pins, an LED, buttons, analog sensors, staged output, and timing."
 heading: "Microcontrollers"
 kind: topic
 section: electronics
@@ -47,7 +47,7 @@ These two articles make the board do something, and read a button reliably.
 
 ## 3. Measuring the World
 
-The last two articles read a real sensor and turn the reading into something visible.
+These two articles read a real sensor and turn the reading into something visible.
 
 :::cards
 - [Reading an Analog Sensor](/electronics/analog_input/)
@@ -57,6 +57,17 @@ The last two articles read a real sensor and turn the reading into something vis
 - [Building a Threshold Ladder](/electronics/threshold_output/)
 
   turning one reading into staged, at-a-glance LED output
+
+:::
+
+## 4. Doing Several Things at Once
+
+The last article replaces `delay()`, so a sketch can keep time and still notice its inputs.
+
+:::cards
+- [millis() and Interrupts](/electronics/millis_and_interrupts/)
+
+  timing without stopping, the 49-day wrap, and running a function the moment a pin changes
 
 :::
 

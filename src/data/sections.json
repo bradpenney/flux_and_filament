@@ -114,7 +114,8 @@
             "blink_an_led",
             "pull_resistors",
             "analog_input",
-            "threshold_output"
+            "threshold_output",
+            "millis_and_interrupts"
           ]
         },
         {

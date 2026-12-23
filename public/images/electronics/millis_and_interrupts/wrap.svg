@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>A dial standing for millis as a 32-bit unsigned counter, 0 at the top, about 2.1 billion at the bottom, wrapping back to 0 after 49.7 days. A start time 296 milliseconds before the wrap, at 4,294,967,000, and a now 200 milliseconds after it, at 200, are joined by a short green arc of 496 milliseconds, drawn exaggerated. Beside it, the arithmetic: now minus start equals 496 because unsigned subtraction wraps the same way; the alternative test, now at least start plus 1000, breaks because start plus 1000 itself wraps to 704.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="880" height="420" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">millis() wraps to 0 after 49.7 days, and subtraction still works</text>
+<circle cx="250" cy="240" r="150" fill="#e0ecf7" stroke="#a7a298" stroke-width="2"/>
+<line x1="250.0" y1="100.0" x2="250.0" y2="90.0" stroke="#a7a298" stroke-width="1.5"/>
+<line x1="349.0" y1="141.0" x2="356.1" y2="133.9" stroke="#a7a298" stroke-width="1.5"/>
+<line x1="390.0" y1="240.0" x2="400.0" y2="240.0" stroke="#a7a298" stroke-width="1.5"/>
+<line x1="349.0" y1="339.0" x2="356.1" y2="346.1" stroke="#a7a298" stroke-width="1.5"/>
+<line x1="250.0" y1="380.0" x2="250.0" y2="390.0" stroke="#a7a298" stroke-width="1.5"/>
+<line x1="151.0" y1="339.0" x2="143.9" y2="346.1" stroke="#a7a298" stroke-width="1.5"/>
+<line x1="110.0" y1="240.0" x2="100.0" y2="240.0" stroke="#a7a298" stroke-width="1.5"/>
+<line x1="151.0" y1="141.0" x2="143.9" y2="133.9" stroke="#a7a298" stroke-width="1.5"/>
+<text x="250.0" y="78.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="bold">0</text>
+<text x="250.0" y="414.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">about 2,147,483,648 (24.9 days)</text>
+<text x="410.0" y="245.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">12.4 days</text>
+<text x="90.0" y="245.0" font-size="12" fill="#5a676e" text-anchor="end" font-weight="normal">37.3 days</text>
+<path d="M 199.4 126.8 A 124 124 0 0 1 284.3 120.8" fill="none" stroke="#48bb78" stroke-width="6" stroke-linecap="round"/>
+<circle cx="188.8" cy="103.0" r="7" fill="#f59e0b" stroke="#a7a298"/>
+<text x="178.8" y="91.0" font-size="14" fill="#5a676e" text-anchor="end" font-weight="bold">start</text>
+<circle cx="291.5" cy="95.8" r="7" fill="#48bb78" stroke="#a7a298"/>
+<text x="301.5" y="83.8" font-size="14" fill="#5a676e" text-anchor="start" font-weight="bold">now</text>
+<text x="250.0" y="220.0" font-size="16" fill="#2b7048" text-anchor="middle" font-weight="bold">496 ms</text>
+<text x="250.0" y="242.0" font-size="11" fill="#535f65" text-anchor="middle" font-weight="normal">(window exaggerated)</text>
+<text x="470.0" y="130.0" font-size="14" fill="#5a676e" text-anchor="start" font-weight="bold">start</text>
+<text x="560.0" y="130.0" font-size="14" fill="#5a676e" text-anchor="start" font-weight="normal">4,294,967,000</text>
+<text x="560.0" y="148.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">296 ms before the wrap</text>
+<text x="470.0" y="186.0" font-size="14" fill="#5a676e" text-anchor="start" font-weight="bold">now</text>
+<text x="560.0" y="186.0" font-size="14" fill="#5a676e" text-anchor="start" font-weight="normal">200</text>
+<text x="560.0" y="204.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">200 ms after it</text>
+<line x1="470" y1="224" x2="840" y2="224" stroke="#a7a298" stroke-width="1.5"/>
+<text x="470.0" y="250.0" font-size="14" fill="#5a676e" text-anchor="start" font-weight="bold">now - start</text>
+<text x="590.0" y="250.0" font-size="14" fill="#2b7048" text-anchor="start" font-weight="bold">= 496</text>
+<text x="470.0" y="274.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">Unsigned arithmetic wraps the same way the counter</text>
+<text x="470.0" y="290.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">does, so the difference is the real elapsed time.</text>
+<text x="470.0" y="326.0" font-size="14" fill="#5a676e" text-anchor="start" font-weight="bold">now &gt;= start + 1000</text>
+<text x="470.0" y="346.0" font-size="12" fill="#d00505" text-anchor="start" font-weight="normal">start + 1000 wraps to 704, so while now is still big,</text>
+<text x="470.0" y="362.0" font-size="12" fill="#d00505" text-anchor="start" font-weight="normal">the test is true at once, long before 1 s has passed.</text>
+</svg>

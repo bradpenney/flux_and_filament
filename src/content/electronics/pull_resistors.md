@@ -122,7 +122,7 @@ That's why **10 kΩ is the everyday default** for a pull-up or pull-down on a bu
 
 A pull resistor fixes the pin when the button is *open*. The moment of pressing is a separate problem: a button's metal contacts don't close cleanly, they spring apart and touch again several times in the first few milliseconds. A sketch that counts presses can see one press as several.
 
-The fix is in software, and it's called **debouncing**: when the pin changes, wait until it has held its new level for a short time before believing it. Arduino's built-in [Debounce example](https://docs.arduino.cc/built-in-examples/digital/Debounce/) waits 50 ms (its comment says to "increase if the output flickers"), well past the bounce and far shorter than any human press.
+The fix is in software, and it's called **debouncing**: when the pin changes, wait until it has held its new level for a short time before believing it. Arduino's built-in [Debounce example](https://docs.arduino.cc/built-in-examples/digital/Debounce/) waits 50 ms (its comment says to "increase if the output flickers"), well past the bounce and far shorter than any human press. It times those 50 ms by comparing `millis()` with the time of the last change rather than calling `delay()`, so the sketch never stops; [millis() and Interrupts](/electronics/millis_and_interrupts/) explains the pattern.
 
 ## Where You'll Meet Them Again
 
