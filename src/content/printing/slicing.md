@@ -86,7 +86,7 @@ Two more defaults matter here. **Supports are off** in the standard profile (`en
 
 ## From Settings to G-code
 
-Once every layer's walls, shells, infill and supports are planned, the slicer writes them out as G-code. It's the same language computer numerical control (CNC) machines run, and [Reading G-code](/cnc/reading_gcode_basics/) explains its structure; a printer adds one more letter.
+Once every layer's walls, shells, infill and supports are planned, the slicer writes them out as G-code. It's the same language computer numerical control (CNC) machines run, and [Reading G-code](/cnc/reading_gcode_basics/) explains its structure; a printer adds one more letter. A CNC router's G-code comes from the same kind of planning in reverse, deciding what a cutter takes away instead of what a nozzle adds ([CAM Basics](/cnc/cam_basics/)).
 
 Printing moves are `G1` moves, with X and Y for where the nozzle goes, F for its speed in millimetres per minute, and **E** for the extruder: how far to push the filament during the move. Using the numbers from [How FDM Printing Works](/printing/how_fdm_printing_works/), a 0.42 × 0.2 mm line needs about 1 mm of filament for every 32 mm of travel, so a straight 32 mm stretch of outer wall, at the profile's 200 mm/s, would be:
 
@@ -185,3 +185,4 @@ A sliced file is ready to print. **[First Print and Calibration](/printing/first
 - [How FDM Printing Works](/printing/how_fdm_printing_works/) — lines, layers and overhangs, the problems slicing solves
 - [Filament Materials](/printing/filament_materials/) — the volumetric speed limits behind the profile's speeds
 - [Reading G-code](/cnc/reading_gcode_basics/) — the language the slicer writes, from the CNC side
+- [CAM Basics](/cnc/cam_basics/) — the CNC router's slicer: FreeCAD planning where a cutter's centre goes

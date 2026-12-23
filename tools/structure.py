@@ -92,7 +92,9 @@ def section_structure(section: str) -> dict:
             if sorted(listed) != sorted(slugs):
                 raise SystemExit(f"{section}/{overview['slug']}: stages list {listed}, sections.json has {slugs}")
         else:
-            entry |= {"lede": "", "summary": "", "stages": [{"name": t["name"], "slugs": slugs}]}
+            # no overview page: a one-article topic's card borrows its article's description
+            only = front(section, slugs[0]).get("description", "") if len(slugs) == 1 else ""
+            entry |= {"lede": "", "summary": only, "stages": [{"name": t["name"], "slugs": slugs}]}
         if t.get("shelf"):
             shelf = entry
         else:

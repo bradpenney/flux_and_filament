@@ -136,7 +136,7 @@
             }
           ],
           "lede": "",
-          "summary": "",
+          "summary": "Learn to read electronics schematics: the standard symbols for resistors, capacitors, LEDs, and transistors, and how to trace current through any circuit.",
           "stages": [
             {
               "name": "Reading Circuits",
@@ -800,7 +800,7 @@
             }
           ],
           "lede": "",
-          "summary": "",
+          "summary": "Every position a CNC router reaches is three numbers: X, Y, Z. Learn how machine zero, work zero, and G54 work together, and why a wrong zero ruins a cut.",
           "stages": [
             {
               "name": "Machine Foundations",
@@ -821,7 +821,7 @@
             }
           ],
           "lede": "",
-          "summary": "",
+          "summary": "A generated G-code file looks like a wall of numbers. Learn the handful of G and M words behind nearly every line, and why modal state changes what comes next.",
           "stages": [
             {
               "name": "Reading G-code",
@@ -873,7 +873,7 @@
             }
           ],
           "lede": "",
-          "summary": "",
+          "summary": "A model has no bit in it. CAM decides where the bit's centre travels: which side of the line, how deep each pass, which way around, and what holds the part.",
           "stages": [
             {
               "name": "CAD/CAM Workflow",
@@ -894,7 +894,7 @@
             }
           ],
           "lede": "",
-          "summary": "",
+          "summary": "GRBL is always in one state, and every control in Universal Gcode Sender moves it to another. Home, zero, check, run, pause and stop without losing position.",
           "stages": [
             {
               "name": "Machine Control",
