@@ -56,10 +56,12 @@ VOICE, LANG, SPEED = "bm_george", "en-gb", 1.0
 GAP, HEADING_GAP = 0.55, 1.1           # seconds of silence after a paragraph, and around a heading
 
 # Words Kokoro's dictionary reads wrongly, and the spelling that makes it say them right.
-# Scripts keep the real word; this is applied at render time. Part of the hash, so adding
-# an entry marks every script stale and `--check` lists the ones to re-render.
+# Scripts keep the real word; this is applied at render time. The hash covers the text as
+# spoken, so a new entry marks only the scripts that contain the word as stale.
+# Test a word first: Kokoro(...).tokenizer.phonemize("word", "en-gb").
 SAY_AS = {
     "coax": "co-ax",    # the verb "to coax" rhymes with hoax; the cable is co-axe
+    "penticton": "pen-tikton",  # stress on the second syllable, as said in B.C., not PEN-tik-ton
 }
 SAY_RE = re.compile(r"\b(" + "|".join(map(re.escape, SAY_AS)) + r")\b", re.IGNORECASE)
 
@@ -92,7 +94,10 @@ def parse(text: str) -> tuple[dict, list[tuple[str, object]]]:
 
 
 def digest(text: str) -> str:
-    return hashlib.sha256(f"{VOICE}|{LANG}|{SPEED}|{sorted(SAY_AS.items())}|{text}".encode()).hexdigest()[:16]
+    """Hash of what is spoken (after SAY_AS) and how: voice, language, speed, and the title in the MP3's tags."""
+    meta, items = parse(text)
+    spoken = json.dumps([meta.get("title", ""), items], ensure_ascii=False)
+    return hashlib.sha256(f"{VOICE}|{LANG}|{SPEED}|{spoken}".encode()).hexdigest()[:16]
 
 
 def article_hash(key: str) -> str:

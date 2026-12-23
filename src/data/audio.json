@@ -1,6 +1,6 @@
 {
   "/radio/beam_antennas/": {
-    "hash": "c61726d1ca78ac69",
+    "hash": "9289f09f72ccd710",
     "voice": "bm_george",
     "seconds": 645,
     "bytes": 5158588,
@@ -8,7 +8,7 @@
     "source": "56dd4956af130929"
   },
   "/radio/dipoles_and_verticals/": {
-    "hash": "9b1ad46ad967e5d9",
+    "hash": "a65811a942ed19a2",
     "voice": "bm_george",
     "seconds": 1020,
     "bytes": 8157828,
@@ -16,15 +16,39 @@
     "source": "b16d5ab1ea46b1d7"
   },
   "/radio/feedlines/": {
-    "hash": "0f1389cac969bc15",
+    "hash": "8beb7f050bb63dc2",
     "voice": "bm_george",
     "seconds": 854,
     "bytes": 6831672,
     "title": "Feedlines",
     "source": "5a9d4ec412bbd92d"
   },
+  "/radio/ground_and_line_of_sight/": {
+    "hash": "8d45d89f05de4cc0",
+    "source": "336202ae11bc93ed",
+    "voice": "bm_george",
+    "seconds": 623,
+    "bytes": 4986956,
+    "title": "Ground Wave and Line of Sight"
+  },
+  "/radio/ionosphere_and_skip/": {
+    "hash": "69f88c7b4f46e397",
+    "source": "184b8c6a67097d41",
+    "voice": "bm_george",
+    "seconds": 814,
+    "bytes": 6512006,
+    "title": "The Ionosphere and Skip"
+  },
+  "/radio/sun_and_propagation/": {
+    "hash": "52b975aa94663858",
+    "source": "8abdaf20166f1c16",
+    "voice": "bm_george",
+    "seconds": 807,
+    "bytes": 6456902,
+    "title": "The Sun and Propagation"
+  },
   "/radio/swr_and_matching/": {
-    "hash": "3c4f974f9d42a197",
+    "hash": "600d2547b37d8323",
     "voice": "bm_george",
     "seconds": 750,
     "bytes": 5997823,

@@ -3,10 +3,11 @@
 // (Brad, 2026-12-23): the block stays hidden until components/Logbook.astro has confirmed a
 // sign-in, and the MP3s themselves come from /api/audio/, which refuses anyone else.
 //
-// The queue is this section's narrated articles in reading order (src/data/audio.json, written
-// by audio/render.py). Press play on an article and it starts there; on a topic page, at the
-// topic's first unread article. When one ends it's marked read in the logbook and the next unread
-// one starts, in the same <audio> element, so a locked phone keeps going. The lock screen and a
+// The player is on narrated articles only, never on topic overviews (Brad, 2026-12-23: playing a
+// whole topic from its overview was confusing). It plays this article; the queue behind it is the
+// section's narrated articles in reading order (src/data/audio.json, written by audio/render.py).
+// When one ends it's marked read in the logbook and the next narrated article in that order
+// starts, in the same <audio> element, so a locked phone keeps going. The lock screen and a
 // car's controls (Media Session) can play, pause, skip 15 s back or 30 s on, and change article.
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
@@ -34,20 +35,17 @@ const queue = s.topics.flatMap((t) => t.pages.filter((p) => narrated[p.url]).map
   src: `/api/audio${p.url.replace(/\/$/, '')}.mp3`, outdated: outdated(p.url),
 })));
 const here = `/${section}/${slug}/`;
-const topic = isTopic ? s.topics.find((t) => t.overview?.url === here) : null;
-const topicPaths = topic ? topic.pages.map((p) => p.url) : [];
-const show = isTopic ? queue.some((q) => topicPaths.includes(q.path)) : !!narrated[here];
-const mins = (n: number) => `${Math.round(n / 60)} min`;
-const minutes = isTopic ? mins(queue.filter((q) => topicPaths.includes(q.path)).reduce((a, q) => a + q.seconds, 0)) : show ? mins(narrated[here].seconds) : '';
+const show = !isTopic && !!narrated[here];
+const minutes = show ? `${Math.round(narrated[here].seconds / 60)} min` : '';
 ---
 {show && (
-  <section class="listen" hidden data-pagefind-ignore aria-label="Listen" data-here={here} data-topic={JSON.stringify(topicPaths)} data-section={SECTIONS[section].name}>
+  <section class="listen" hidden data-pagefind-ignore aria-label="Listen" data-here={here} data-section={SECTIONS[section].name}>
     <button type="button" class="listen-play" aria-pressed="false">
       <span class="listen-icon" aria-hidden="true">▶</span>
-      <span class="listen-label">{isTopic ? 'Listen to this topic' : 'Listen'}</span>
+      <span class="listen-label">Listen</span>
     </button>
     <div class="listen-body">
-      <p class="listen-now">{isTopic ? `${minutes} read aloud, from the first article you haven't read` : `Read aloud, ${minutes}. Marked read when it ends, then the next article plays.`}</p>
+      <p class="listen-now">{`Read aloud, ${minutes}. Marked read when it ends, then the next article plays.`}</p>
       <div class="listen-bar" hidden>
         <button type="button" class="listen-back" aria-label="Back 15 seconds">−15</button>
         <input class="listen-seek" type="range" min="0" max="100" step="1" value="0" aria-label="Position" />
@@ -69,28 +67,16 @@ const minutes = isTopic ? mins(queue.filter((q) => topicPaths.includes(q.path)).
     const queue = JSON.parse($('.listen-queue').textContent);
     const audio = $('.listen-audio');
     const here = box.dataset.here;
-    const topic = JSON.parse(box.dataset.topic || '[]');
     const speeds = [1, 1.15, 1.3, 1.5];
-    let read = new Set();
     let current = -1;
     let speed = 1;
     try { speed = +localStorage.getItem('ff-listen-speed') || 1; } catch (e) {}
     const clock = (t) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
 
     // shown only once the logbook has confirmed a sign-in
-    document.addEventListener('ff-logbook', (e) => { read = new Set(e.detail.read); box.hidden = false; });
+    document.addEventListener('ff-logbook', () => { box.hidden = false; });
 
-    const nextUnread = (from) => {
-      for (let i = from; i < queue.length; i++) if (!read.has(queue[i].path)) return i;
-      return -1;
-    };
-    const start = () => {
-      if (topic.length) {
-        const i = queue.findIndex((q) => topic.includes(q.path) && !read.has(q.path));
-        return i >= 0 ? i : queue.findIndex((q) => topic.includes(q.path));
-      }
-      return queue.findIndex((q) => q.path === here);
-    };
+    const start = () => queue.findIndex((q) => q.path === here);
     const meta = (q) => {
       if (!('mediaSession' in navigator)) return;
       navigator.mediaSession.metadata = new MediaMetadata({ title: q.title, artist: 'Flux & Filament', album: `${box.dataset.section}: ${q.topic}` });
@@ -112,11 +98,11 @@ const minutes = isTopic ? mins(queue.filter((q) => topicPaths.includes(q.path)).
     const markRead = async (q) => {
       try {
         const r = await fetch(`/api/progress?path=${encodeURIComponent(q.path)}`, { method: 'PUT', credentials: 'same-origin', redirect: 'manual' });
-        if (r.ok) { read.add(q.path); document.dispatchEvent(new CustomEvent('ff-mark', { detail: { path: q.path } })); }
+        if (r.ok) { document.dispatchEvent(new CustomEvent('ff-mark', { detail: { path: q.path } })); }
       } catch (e) {}
     };
-    const advance = () => {
-      const i = nextUnread(current + 1);
+    const advance = () => {   // the next narrated article in the section's reading order
+      const i = current + 1 < queue.length ? current + 1 : -1;
       if (i < 0) { $('.listen-now').textContent = 'That was the last narrated article in this section.'; playing(false); return; }
       load(i);
     };
