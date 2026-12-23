@@ -145,6 +145,7 @@ MODEL_TO_PART = [
     ("cnc", "reading_gcode_basics", "G0, G1 and absolute positioning: the lines a slicer writes"),
     ("printing", "how_fdm_printing_works", "the printer itself: a nozzle moved in X, Y and Z, laying a melted line"),
     ("printing", "slicing", "how a model becomes the layers and the G-code you can now read"),
+    ("printing", "orientation_and_supports", "which way up the part goes, deciding its strength and the supports the slicer adds"),
     ("printing", "first_print", "the start-up G-code and the first layer, where a print succeeds or fails"),
 ]
 

@@ -1281,6 +1281,13 @@
               "why": "how a model becomes the layers and the G-code you can now read"
             },
             {
+              "title": "Orientation and Supports",
+              "slug": "orientation_and_supports",
+              "url": "/printing/orientation_and_supports/",
+              "section": "printing",
+              "why": "which way up the part goes, deciding its strength and the supports the slicer adds"
+            },
+            {
               "title": "First Print and Calibration",
               "slug": "first_print",
               "url": "/printing/first_print/",
