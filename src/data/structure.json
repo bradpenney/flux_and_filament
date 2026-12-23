@@ -960,9 +960,14 @@
               "title": "Feeds and Speeds",
               "slug": "feeds_and_speeds",
               "url": "/cnc/feeds_and_speeds/"
+            },
+            {
+              "title": "Wood and Grain",
+              "slug": "wood_and_grain",
+              "url": "/cnc/wood_and_grain/"
             }
           ],
-          "lede": "A CNC router's G-code says where the bit goes; this topic is about what happens where it touches the stock. It follows one cut from the cutter to the chip, on a DeWalt DWP611 router: which bit to choose, and the spindle speed and feed rate that make that bit take a real chip instead of rubbing.",
+          "lede": "A CNC router's G-code says where the bit goes; this topic is about what happens where it touches the stock. It follows one cut from the cutter to the chip, on a DeWalt DWP611 router: which bit to choose, the spindle speed and feed rate that make that bit take a real chip instead of rubbing, and how the wood itself changes both.",
           "summary": "A CNC router's G-code says where the bit goes; this topic is about what happens where it touches the stock.",
           "stages": [
             {
@@ -970,6 +975,12 @@
               "slugs": [
                 "router_bits",
                 "feeds_and_speeds"
+              ]
+            },
+            {
+              "name": "The Material",
+              "slugs": [
+                "wood_and_grain"
               ]
             }
           ]

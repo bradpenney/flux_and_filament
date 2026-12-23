@@ -167,7 +167,7 @@ With the spindle speed stuck at its minimum, a one-flute bit is how a slower mac
 
 ## What's Next
 
-These numbers go into a CAM program's tool settings, alongside the paths the bit will follow. **[CAM Basics](/cnc/cam_basics/)** turns a model in FreeCAD into those paths, and into the G-code that carries the `F` and `S` you just worked out.
+The chart these numbers came from has a column for each material, and they don't agree. **[Wood and Grain](/cnc/wood_and_grain/)** looks at what changes between them: grain direction and tear-out, the hardness of each species, and the sheet goods that start with the thickest and thinnest chips.
 
 ## Further Reading
 

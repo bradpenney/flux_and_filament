@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 510" width="860" height="510" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>A bar chart of Janka hardness in pounds-force, from The Wood Database: balsa 67, eastern white pine 380, basswood 410, Douglas fir 620, black cherry 950, black walnut 1,010, red oak 1,220 and hard maple 1,450. Balsa and basswood are hardwoods yet softer than both softwoods shown; Douglas fir, a softwood, is harder than either.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="840" height="490" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="430.0" y="44.0" font-size="16" fill="#5a676e" text-anchor="middle" font-weight="bold">Janka hardness: the force to press an 11.28 mm steel ball halfway into the wood</text>
+<line x1="230.0" y1="74" x2="230.0" y2="400" stroke="#73848d" stroke-width="0.6" stroke-dasharray="3 4"/>
+<text x="230.0" y="420.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">0</text>
+<line x1="316.7" y1="74" x2="316.7" y2="400" stroke="#73848d" stroke-width="0.6" stroke-dasharray="3 4"/>
+<text x="316.7" y="420.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">250</text>
+<line x1="403.3" y1="74" x2="403.3" y2="400" stroke="#73848d" stroke-width="0.6" stroke-dasharray="3 4"/>
+<text x="403.3" y="420.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">500</text>
+<line x1="490.0" y1="74" x2="490.0" y2="400" stroke="#73848d" stroke-width="0.6" stroke-dasharray="3 4"/>
+<text x="490.0" y="420.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">750</text>
+<line x1="576.7" y1="74" x2="576.7" y2="400" stroke="#73848d" stroke-width="0.6" stroke-dasharray="3 4"/>
+<text x="576.7" y="420.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">1,000</text>
+<line x1="663.3" y1="74" x2="663.3" y2="400" stroke="#73848d" stroke-width="0.6" stroke-dasharray="3 4"/>
+<text x="663.3" y="420.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">1,250</text>
+<line x1="750.0" y1="74" x2="750.0" y2="400" stroke="#73848d" stroke-width="0.6" stroke-dasharray="3 4"/>
+<text x="750.0" y="420.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">1,500</text>
+<text x="490.0" y="442.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">pounds-force (lbf)</text>
+<rect x="230" y="86" width="23.2" height="26" fill="#c8925a" stroke="#825e3a"/>
+<text x="218.0" y="104.0" font-size="14" fill="#1a202c" text-anchor="end" font-weight="bold">Balsa</text>
+<text x="261.2" y="104.0" font-size="13" fill="#1a202c" text-anchor="start" font-weight="normal">67</text>
+<rect x="230" y="126" width="131.7" height="26" fill="#48bb78" stroke="#2e794e"/>
+<text x="218.0" y="144.0" font-size="14" fill="#1a202c" text-anchor="end" font-weight="bold">Eastern white pine</text>
+<text x="369.7" y="144.0" font-size="13" fill="#1a202c" text-anchor="start" font-weight="normal">380</text>
+<rect x="230" y="166" width="142.1" height="26" fill="#c8925a" stroke="#825e3a"/>
+<text x="218.0" y="184.0" font-size="14" fill="#1a202c" text-anchor="end" font-weight="bold">Basswood</text>
+<text x="380.1" y="184.0" font-size="13" fill="#1a202c" text-anchor="start" font-weight="normal">410</text>
+<rect x="230" y="206" width="214.9" height="26" fill="#48bb78" stroke="#2e794e"/>
+<text x="218.0" y="224.0" font-size="14" fill="#1a202c" text-anchor="end" font-weight="bold">Douglas fir</text>
+<text x="452.9" y="224.0" font-size="13" fill="#1a202c" text-anchor="start" font-weight="normal">620</text>
+<rect x="230" y="246" width="329.3" height="26" fill="#c8925a" stroke="#825e3a"/>
+<text x="218.0" y="264.0" font-size="14" fill="#1a202c" text-anchor="end" font-weight="bold">Black cherry</text>
+<text x="567.3" y="264.0" font-size="13" fill="#1a202c" text-anchor="start" font-weight="normal">950</text>
+<rect x="230" y="286" width="350.1" height="26" fill="#c8925a" stroke="#825e3a"/>
+<text x="218.0" y="304.0" font-size="14" fill="#1a202c" text-anchor="end" font-weight="bold">Black walnut</text>
+<text x="588.1" y="304.0" font-size="13" fill="#1a202c" text-anchor="start" font-weight="normal">1,010</text>
+<rect x="230" y="326" width="422.9" height="26" fill="#c8925a" stroke="#825e3a"/>
+<text x="218.0" y="344.0" font-size="14" fill="#1a202c" text-anchor="end" font-weight="bold">Red oak</text>
+<text x="660.9" y="344.0" font-size="13" fill="#1a202c" text-anchor="start" font-weight="normal">1,220</text>
+<rect x="230" y="366" width="502.7" height="26" fill="#c8925a" stroke="#825e3a"/>
+<text x="218.0" y="384.0" font-size="14" fill="#1a202c" text-anchor="end" font-weight="bold">Hard maple</text>
+<text x="740.7" y="384.0" font-size="13" fill="#1a202c" text-anchor="start" font-weight="normal">1,450</text>
+<rect x="230" y="466" width="16" height="14" fill="#c8925a" stroke="#825e3a"/>
+<text x="254.0" y="478.0" font-size="13" fill="#1a202c" text-anchor="start" font-weight="normal">hardwood (a flowering tree)</text>
+<rect x="490" y="466" width="16" height="14" fill="#48bb78" stroke="#2e794e"/>
+<text x="514.0" y="478.0" font-size="13" fill="#1a202c" text-anchor="start" font-weight="normal">softwood (a conifer)</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" width="860" height="380" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Freud's recommended starting chip loads for a quarter-inch solid carbide bit, cutting as deep as its diameter: MDF and particle board 0.013 to 0.017 inch per tooth, softwood 0.010 to 0.012, hardwood 0.008 to 0.011, and plywood the lowest, 0.006 to 0.009.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="840" height="360" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="430.0" y="44.0" font-size="16" fill="#5a676e" text-anchor="middle" font-weight="bold">One 1/4-inch solid carbide bit, four materials: Freud's starting chip loads</text>
+<line x1="250.0" y1="78" x2="250.0" y2="284" stroke="#73848d" stroke-width="0.6" stroke-dasharray="3 4"/>
+<text x="250.0" y="304.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">0.004</text>
+<line x1="321.4" y1="78" x2="321.4" y2="284" stroke="#73848d" stroke-width="0.6" stroke-dasharray="3 4"/>
+<text x="321.4" y="304.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">0.006</text>
+<line x1="392.9" y1="78" x2="392.9" y2="284" stroke="#73848d" stroke-width="0.6" stroke-dasharray="3 4"/>
+<text x="392.9" y="304.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">0.008</text>
+<line x1="464.3" y1="78" x2="464.3" y2="284" stroke="#73848d" stroke-width="0.6" stroke-dasharray="3 4"/>
+<text x="464.3" y="304.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">0.010</text>
+<line x1="535.7" y1="78" x2="535.7" y2="284" stroke="#73848d" stroke-width="0.6" stroke-dasharray="3 4"/>
+<text x="535.7" y="304.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">0.012</text>
+<line x1="607.1" y1="78" x2="607.1" y2="284" stroke="#73848d" stroke-width="0.6" stroke-dasharray="3 4"/>
+<text x="607.1" y="304.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">0.014</text>
+<line x1="678.6" y1="78" x2="678.6" y2="284" stroke="#73848d" stroke-width="0.6" stroke-dasharray="3 4"/>
+<text x="678.6" y="304.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">0.016</text>
+<line x1="750.0" y1="78" x2="750.0" y2="284" stroke="#73848d" stroke-width="0.6" stroke-dasharray="3 4"/>
+<text x="750.0" y="304.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">0.018</text>
+<text x="500.0" y="326.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">inch per tooth (chip load)</text>
+<rect x="571.4" y="94" width="142.9" height="28" rx="3" fill="#f6a723" stroke="#9f6607"/>
+<text x="238.0" y="113.0" font-size="14" fill="#1a202c" text-anchor="end" font-weight="bold">MDF / particle board</text>
+<text x="722.3" y="113.0" font-size="13" fill="#1a202c" text-anchor="start" font-weight="normal">0.013 to 0.017</text>
+<rect x="464.3" y="144" width="71.4" height="28" rx="3" fill="#5ac185" stroke="#2e794e"/>
+<text x="238.0" y="163.0" font-size="14" fill="#1a202c" text-anchor="end" font-weight="bold">Softwood</text>
+<text x="543.7" y="163.0" font-size="13" fill="#1a202c" text-anchor="start" font-weight="normal">0.010 to 0.012</text>
+<rect x="392.9" y="194" width="107.1" height="28" rx="3" fill="#cd9c6a" stroke="#825e3a"/>
+<text x="238.0" y="213.0" font-size="14" fill="#1a202c" text-anchor="end" font-weight="bold">Hardwood</text>
+<text x="508.0" y="213.0" font-size="13" fill="#1a202c" text-anchor="start" font-weight="normal">0.008 to 0.011</text>
+<rect x="321.4" y="244" width="107.1" height="28" rx="3" fill="#4d839b" stroke="#254c5d"/>
+<text x="238.0" y="263.0" font-size="14" fill="#1a202c" text-anchor="end" font-weight="bold">Plywood</text>
+<text x="436.6" y="263.0" font-size="13" fill="#1a202c" text-anchor="start" font-weight="normal">0.006 to 0.009</text>
+</svg>
