@@ -34,41 +34,55 @@ const fix = s.topics.map((t) => ({ href: entry(t).url, pages: t.pages.map((p) =>
     </header>
 
     <figure class="map-wrap" set:html={chart} />
-    <p class="fix-note" hidden>Position fix: an island fills in as you read its articles, and the ring marks the topic you read last. It's kept in this browser only. <button type="button" class="fix-clear">Clear</button></p>
+    <p class="fix-note" hidden><span class="fix-text">Position fix: an island fills in as you read its articles, and the ring marks the topic you read last. It's kept in this browser only.</span> <button type="button" class="fix-clear">Clear</button></p>
     <script type="application/json" id="fix-data" set:html={JSON.stringify(fix)} />
     <script is:inline>
-      // Position fix: reading progress from localStorage (written by each article page); nothing leaves the browser
+      // Position fix: reading progress from localStorage (written by each article page); nothing leaves the browser.
+      // Signed in to the logbook (components/Logbook.astro), the islands fill from the logbook instead.
       (() => {
-        let read = [], last = null;
-        try { read = JSON.parse(localStorage.getItem('ff-read') || '[]'); last = localStorage.getItem('ff-last'); } catch (e) { return; }
-        const seen = new Set(read);
         const data = JSON.parse(document.getElementById('fix-data').textContent);
-        let any = false;
-        for (const t of data) {
-          const n = t.pages.filter((u) => seen.has(u)).length;
-          if (!n && !t.pages.includes(last)) continue;
-          any = true;
-          for (const a of document.querySelectorAll(`.section-chart a.isle[href="${t.href}"]`)) {
-            const shape = a.querySelector('.isle-shape');
-            if (shape && n) shape.setAttribute('fill-opacity', n === t.pages.length ? '0.5' : '0.22');
-            for (const c of a.querySelectorAll('.isle-count')) c.textContent = `${n} of ${t.pages.length} read`;
-            a.setAttribute('aria-label', `${a.getAttribute('aria-label')}, ${n} of ${t.pages.length} articles read`);
-            if (t.pages.includes(last)) {
-              const buoy = a.querySelector('circle');
-              const ring = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
-              ring.setAttribute('cx', buoy.getAttribute('cx')); ring.setAttribute('cy', buoy.getAttribute('cy'));
-              ring.setAttribute('r', String(Number(buoy.getAttribute('r')) + 5));
-              ring.setAttribute('class', 'fix-ring');
-              buoy.after(ring);
-              a.setAttribute('aria-label', `${a.getAttribute('aria-label')}; your position, the topic you read last`);
+        const note = document.querySelector('.fix-note');
+        const paint = (seen, last) => {
+          let any = false;
+          for (const t of data) {
+            const n = t.pages.filter((u) => seen.has(u)).length;
+            for (const a of document.querySelectorAll(`.section-chart a.isle[href="${t.href}"]`)) {
+              a.dataset.label ??= a.getAttribute('aria-label');
+              a.setAttribute('aria-label', a.dataset.label);
+              const shape = a.querySelector('.isle-shape');
+              if (shape) { shape.dataset.opacity ??= shape.getAttribute('fill-opacity') ?? ''; shape.dataset.opacity ? shape.setAttribute('fill-opacity', shape.dataset.opacity) : shape.removeAttribute('fill-opacity'); }
+              for (const c of a.querySelectorAll('.isle-count')) { c.dataset.text ??= c.textContent; c.textContent = c.dataset.text; }
+              for (const r of a.querySelectorAll('.fix-ring')) r.remove();
+              if (!n && !t.pages.includes(last)) continue;
+              any = true;
+              if (shape && n) shape.setAttribute('fill-opacity', n === t.pages.length ? '0.5' : '0.22');
+              for (const c of a.querySelectorAll('.isle-count')) c.textContent = `${n} of ${t.pages.length} read`;
+              a.setAttribute('aria-label', `${a.dataset.label}, ${n} of ${t.pages.length} articles read`);
+              if (t.pages.includes(last)) {
+                const buoy = a.querySelector('circle');
+                const ring = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+                ring.setAttribute('cx', buoy.getAttribute('cx')); ring.setAttribute('cy', buoy.getAttribute('cy'));
+                ring.setAttribute('r', String(Number(buoy.getAttribute('r')) + 5));
+                ring.setAttribute('class', 'fix-ring');
+                buoy.after(ring);
+                a.setAttribute('aria-label', `${a.getAttribute('aria-label')}; your position, the topic you read last`);
+              }
             }
           }
-        }
-        const note = document.querySelector('.fix-note');
-        if (any) note.hidden = false;
+          return any;
+        };
+        let read = [], last = null;
+        try { read = JSON.parse(localStorage.getItem('ff-read') || '[]'); last = localStorage.getItem('ff-last'); } catch (e) {}
+        if (paint(new Set(read), last)) note.hidden = false;
         note.querySelector('.fix-clear').addEventListener('click', () => {
           try { localStorage.removeItem('ff-read'); localStorage.removeItem('ff-last'); } catch (e) {}
           location.reload();
+        });
+        document.addEventListener('ff-logbook', (e) => {
+          paint(new Set(e.detail.read), last);
+          note.querySelector('.fix-text').textContent = 'Reading log: an island fills in as you mark its articles read, and the ring marks the topic you opened last. The log follows your sign-in.';
+          note.querySelector('.fix-clear').hidden = true;
+          note.hidden = false;
         });
       })();
     </script>

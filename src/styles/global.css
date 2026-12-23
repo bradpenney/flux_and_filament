@@ -15,6 +15,7 @@
   --buoy-red: #b8322a;
   --buoy-red-text: #ad2f27; /* the same red, darkened to 4.6:1 on the danger callout's tint */
   --buoy-green: #2c7a4b;
+  --read-green: #256b41;  /* the buoy green darkened to 4.9:1 on the page, for the logbook's text */
   --section: var(--magenta);
   --brown: #9a7446;      /* height contours */
   --tint1: #e1d19c; --tint2: #d8c48a; --tint3: #cfb679; --tint4: #c4a768;  /* land above 20, 40, 60, 80 m */
@@ -548,13 +549,26 @@ details.callout-question details.callout { margin: 0.8rem 0 0; background: var(-
 .fix-clear { font: inherit; color: var(--ink); background: none; border: 1px solid var(--rule); border-radius: 3px; padding: 0.05rem 0.5rem; margin-left: 0.4rem; cursor: pointer; }
 .fix-clear:hover { border-color: var(--ink); }
 
+/* ---------- logbook (components/Logbook.astro): only seen once signed in ---------- */
+
+.logbook-mark { margin: 2.5rem 0 0; padding: 1rem 0 0; border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; font-family: var(--sans); }
+.logbook-mark[hidden] { display: none; }
+.logbook-mark button { font: inherit; font-weight: 500; color: var(--paper); background: var(--ink); border: 1px solid var(--ink); border-radius: 2px; padding: 0.45rem 1rem; cursor: pointer; }
+.logbook-mark button:hover { background: var(--magenta); border-color: var(--magenta); }
+.logbook-mark button[aria-pressed='true'] { color: var(--read-green); background: transparent; border-color: var(--read-green); }
+.logbook-mark button:focus-visible { outline: 2px solid var(--magenta); outline-offset: 2px; }
+.logbook-mark button:disabled { opacity: 0.6; cursor: progress; }
+.logbook-when { margin: 0; font-size: var(--s-1); color: var(--ink-soft); }
+.read-tick { color: var(--read-green); font-weight: 700; margin-left: 0.35em; }
+.prose .cards li.is-read::before { content: '✓'; background: var(--section); color: var(--on-mark); }
+
 /* ---------- print view: the article alone, on white, solutions open (Base.astro opens them) ---------- */
 .print-only { display: none; }
 @media print {
   @page { margin: 16mm 15mm; }
   :root { --paper: #ffffff; }
   html, body { background: #fff; font-size: 10.5pt; }
-  .skip, .graduation, .site-header nav, .article-nav, .nav-fold, .contents, .pager, .voyage-pager, .fix-note,
+  .skip, .graduation, .site-header nav, .article-nav, .nav-fold, .contents, .pager, .voyage-pager, .fix-note, .logbook-mark,
   .calc, .deck-add, .expressive-code .copy, .section-ways, .site-footer > p:not(.print-only):not(.credits) { display: none !important; }
   .print-only { display: block; }
   body:not(:has(.chart)) .credits { display: none; }   /* the credit is for chart data */

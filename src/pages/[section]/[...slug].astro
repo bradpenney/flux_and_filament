@@ -71,6 +71,13 @@ const viaTopic = !isTopic && onVoyages(key, slug).length === 0;
         <Content />
       </div>
 
+      {!isTopic && (
+        <div class="logbook-mark" hidden data-pagefind-ignore>
+          <button type="button" aria-pressed="false">Mark as read</button>
+          <p class="logbook-when"></p>
+        </div>
+      )}
+
       {users.length > 0 && (
         <aside class="used-by" aria-labelledby="used-by-title" data-pagefind-ignore>
           <h2 id="used-by-title">Used in other sections</h2>

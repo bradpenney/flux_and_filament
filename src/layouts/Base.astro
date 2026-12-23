@@ -8,7 +8,8 @@ import '@fontsource/ibm-plex-sans/600.css';
 import 'katex/dist/katex.min.css';
 import '../styles/global.css';
 import { SECTIONS } from '../data/sections';
-import mark from '../assets/mark.svg?raw';   // tools/logo.py: the compass rose with a nozzle at north
+import mark from '../assets/mark.svg?raw';
+import Logbook from '../components/Logbook.astro';   // tools/logo.py: the compass rose with a nozzle at north
 
 interface Props { title: string; description: string; section?: keyof typeof SECTIONS }
 const { title, description, section } = Astro.props;
@@ -66,6 +67,7 @@ const canonical = new URL(here, Astro.site).href;
       <p class="print-only">Printed from {canonical.replace('https://', '')}</p>
       <p>Flux &amp; Filament is written in Canadian English by Brad Penney, an Atlantic-based maker. His professional writing lives at <a href="https://bradpenney.io/">bradpenney.io</a>.</p>
       <p><a href="/notices/">Notices to Mariners</a>: every article, newest first. <a href="/chart-table/">The Chart Table</a>: every calculator, on one page.</p>
+      <Logbook />
       <p class="credits">Chart data: coastline © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>; heights contain information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>.</p>
     </footer>
     <script is:inline>

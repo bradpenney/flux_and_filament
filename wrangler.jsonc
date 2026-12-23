@@ -2,12 +2,26 @@
 // Cloudflare's Git integration runs `npm run build` and deploys dist/.
 // fluxandfilament.io is the canonical domain (astro.config.mjs `site`);
 // fluxandfilament.com and www. 301 to it with zone redirect rules.
+//
+// The logbook (worker/README.md): worker/index.js runs first for /api/* only, behind the
+// Cloudflare Access application "flux logbook" (fluxandfilament.io/api); every other path is
+// served straight from dist/. None of the values below is a secret.
 {
   "name": "flux-and-filament",
   "compatibility_date": "2026-12-22",
+  "main": "worker/index.js",
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
     "not_found_handling": "404-page",
-    "html_handling": "force-trailing-slash"
+    "html_handling": "force-trailing-slash",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "flux-logbook", "database_id": "622b7430-ba7b-4d58-860b-78853df9f674" }
+  ],
+  "vars": {
+    "ACCESS_TEAM": "bradpenney.cloudflareaccess.com",
+    "ACCESS_AUD": "212b4b7356734249a18e0b4322d1207e27f5b7e1b688b163271d2c25f2d71a7d"
   }
 }

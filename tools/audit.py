@@ -109,10 +109,15 @@ def pages() -> list[Path]:
     return sorted(p for p in DIST.rglob("*.html") if "_m" not in p.relative_to(DIST).parts and "pagefind" not in p.parts)
 
 
+DYNAMIC = ("/api/", "/cdn-cgi/")   # the logbook's paths: see components/Logbook.astro
+
+
 def target(page: Path, ref: str) -> tuple[Path | None, str]:
     """The file a reference resolves to in dist/, and its fragment; None for external ones."""
     u = urlsplit(ref)
     if u.scheme or u.netloc or ref.startswith(("mailto:", "data:", "javascript:")):
+        return None, ""
+    if u.path.startswith(DYNAMIC):   # answered by worker/index.js or Cloudflare Access, not a file in dist/
         return None, ""
     path = unquote(u.path)
     if not path:

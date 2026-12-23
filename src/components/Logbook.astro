@@ -1,0 +1,83 @@
+---
+// The logbook's browser half: an optional sign-in that keeps a record of the articles
+// you've marked read, the same on every device (worker/index.js is the other half).
+// Signed out, the site is exactly as it was. Signed in: a "Mark as read" button at the
+// end of each article, a tick beside each read page in the section contents and on a
+// topic's cards, and the section chart filled from the logbook instead of this browser.
+// The API is only asked once "Sign in" has been used in this browser (ff-logbook), so
+// other readers' pages make no request.
+---
+<p class="logbook-foot" data-pagefind-ignore>
+  <span class="logbook-out"><a class="logbook-signin" href="/api/login?next=/">Sign in</a> to keep a reading log across devices. Every page reads the same without it.</span>
+  <span class="logbook-in" hidden>Reading log: signed in as <span class="logbook-who"></span>. <a href="/cdn-cgi/access/logout" class="logbook-signout">Sign out</a></span>
+</p>
+<script is:inline>
+  (() => {
+    const foot = document.querySelector('.logbook-foot');
+    const signin = foot.querySelector('.logbook-signin');
+    signin.href = `/api/login?next=${encodeURIComponent(location.pathname)}`;
+    signin.addEventListener('click', () => { try { localStorage.setItem('ff-logbook', '1'); } catch (e) {} });
+    foot.querySelector('.logbook-signout').addEventListener('click', () => { try { localStorage.removeItem('ff-logbook'); } catch (e) {} });
+    let wanted = false;
+    try { wanted = localStorage.getItem('ff-logbook') === '1'; } catch (e) {}
+    if (!wanted) return;
+
+    const dateText = (iso) => new Date(iso).toLocaleDateString('en-CA', { year: 'numeric', month: 'long', day: 'numeric' });
+    let read = {};
+
+    const tick = (el) => {
+      if (el.querySelector('.read-tick')) return;
+      el.insertAdjacentHTML('beforeend', '<span class="read-tick" aria-hidden="true">✓</span><span class="visually-hidden">, read</span>');
+    };
+    const untick = (el) => { for (const s of el.querySelectorAll('.read-tick, .read-tick + .visually-hidden')) s.remove(); };
+    const paint = () => {
+      for (const a of document.querySelectorAll('.section-nav a[href]')) (a.getAttribute('href') in read ? tick : untick)(a);
+      for (const li of document.querySelectorAll('.prose .cards li')) {
+        const a = li.querySelector('a[href^="/"]');
+        const on = !!a && a.getAttribute('href') in read;
+        li.classList.toggle('is-read', on);
+        if (on && !a.querySelector('.visually-hidden')) a.insertAdjacentHTML('beforeend', '<span class="visually-hidden">, read</span>');
+        if (!on) a?.querySelector('.visually-hidden')?.remove();
+      }
+      const mark = document.querySelector('.logbook-mark');
+      if (mark) {
+        const at = read[location.pathname];
+        const button = mark.querySelector('button');
+        button.setAttribute('aria-pressed', at ? 'true' : 'false');
+        button.textContent = at ? 'Read ✓' : 'Mark as read';
+        mark.querySelector('.logbook-when').textContent = at ? `Logged ${dateText(at)}. Press again to take it off the log.` : 'Adds this article to your reading log.';
+        mark.hidden = false;
+      }
+      document.dispatchEvent(new CustomEvent('ff-logbook', { detail: { read: Object.keys(read) } }));
+    };
+
+    fetch('/api/progress', { redirect: 'manual', credentials: 'same-origin', headers: { accept: 'application/json' } })
+      .then((r) => (r.ok && r.headers.get('content-type')?.includes('json') ? r.json() : Promise.reject(r)))
+      .then((body) => {
+        read = body.read || {};
+        foot.querySelector('.logbook-out').hidden = true;
+        foot.querySelector('.logbook-in').hidden = false;
+        foot.querySelector('.logbook-who').textContent = body.email;
+        window.ffLogbook = Object.keys(read);
+        paint();
+        const button = document.querySelector('.logbook-mark button');
+        button?.addEventListener('click', async () => {
+          const on = !(location.pathname in read);
+          button.disabled = true;
+          try {
+            const r = await fetch(`/api/progress?path=${encodeURIComponent(location.pathname)}`, { method: on ? 'PUT' : 'DELETE', credentials: 'same-origin', redirect: 'manual' });
+            if (!r.ok) throw r;
+            if (on) read[location.pathname] = new Date().toISOString(); else delete read[location.pathname];
+            window.ffLogbook = Object.keys(read);
+            paint();
+          } catch (e) {
+            document.querySelector('.logbook-mark .logbook-when').textContent = "Couldn't reach the log. Sign in again from the foot of the page, then try once more.";
+          } finally { button.disabled = false; }
+        });
+      })
+      .catch(() => {
+        // signed out, or the session ran out: Access answers with a redirect to its sign-in page
+        signin.textContent = 'Sign in again';
+      });
+  })();
+</script>
