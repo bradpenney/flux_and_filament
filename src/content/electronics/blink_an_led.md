@@ -5,6 +5,11 @@ description: "Wire a single-LED circuit on a breadboard and flash the Blink sket
 heading: "Blink an LED"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/blink_an_led.apkg
+  cards: 11
+  blurb: "Proving the toolchain on the built-in LED, then wiring and blinking your own on pin 3: the circuit, delay(), uploading with arduino-cli, and what each failure looks like."
+  detail: "10 concept cards and 1 practice problem. They join your *Flux & Filament* deck under *Electronics*, in *Microcontrollers*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/blink_an_led.md by tools/convert.py. -->
@@ -182,6 +187,8 @@ Yes. Pin 13 is an ordinary output pin that *also* happens to be wired to the on-
 - **Upload**
   `arduino-cli compile --upload -p PORT --fqbn arduino:avr:uno .` from inside the sketch folder flashes it to the board.
 :::
+
+::flashcards
 
 ## What's Next
 

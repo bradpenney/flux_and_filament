@@ -5,6 +5,11 @@ description: "A digital pin is either on or off — nothing in between. Learn ho
 heading: "Digital Pins"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/digital_io.apkg
+  cards: 11
+  blurb: "HIGH and LOW, the input thresholds, OUTPUT and INPUT with pinMode(), digitalWrite() and digitalRead(), why an LED needs a resistor, floating inputs, and a pin's limits."
+  detail: "10 concept cards and 1 practice problem. They join your *Flux & Filament* deck under *Electronics*, in *Microcontrollers*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/digital_io.md by tools/convert.py. -->
@@ -203,6 +208,8 @@ For each of these, would you set the pin to INPUT or OUTPUT?
 - **Inputs Need a Reference**
   A bare input pin floats on noise. A **pull-down** (or **pull-up**) resistor gives it a definite resting state, so `digitalRead(pin)` returns a reliable HIGH or LOW.
 :::
+
+::flashcards
 
 ## What's Next
 

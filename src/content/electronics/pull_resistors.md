@@ -5,6 +5,11 @@ description: "An unconnected input pin floats and reads noise. How pull-up and p
 heading: "Pull-up and Pull-down Resistors"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/pull_resistors.apkg
+  cards: 10
+  blurb: "Why a bare input floats, pull-down and pull-up resistors and their logic, INPUT_PULLUP, choosing 10 kΩ, and debouncing a button's contacts."
+  detail: "9 concept cards and 1 practice problem. They join your *Flux & Filament* deck under *Electronics*, in *Microcontrollers*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/pull_resistors.md by tools/convert.py. -->
@@ -167,6 +172,8 @@ On a different board you read a button with `pinMode(2, INPUT_PULLUP)` and no ex
 - **The Value**
   **10 kΩ** is the everyday default: small enough current to ignore (≈ 0.5 mA), firm enough to beat the noise. Too small wastes power; too large floats again.
 :::
+
+::flashcards
 
 ## What's Next
 

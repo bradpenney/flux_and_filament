@@ -5,6 +5,11 @@ description: "An Arduino is a tiny dedicated computer on a board. Learn what's a
 heading: "What Is an Arduino?"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/what_is_an_arduino.apkg
+  cards: 11
+  blurb: "The Arduino Uno board and its parts, what a microcontroller is, sketches in C++, and the punctuation and pattern of setup() and loop()."
+  detail: "11 concept cards. They join your *Flux & Filament* deck under *Electronics*, in *Microcontrollers*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/what_is_an_arduino.md by tools/convert.py. -->
@@ -170,6 +175,8 @@ No. `void` means "hands nothing back." A function whose entire purpose is to ret
 - **The Skeleton**
   Every sketch has `void setup() { }` and `void loop() { }`. `setup` runs once; `loop` runs forever after it. Functions, parentheses, braces, and semicolons are the punctuation everything else builds on.
 :::
+
+::flashcards
 
 ## What's Next
 

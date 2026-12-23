@@ -15,7 +15,7 @@ No prior experience with Anki is needed. You'll need the free [Anki](https://app
 
 Reading an article once leaves very little behind a month later. Spaced repetition fixes that by showing each card again just before you'd forget it, at gaps that grow from days to months. Anki is the free app that does the scheduling.
 
-Articles get a small deck of their own, usually 10 to 15 cards, just after the Quick Recap. The Circuit Foundations, Reading Circuits, and Components articles have them so far, from [Conductors, Insulators, and Semiconductors](/electronics/conductors_and_insulators/) to [Package Types](/electronics/package_types/). You add an article's cards when you finish reading it, and they join every card you've already added. Over months the collection grows into one deck, built in the order you learned it.
+Articles get a small deck of their own, usually 10 to 15 cards, just after the Quick Recap. The articles from Circuit Foundations through Microcontrollers have them so far, from [Conductors, Insulators, and Semiconductors](/electronics/conductors_and_insulators/) to [Building a Threshold Ladder](/electronics/threshold_output/). You add an article's cards when you finish reading it, and they join every card you've already added. Over months the collection grows into one deck, built in the order you learned it.
 
 ## Two Kinds of Card
 

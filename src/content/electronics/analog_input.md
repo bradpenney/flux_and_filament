@@ -5,6 +5,11 @@ description: "Digital pins only know HIGH and LOW. Wire an MCP9700A temperature 
 heading: "Reading an Analog Sensor"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/analog_input.apkg
+  cards: 11
+  blurb: "Analog pins and the Uno's 10-bit ADC, analogRead() and its 1,024 steps, converting a raw reading to volts and then to °C for the MCP9700A, resolution, and why the 5 V rail matters."
+  detail: "9 concept cards and 2 practice problems. They join your *Flux & Filament* deck under *Electronics*, in *Microcontrollers*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/analog_input.md by tools/convert.py. -->
@@ -152,6 +157,8 @@ The ADC has 1,024 discrete steps, and there's no such thing as "step 147.3." The
 - **Resolution Has a Floor**
   One ADC step ≈ 4.9 mV ≈ half a degree on this sensor. Finer changes than that simply aren't visible to this setup.
 :::
+
+::flashcards
 
 ## What's Next
 

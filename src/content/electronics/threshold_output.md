@@ -5,6 +5,11 @@ description: "Turn one sensor reading into staged, at-a-glance output. Wire thre
 heading: "Building a Threshold Ladder"
 level: Intermediate
 section: electronics
+deck:
+  file: /downloads/electronics/threshold_output.apkg
+  cards: 9
+  blurb: "Turning one temperature into staged LED output: a measured baseline, an else-if ladder whose order matters, a for loop over the pins, hysteresis, and a baseline the sketch measures itself."
+  detail: "8 concept cards and 1 practice problem. They join your *Flux & Filament* deck under *Electronics*, in *Microcontrollers*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/threshold_output.md by tools/convert.py. -->
@@ -188,6 +193,8 @@ The catch: the sketch now assumes everything is normal at the moment it powers u
 - **One Signal, Staged Output**
   A single continuous reading becomes discrete, at-a-glance severity, like a battery icon or a game's health bar.
 :::
+
+::flashcards
 
 ## What's Next
 
