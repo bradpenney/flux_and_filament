@@ -95,7 +95,7 @@ The energy of one photon is $$E = hc / \lambda$$, where h is Planck's constant, 
 | Green | 568 nm | 2.18 eV | 2.2 V typical, 2.5 V maximum |
 | Blue | 465 nm | 2.67 eV | 3.3 V typical, 4.0 V maximum |
 
-Red and green sit close to their photon energy. Blue needs well over, because the gallium nitride it's made from loses more along the way. White LEDs are blue LEDs coated with a phosphor that turns some of the blue into yellow, so they share the blue's forward voltage.
+Red and green sit close to their photon energy. Blue needs well over, because the gallium nitride it's made from loses more along the way. White LEDs are blue LEDs coated with a phosphor that turns some of the blue into yellow, so they share the blue's forward voltage. Past blue, violet photons carry more energy still: the 405 nm LED in a resin printer delivers 3.06 eV a photon, the colour its liquid resin is made to harden under ([How Resin Printing Works](/printing/how_resin_printing_works/)).
 
 ### The Puzzle, Solved
 

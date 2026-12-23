@@ -91,7 +91,7 @@ The International Telecommunication Union (ITU) divides the spectrum into bands 
 
 The 30 MHz line between HF and VHF is the same one that divides Basic from Basic with Honours privileges: a Basic pass opens the bands above it, and Honours, a mark of 80% or more, adds those below ([Getting Your Certificate](/radio/getting_your_certificate/)). The amateur bands below it are mostly HF; 160 m, at 1.8 to 2.0 MHz, is technically MF. A signal on 7,125 kHz, which is 7.125 MHz, is in the HF range.
 
-Below the radio spectrum are **audio frequencies**, roughly 20 Hz to 20 kHz: the range the human ear can hear as sound. Your voice into a microphone is an audio-frequency signal. It's not a radio wave until a transmitter puts it onto a radio-frequency signal.
+Below the radio spectrum are **audio frequencies**, roughly 20 Hz to 20 kHz: the range the human ear can hear as sound. Your voice into a microphone is an audio-frequency signal. It's not a radio wave until a transmitter puts it onto a radio-frequency signal. Far above the radio spectrum is light: the violet 405 nm light that hardens a resin printer's resin is about 740 terahertz, roughly 2,500 times the top of EHF ([How Resin Printing Works](/printing/how_resin_printing_works/)).
 
 ## Two Words for Comparing Waves
 
