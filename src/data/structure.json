@@ -752,6 +752,27 @@
               ]
             }
           ]
+        },
+        {
+          "name": "Digital Modes & SDR",
+          "overview": null,
+          "pages": [
+            {
+              "title": "Digital Modes",
+              "slug": "digital_modes",
+              "url": "/radio/digital_modes/"
+            }
+          ],
+          "lede": "",
+          "summary": "How data goes on the air: digital as agreed values, sound-card modes through an SSB radio, why FT8 is so narrow, and packet radio's digipeaters and ARQ.",
+          "stages": [
+            {
+              "name": "Digital Modes & SDR",
+              "slugs": [
+                "digital_modes"
+              ]
+            }
+          ]
         }
       ],
       "shelf": {

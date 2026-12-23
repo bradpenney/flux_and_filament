@@ -201,6 +201,10 @@
         [
           -64.3687,
           44.2558
+        ],
+        [
+          -64.3878,
+          44.252
         ]
       ],
       "start": {
@@ -372,6 +376,15 @@
             {
               "slug": "curing_interference",
               "title": "Curing Interference"
+            }
+          ]
+        },
+        {
+          "name": "Digital Modes & SDR",
+          "pages": [
+            {
+              "slug": "digital_modes",
+              "title": "Digital Modes"
             }
           ]
         },

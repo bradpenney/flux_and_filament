@@ -252,6 +252,8 @@ The cord between the entry point and the phone is itself an antenna. A filter at
 
 That completes the interference half of Station & Safety and all of exam section B-008. The [Station & Safety overview](/radio/station_and_safety/) shows the whole topic in reading order, including the two station articles that come before this pair.
 
+Past the exam's station topics, [Digital Modes](/radio/digital_modes/) puts data on the air with the same SSB transmitter, where clean audio matters just as much as it does on voice.
+
 ## Further Reading
 
 **Regulations**

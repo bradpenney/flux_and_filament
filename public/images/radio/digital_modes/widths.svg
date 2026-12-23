@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Four modes drawn to scale on one audio axis from 0 to 3,000 hertz. One SSB voice signal fills 2 to 3 kilohertz. In the same space, an RTTY signal is two tones 170 hertz apart needing about 250 hertz of receiver, with the next RTTY signal 250 to 500 hertz away. PSK31 signals sit under 100 hertz apart, at least twenty in one voice channel. FT8 signals are 50 hertz wide each, and 39 fit here at once.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="880" height="500" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">The width of one voice signal, four ways</text>
+<text x="116.0" y="118.0" font-size="14" fill="#5a676e" text-anchor="end" font-weight="bold">SSB voice</text>
+<line x1="130" y1="136" x2="850" y2="136" stroke="#73848d" stroke-width="1"/>
+<text x="116.0" y="214.0" font-size="14" fill="#5a676e" text-anchor="end" font-weight="bold">RTTY</text>
+<line x1="130" y1="232" x2="850" y2="232" stroke="#73848d" stroke-width="1"/>
+<text x="116.0" y="310.0" font-size="14" fill="#5a676e" text-anchor="end" font-weight="bold">PSK31</text>
+<line x1="130" y1="328" x2="850" y2="328" stroke="#73848d" stroke-width="1"/>
+<text x="116.0" y="406.0" font-size="14" fill="#5a676e" text-anchor="end" font-weight="bold">FT8</text>
+<line x1="130" y1="424" x2="850" y2="424" stroke="#73848d" stroke-width="1"/>
+<path d="M 202.0,136 L 238.0,96 L 742.0,96 L 778.0,136 Z" fill="#f59e0b" fill-opacity="0.55" stroke="#935e06"/>
+<text x="490.0" y="122.0" font-size="13" fill="#553703" text-anchor="middle" font-weight="bold">one SSB voice signal: 2 to 3 kHz</text>
+<rect x="316.0" y="196" width="60.0" height="36" rx="2" fill="#4299e1" fill-opacity="0.25" stroke="#2a6392" stroke-width="1"/>
+<line x1="325.6" y1="192" x2="325.6" y2="232" stroke="#2e6b9d" stroke-width="3"/>
+<line x1="366.4" y1="192" x2="366.4" y2="232" stroke="#2e6b9d" stroke-width="3"/>
+<rect x="412.0" y="196" width="60.0" height="36" rx="2" fill="#4299e1" fill-opacity="0.25" stroke="#2a6392" stroke-width="1"/>
+<line x1="421.6" y1="192" x2="421.6" y2="232" stroke="#2e6b9d" stroke-width="3"/>
+<line x1="462.4" y1="192" x2="462.4" y2="232" stroke="#2e6b9d" stroke-width="3"/>
+<text x="490.0" y="210.0" font-size="13" fill="#5a676e" text-anchor="start" font-weight="normal">two tones 170 Hz apart, about 250 Hz of receiver;</text>
+<text x="490.0" y="227.0" font-size="13" fill="#5a676e" text-anchor="start" font-weight="normal">the next RTTY signal 250 to 500 Hz away</text>
+<rect x="246.2" y="294" width="7.7" height="34" rx="2" fill="#48bb78" fill-opacity="0.8" stroke="#2e794e" stroke-width="1"/>
+<rect x="269.0" y="294" width="7.7" height="34" rx="2" fill="#48bb78" fill-opacity="0.8" stroke="#2e794e" stroke-width="1"/>
+<rect x="291.8" y="294" width="7.7" height="34" rx="2" fill="#48bb78" fill-opacity="0.8" stroke="#2e794e" stroke-width="1"/>
+<rect x="314.6" y="294" width="7.7" height="34" rx="2" fill="#48bb78" fill-opacity="0.8" stroke="#2e794e" stroke-width="1"/>
+<rect x="337.4" y="294" width="7.7" height="34" rx="2" fill="#48bb78" fill-opacity="0.8" stroke="#2e794e" stroke-width="1"/>
+<rect x="360.2" y="294" width="7.7" height="34" rx="2" fill="#48bb78" fill-opacity="0.8" stroke="#2e794e" stroke-width="1"/>
+<rect x="383.0" y="294" width="7.7" height="34" rx="2" fill="#48bb78" fill-opacity="0.8" stroke="#2e794e" stroke-width="1"/>
+<rect x="405.8" y="294" width="7.7" height="34" rx="2" fill="#48bb78" fill-opacity="0.8" stroke="#2e794e" stroke-width="1"/>
+<rect x="428.6" y="294" width="7.7" height="34" rx="2" fill="#48bb78" fill-opacity="0.8" stroke="#2e794e" stroke-width="1"/>
+<rect x="451.4" y="294" width="7.7" height="34" rx="2" fill="#48bb78" fill-opacity="0.8" stroke="#2e794e" stroke-width="1"/>
+<rect x="474.2" y="294" width="7.7" height="34" rx="2" fill="#48bb78" fill-opacity="0.8" stroke="#2e794e" stroke-width="1"/>
+<rect x="497.0" y="294" width="7.7" height="34" rx="2" fill="#48bb78" fill-opacity="0.8" stroke="#2e794e" stroke-width="1"/>
+<rect x="519.8" y="294" width="7.7" height="34" rx="2" fill="#48bb78" fill-opacity="0.8" stroke="#2e794e" stroke-width="1"/>
+<rect x="542.6" y="294" width="7.7" height="34" rx="2" fill="#48bb78" fill-opacity="0.8" stroke="#2e794e" stroke-width="1"/>
+<rect x="565.4" y="294" width="7.7" height="34" rx="2" fill="#48bb78" fill-opacity="0.8" stroke="#2e794e" stroke-width="1"/>
+<rect x="588.2" y="294" width="7.7" height="34" rx="2" fill="#48bb78" fill-opacity="0.8" stroke="#2e794e" stroke-width="1"/>
+<rect x="611.0" y="294" width="7.7" height="34" rx="2" fill="#48bb78" fill-opacity="0.8" stroke="#2e794e" stroke-width="1"/>
+<rect x="633.8" y="294" width="7.7" height="34" rx="2" fill="#48bb78" fill-opacity="0.8" stroke="#2e794e" stroke-width="1"/>
+<rect x="656.6" y="294" width="7.7" height="34" rx="2" fill="#48bb78" fill-opacity="0.8" stroke="#2e794e" stroke-width="1"/>
+<rect x="679.4" y="294" width="7.7" height="34" rx="2" fill="#48bb78" fill-opacity="0.8" stroke="#2e794e" stroke-width="1"/>
+<text x="466.0" y="286.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">under 100 Hz apart: at least twenty in one voice channel</text>
+<rect x="182.8" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="196.2" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="209.2" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="222.2" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="248.6" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="266.6" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="280.0" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="298.0" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="323.9" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="341.9" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="355.4" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="368.8" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="382.2" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="396.6" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="410.1" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="423.5" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="436.5" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="449.9" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="467.9" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="485.9" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="503.9" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="530.8" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="545.2" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="559.6" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="574.0" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="587.0" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="605.0" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="619.4" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="637.4" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="650.3" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="664.7" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="679.1" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="697.1" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="728.1" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="741.0" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="755.4" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="773.4" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="805.8" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<rect x="823.8" y="388" width="12.0" height="36" rx="2" fill="#fc8181" fill-opacity="0.75" stroke="#a35353" stroke-width="1"/>
+<text x="490.0" y="382.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">50 Hz each: 39 at once here</text>
+<line x1="130.0" y1="448" x2="130.0" y2="454" stroke="#73848d"/>
+<text x="130.0" y="470.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">0</text>
+<line x1="250.0" y1="448" x2="250.0" y2="454" stroke="#73848d"/>
+<text x="250.0" y="470.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">500</text>
+<line x1="370.0" y1="448" x2="370.0" y2="454" stroke="#73848d"/>
+<text x="370.0" y="470.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">1,000</text>
+<line x1="490.0" y1="448" x2="490.0" y2="454" stroke="#73848d"/>
+<text x="490.0" y="470.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">1,500</text>
+<line x1="610.0" y1="448" x2="610.0" y2="454" stroke="#73848d"/>
+<text x="610.0" y="470.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">2,000</text>
+<line x1="730.0" y1="448" x2="730.0" y2="454" stroke="#73848d"/>
+<text x="730.0" y="470.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">2,500</text>
+<line x1="850.0" y1="448" x2="850.0" y2="454" stroke="#73848d"/>
+<text x="850.0" y="470.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">3,000</text>
+<text x="450.0" y="492.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">audio from the sound card, Hz: on upper sideband, added to the dial frequency</text>
+</svg>

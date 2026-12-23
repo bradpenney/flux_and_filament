@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>A packet radio frame has fields for the destination B, the source A, the digipeater D to go through, the data, and a check. Station A can't reach B over a hill, so it sends the frame to the digipeater D on the hilltop, which repeats it to B. B's acknowledgement comes back through D. If A hears no acknowledgement before its timeout, it sends the same packet again: automatic repeat request, ARQ.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="880" height="450" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">A packet relayed by a digipeater, and the acknowledgement back</text>
+<rect x="230.0" y="66" width="70" height="30" fill="#fad391" stroke="#73848d"/>
+<text x="265.0" y="86.0" font-size="13" fill="#4a555a" text-anchor="middle" font-weight="bold">to B</text>
+<rect x="300.0" y="66" width="80" height="30" fill="#fad391" stroke="#73848d"/>
+<text x="340.0" y="86.0" font-size="13" fill="#4a555a" text-anchor="middle" font-weight="bold">from A</text>
+<rect x="380.0" y="66" width="70" height="30" fill="#fad391" stroke="#73848d"/>
+<text x="415.0" y="86.0" font-size="13" fill="#4a555a" text-anchor="middle" font-weight="bold">via D</text>
+<rect x="450.0" y="66" width="150" height="30" fill="#e2e8f0" stroke="#73848d"/>
+<text x="525.0" y="86.0" font-size="13" fill="#536066" text-anchor="middle" font-weight="bold">data</text>
+<rect x="600.0" y="66" width="70" height="30" fill="#e2e8f0" stroke="#73848d"/>
+<text x="635.0" y="86.0" font-size="13" fill="#536066" text-anchor="middle" font-weight="bold">check</text>
+<text x="450.0" y="116.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">every frame carries the call signs: who it's for, who sent it, which digipeater to use</text>
+<path d="M 250,380 Q 450,150 650,380 Z" fill="#a3b18a" stroke="#697359"/>
+<rect x="416" y="228" width="68" height="34" rx="5" fill="#c1bcb3" stroke="#2c333e"/>
+<line x1="470" y1="228" x2="470" y2="182" stroke="#a7a298" stroke-width="3"/>
+<text x="450.0" y="286.0" font-size="14" fill="#e6e6e6" text-anchor="middle" font-weight="bold"></text>
+<text x="434.0" y="196.0" font-size="14" fill="#2d3748" text-anchor="end" font-weight="bold">D: digipeater</text>
+<rect x="96" y="346" width="68" height="34" rx="5" fill="#c1bcb3" stroke="#2c333e"/>
+<line x1="150" y1="346" x2="150" y2="300" stroke="#a7a298" stroke-width="3"/>
+<text x="130.0" y="404.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="bold">A</text>
+<rect x="736" y="346" width="68" height="34" rx="5" fill="#c1bcb3" stroke="#2c333e"/>
+<line x1="790" y1="346" x2="790" y2="300" stroke="#a7a298" stroke-width="3"/>
+<text x="770.0" y="404.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="bold">B</text>
+<text x="450.0" y="350.0" font-size="13" fill="#414637" text-anchor="middle" font-weight="normal">the hill blocks A from B</text>
+<line x1="170.0" y1="318.0" x2="404.0" y2="222.0" stroke="#f59e0b" stroke-width="2.4" marker-end="url(#arrow)"/>
+<line x1="496.0" y1="222.0" x2="730.0" y2="318.0" stroke="#f59e0b" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="250.0" y="252.0" font-size="13" fill="#865606" text-anchor="end" font-weight="bold">1. A sends it</text>
+<text x="650.0" y="252.0" font-size="13" fill="#865606" text-anchor="start" font-weight="bold">2. D repeats it</text>
+<line x1="718" y1="342" x2="500" y2="252" stroke="#48bb78" stroke-width="2.4" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<line x1="400" y1="252" x2="182" y2="342" stroke="#48bb78" stroke-width="2.4" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="450.0" y="408.0" font-size="13" fill="#276642" text-anchor="middle" font-weight="bold">3. B's acknowledgement (ACK) comes back the same way, through D</text>
+<text x="450.0" y="436.0" font-size="14" fill="#d00505" text-anchor="middle" font-weight="bold">No ACK before the timeout: A sends the same packet again. That's automatic repeat request (ARQ).</text>
+</svg>

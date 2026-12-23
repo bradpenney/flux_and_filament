@@ -28,6 +28,7 @@ The Basic Qualification exam is divided into eight sections, numbered B-001 to B
 4. **[Propagation](/radio/propagation/):** ground wave, line of sight, the ionosphere, skip, and the sun (B-007).
 5. **[On the Air](/radio/on_the_air/):** conduct, repeaters, voice and Morse procedure, emergencies, and logging (B-002).
 6. **[Station & Safety](/radio/station_and_safety/):** setting up a station, working safely around its power, and interference (station topics from B-003, and all of B-008).
+7. **Digital Modes & SDR:** [Digital Modes](/radio/digital_modes/), on RTTY, PSK31, FT8 and packet radio (B-003-015); the rest of the topic, on software-defined radio receivers, goes beyond the exam.
 
 Radio Fundamentals is where the electricity matters. If Ohm's law, AC and capacitors are already familiar, go straight to it; if not, take the path below first.
 
@@ -262,14 +263,14 @@ If you'd rather see the whole picture on one page before diving in, [What Is Ele
 
 ## What Comes Next, and What's Still Being Written
 
-After the last stop on the map, the radio line takes over at **[Radio Fundamentals](/radio/radio_fundamentals/)**. Its first article, **[What Is a Radio Wave?](/radio/what_is_a_radio_wave/)**, picks up where AC vs DC leaves off, with wavelength, the radio spectrum, phase, and harmonics (B-005-007). From there the six topics above run in order.
+After the last stop on the map, the radio line takes over at **[Radio Fundamentals](/radio/radio_fundamentals/)**. Its first article, **[What Is a Radio Wave?](/radio/what_is_a_radio_wave/)**, picks up where AC vs DC leaves off, with wavelength, the radio spectrum, phase, and harmonics (B-005-007). From there the topics above run in order.
 
 Two more pages are worth knowing about from the start:
 
 - **[The Amateur's Code](/radio/amateurs_code/):** the two short codes of conduct every operator is expected to follow.
 - **[The ISED Basic Qualification Anki deck](/radio/tools/ised_basic_anki_deck/):** all 984 exam questions as flashcards, organized by syllabus section. Drill each section's cards after reading its articles, not before.
 
-One topic is still to come: **Digital Modes & SDR**, on FT8, APRS, and software-defined radio receivers, which goes beyond the exam and will follow once its articles are written.
+One topic is only begun: **Digital Modes & SDR** has its first article, [Digital Modes](/radio/digital_modes/), and its articles on software-defined radio receivers, which go beyond the exam, will follow once they're written.
 
 ## Further Reading
 
