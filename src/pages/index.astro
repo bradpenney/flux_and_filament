@@ -7,6 +7,8 @@ import chartTall from '../assets/chart-tall.svg?raw'; // a phone shows this one
 import { SECTIONS, type SectionKey } from '../data/sections';
 import { STRUCTURE, VOYAGES, count } from '../data/structure';
 import { CALC_INFO } from '../plugins/calcs.mjs';
+// each section's thumbnail fallback (tools/maps.py): drawn under the /charts/ image, so a network that blocks it still shows the islands
+const thumbs = import.meta.glob('../assets/maps/*-thumb.svg', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
 // the sections by name, from sections.json, so a new one is named here without an edit
 // in running text: 'amateur radio', '3D printing'; all-capital words (CNC, 3D) keep their capitals
 const prose = (n: string) => (n === 'Radio' ? 'amateur radio' : n.split(' ').map((w) => (/^[A-Z0-9]+$/.test(w) ? w : w.toLowerCase())).join(' '));
@@ -32,7 +34,7 @@ const calcList = `${calcNames.slice(0, -1).join(', ')} and ${calcNames.at(-1)}`;
           const st = STRUCTURE[key];
           return (
             <li class="legend-entry" style={`--mark: ${s.colour}`}>
-              <a class="legend-thumb" href={`/${key}/`} tabindex="-1" aria-hidden="true"><img src={`/charts/${key}.svg`} alt="" loading="lazy" onerror="this.remove()" /></a>
+              <a class="legend-thumb" href={`/${key}/`} tabindex="-1" aria-hidden="true"><Fragment set:html={thumbs[`../assets/maps/${key}-thumb.svg`]} /><img src={`/charts/${key}.svg`} alt="" loading="lazy" onerror="this.remove()" /></a>
               <h3><a href={`/${key}/`}>{s.name}</a></h3>
               <p class="legend-text">{s.blurb}</p>
               <p class="legend-meta">{st.topics.length} {st.topics.length === 1 ? 'topic' : 'topics'}, {count(st)} articles</p>

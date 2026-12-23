@@ -79,6 +79,7 @@ SECTION_INSET = 34   # room outside the frame for the graduation and its labels
 SECTION_W, SECTION_H = 1180 + 2 * SECTION_INSET, 540 + 2 * SECTION_INSET   # the same 1180 x 540 of chart inside the frame as before
 BACKGROUNDS = ROOT / "public" / "charts"  # each chart's still layer, served as a cached file
 BACKGROUND: dict[tuple[str, str], str] = {}  # (section, sid) -> its background, filled as charts are drawn
+THUMB: dict[str, str] = {}  # section -> a plain water-and-land silhouette, inlined under the home page's thumbnail
 _home_sea = None
 
 
@@ -137,6 +138,10 @@ def section_chart(key: str, sec: dict, W: int = 0, H: int = 0, sid: str = "") ->
     # the still background goes to a cached file (BACKGROUNDS); the page keeps the links and names
     BACKGROUND[(key, sid)] = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">'
                               + "".join(parts) + "</svg>\n")
+    if not sid:  # the home page's thumbnail fallback: slice fills the box like the img's object-fit: cover
+        THUMB[key] = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" preserveAspectRatio="xMidYMid slice" aria-hidden="true" class="thumb-fallback">'
+                      f'<rect width="{w}" height="{h}" fill="{WATER}"/>'
+                      f'<path d="{" ".join(path(l, 6) for l in coast)}" fill="{LAND}" fill-rule="evenodd" stroke="{INK}" stroke-width="2"/></svg>\n')
     parts = [f'<defs><clipPath id="{clip_frame}"><rect x="{view.inset}" y="{view.inset}" width="{w - 2 * view.inset}" height="{h - 2 * view.inset}"/></clipPath></defs>',
              # a plain water-and-land silhouette under the cached image, so the map still reads where a network
              # blocks or rewrites /charts/ (Brad's work network, 2026-12-24); the image paints over it when it loads
@@ -202,7 +207,7 @@ def section_chart(key: str, sec: dict, W: int = 0, H: int = 0, sid: str = "") ->
     names = "; ".join(f"{i + 1}, {t['name']}" for i, t in enumerate(topics))
     title = (f"A close-up chart of the islands at the mouth of the LaHave River that stand for the {key} section's "
              f"{len(topics)} topics, joined by a route in reading order: {names}. Each island links to its topic.")
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" class="chart section-chart{' tall' if sid else ''}" role="group" aria-label="{escape(title)}">'
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" class="chart section-chart{' tall' if sid else ''}"{' style="display:none"' if sid else ''} role="group" aria-label="{escape(title)}">'
             + "".join(parts) + "</svg>\n")
 
 
@@ -307,7 +312,7 @@ def topic_map_tall(key: str, t: dict) -> str:
     h = y + 4
     line = f'<path d="M {x},{stops[0][1]} L {x},{stops[-1][1]}" fill="none" stroke="{INK}" stroke-width="1.6" stroke-dasharray="9 5"/>' if len(stops) > 1 else ""
     title = f"The {t['name']} route: {n} articles in reading order. Each stop links to its article."
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" class="chart topic-map tall" role="group" aria-label="{escape(title)}">'
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" class="chart topic-map tall" style="display:none" role="group" aria-label="{escape(title)}">'
             f'<rect width="{w}" height="{h}" fill="{WATER}"/>{line}' + "".join(parts) + "</svg>\n")
 
 
@@ -328,6 +333,7 @@ def outputs() -> dict[Path, str]:
     for key, sec in data["sections"].items():
         out[OUT / f"{key}.svg"] = section_chart(key, sec)
         out[OUT / f"{key}-tall.svg"] = tall_chart(key, sec)
+        out[OUT / f"{key}-thumb.svg"] = THUMB[key]
         for sid in ("", "-tall"):
             out[BACKGROUNDS / f"{key}{sid}.svg"] = BACKGROUND[(key, sid)]
         for t in sec["topics"]:

@@ -87,7 +87,7 @@ def icon(tile: bool = True) -> str:
     """32 x 32: four points, no ticks, heavier strokes; the nozzle carries the identity."""
     s, c = 32, 16
     R = 13.2
-    p = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {s} {s}"' + (' aria-hidden="true" class="mark"' if not tile else "") + ">"]
+    p = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {s} {s}"' + (' width="30" height="30" aria-hidden="true" class="mark"' if not tile else "") + ">"]
     if tile:
         p.append(f'<rect width="{s}" height="{s}" rx="6" fill="{WATER}"/>')
     # solid points, no split halves: at 16 px the halves only blur
