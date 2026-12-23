@@ -145,10 +145,13 @@ def build(v: View, sid: str = "", cartouche: bool = True) -> tuple[str, str]:
                 body.append(f'<text class="sounding" x="{x:.0f}" y="{y:.0f}">{val}</text>')
                 break
 
-    for name, href, (x, y), (lx, ly), _, colour, lab, r, shape in isles:
+    # the biggest island first, so a smaller one drawn later sits on top of its shape; and the
+    # click circle is capped, because 3D Printing's island is joined to the mainland and its area
+    # gave a 309 px circle that swallowed clicks meant for CNC (Brad, 2026-12-24)
+    for name, href, (x, y), (lx, ly), _, colour, lab, r, shape in sorted(isles, key=lambda i: -i[7]):
         body.append(
             f'<a href="{href}" class="isle" aria-label="{name}">'
-            f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{max(r + 18, 44):.0f}" fill="#fff" fill-opacity="0"/>'
+            f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{min(max(r + 18, 44), 60):.0f}" fill="#fff" fill-opacity="0"/>'
             f'<g class="land" clip-path="url(#chart-frame{sid})" fill="{MAGENTA}" fill-opacity="0" stroke="{INK}" stroke-width="1.4"><path d="{" ".join(path(l, 1.6) for l in shape)}" fill-rule="evenodd"/></g>'
             f'<text class="isle-name halo" x="{lx:.0f}" y="{ly:.0f}" text-anchor="middle">{name}</text>'
             f'<text class="isle-name" x="{lx:.0f}" y="{ly:.0f}" text-anchor="middle">{name}</text>'
@@ -184,7 +187,7 @@ def build(v: View, sid: str = "", cartouche: bool = True) -> tuple[str, str]:
              f"{len(names)} of the islands at the river's mouth are {', '.join(names[:-1])} and {names[-1]}, ringed by depth lines. "
              "The soundings around each are values from that section, such as 220 ohms, 6 dB and G21. A magenta radio "
              "beacon stands on Radio's island, and a dashed voyage line runs from Electronics to Radio.")
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {v.w} {v.h}" class="chart{' tall' if sid else ''}" role="group" aria-labelledby="chart-title{sid}">'
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {v.w} {v.h}" class="chart{' tall' if sid else ''}"{' style="display:none"' if sid else ''} role="group" aria-labelledby="chart-title{sid}">'
             f'<title id="chart-title{sid}">{title}</title>' + "".join(body) + "</svg>\n"), background
 
 
