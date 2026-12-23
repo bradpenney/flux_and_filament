@@ -1,7 +1,7 @@
 ---
 date: "2026-10-04 23:30"
 title: "Communication: How Boards and Sensors Talk"
-description: "The Communication articles in reading order: serial between two devices, the I²C bus for many sensors on two wires, and fast SPI with a wire per device."
+description: "The Communication articles in order: serial, the I²C bus on two wires, fast SPI with a wire per device, then joining 3.3 V and 5 V parts."
 heading: "Communication"
 kind: topic
 section: electronics
@@ -38,6 +38,17 @@ When one board has several devices to talk to, a shared bus saves pins.
 - [SPI](/electronics/spi/)
 
   fast, full-duplex transfers with a chip-select wire per device, clock modes, and reading an MCP3008 converter
+
+:::
+
+## 3. Between Voltages
+
+Each bus assumes both ends share one logic voltage, and many projects mix 5 V and 3.3 V parts.
+
+:::cards
+- [3.3 V and 5 V](/electronics/logic_levels/)
+
+  input thresholds and noise margins, what 5 V does to a 3.3 V pin, and choosing a divider, a buffer or a MOSFET shifter
 
 :::
 

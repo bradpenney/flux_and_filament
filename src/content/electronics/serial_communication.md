@@ -107,7 +107,7 @@ An Uno's TX swings to 5 V, and many modern modules run at 3.3 V, where 5 V on an
 
 <figure>
   <img src="/images/electronics/schematics/uart_level_shift.svg" alt="Schematic: an Arduino Uno at 5 volts and a 3.3 volt device. The Uno's TX goes through a 1 kilohm resistor to the device's RX, with a 2 kilohm resistor from that point to ground. The two grounds are joined. The device's TX connects straight to the Uno's RX." width="560" loading="lazy">
-  <figcaption>The divider only goes on the line the 5 V side drives. Dedicated level-shifter chips do the same job for faster or bidirectional signals.</figcaption>
+  <figcaption>The divider only goes on the line the 5 V side drives. Dedicated level-shifter chips do the same job for faster or bidirectional signals; [3.3 V and 5 V](/electronics/logic_levels/) compares them.</figcaption>
 </figure>
 
 Older equipment uses **RS-232**, a serial standard with much larger voltages. Arduino's Serial reference is blunt: RS-232 ports "operate at +/- 12V and can damage your Arduino board." Connecting to one takes an RS-232 converter chip or a USB adapter made for it.

@@ -358,6 +358,11 @@
               "title": "SPI",
               "slug": "spi",
               "url": "/electronics/spi/"
+            },
+            {
+              "title": "3.3 V and 5 V",
+              "slug": "logic_levels",
+              "url": "/electronics/logic_levels/"
             }
           ],
           "lede": "A microcontroller rarely works alone. It reports to a computer, reads sensors that do their own measuring, and drives displays, all by sending bits one at a time down a wire or two. This topic covers how those conversations work at the level of the voltages on the wires, and how to wire and code them on an Arduino.",
@@ -374,6 +379,12 @@
               "slugs": [
                 "i2c",
                 "spi"
+              ]
+            },
+            {
+              "name": "Between Voltages",
+              "slugs": [
+                "logic_levels"
               ]
             }
           ]

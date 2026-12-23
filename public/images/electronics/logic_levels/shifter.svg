@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>A bidirectional level shifter. A 3.3 volt side and a 5 volt side each have a pull-up resistor to their own supply. Between them is an N-channel MOSFET, a BSS138: source to the 3.3 volt side, drain to the 5 volt side, gate to 3.3 volts, with its body diode from source to drain. When nobody pulls the line low, the gate and source are both at 3.3 volts, the MOSFET is off, and each side sits at its own supply. When the 3.3 volt side pulls low, the MOSFET turns on and pulls the 5 volt side low too. When the 5 volt side pulls low, the body diode pulls the source down until the MOSFET turns on, and both sides go low.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="880" height="500" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">One MOSFET, two pull-ups: a two-way shifter for open-drain lines</text>
+<line x1="90.0" y1="210.0" x2="400.0" y2="210.0" stroke="#a7a298" stroke-width="2.5" stroke-linecap="round"/>
+<text x="90.0" y="198.0" font-size="14" fill="#1a202c" text-anchor="start" font-weight="bold">3.3 V side</text>
+<text x="90.0" y="232.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">to the 3.3 V device</text>
+<circle cx="230" cy="210" r="4.5" fill="#c1bcb3"/>
+<line x1="230.0" y1="100.0" x2="230.0" y2="127.5" stroke="#a7a298" stroke-width="2.5" stroke-linecap="round"/><polyline points="230.0,127.5 239.0,132.1 221.0,141.2 239.0,150.4 221.0,159.6 239.0,168.8 221.0,177.9 230.0,182.5" fill="none" stroke="#a7a298" stroke-width="2.5" stroke-linejoin="round"/><line x1="230.0" y1="182.5" x2="230.0" y2="210.0" stroke="#a7a298" stroke-width="2.5" stroke-linecap="round"/><text x="214.0" y="160.0" font-size="13" fill="#1a202c" text-anchor="end" font-weight="bold">Rp</text>
+<line x1="214.0" y1="100.0" x2="246.0" y2="100.0" stroke="#a7a298" stroke-width="3" stroke-linecap="round"/><text x="230.0" y="90.0" font-size="13" fill="#1a202c" text-anchor="middle" font-weight="bold">3.3 V</text>
+<line x1="500.0" y1="210.0" x2="810.0" y2="210.0" stroke="#a7a298" stroke-width="2.5" stroke-linecap="round"/>
+<text x="810.0" y="198.0" font-size="14" fill="#1a202c" text-anchor="end" font-weight="bold">5 V side</text>
+<text x="810.0" y="232.0" font-size="12" fill="#5a676e" text-anchor="end" font-weight="normal">to the 5 V device</text>
+<circle cx="670" cy="210" r="4.5" fill="#c1bcb3"/>
+<line x1="670.0" y1="100.0" x2="670.0" y2="127.5" stroke="#a7a298" stroke-width="2.5" stroke-linecap="round"/><polyline points="670.0,127.5 679.0,132.1 661.0,141.2 679.0,150.4 661.0,159.6 679.0,168.8 661.0,177.9 670.0,182.5" fill="none" stroke="#a7a298" stroke-width="2.5" stroke-linejoin="round"/><line x1="670.0" y1="182.5" x2="670.0" y2="210.0" stroke="#a7a298" stroke-width="2.5" stroke-linecap="round"/><text x="686.0" y="160.0" font-size="13" fill="#1a202c" text-anchor="start" font-weight="bold">Rp</text>
+<line x1="654.0" y1="100.0" x2="686.0" y2="100.0" stroke="#a7a298" stroke-width="3" stroke-linecap="round"/><text x="670.0" y="90.0" font-size="13" fill="#1a202c" text-anchor="middle" font-weight="bold">5 V</text>
+<line x1="400.0" y1="210.0" x2="400.0" y2="240.0" stroke="#a7a298" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="500.0" y1="210.0" x2="500.0" y2="240.0" stroke="#a7a298" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="396.0" y1="240.0" x2="426.0" y2="240.0" stroke="#1a202c" stroke-width="4" stroke-linecap="round"/>
+<line x1="435.0" y1="240.0" x2="465.0" y2="240.0" stroke="#1a202c" stroke-width="4" stroke-linecap="round"/>
+<line x1="474.0" y1="240.0" x2="504.0" y2="240.0" stroke="#1a202c" stroke-width="4" stroke-linecap="round"/>
+<line x1="396.0" y1="252.0" x2="504.0" y2="252.0" stroke="#1a202c" stroke-width="3" stroke-linecap="round"/>
+<line x1="450.0" y1="252.0" x2="450.0" y2="330.0" stroke="#a7a298" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="436.0" y1="330.0" x2="464.0" y2="330.0" stroke="#a7a298" stroke-width="3" stroke-linecap="round"/>
+<text x="450.0" y="350.0" font-size="13" fill="#1a202c" text-anchor="middle" font-weight="bold">gate to 3.3 V</text>
+<line x1="450.0" y1="240.0" x2="450.0" y2="222.0" stroke="#a7a298" stroke-width="2.5" stroke-linecap="round"/><line x1="450.0" y1="222.0" x2="400.0" y2="222.0" stroke="#a7a298" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="444,231 456,231 450,239" fill="#e6e3dd"/>
+<text x="450.0" y="214.0" font-size="12" fill="#1a202c" text-anchor="middle" font-weight="bold">BSS138</text>
+<line x1="400.0" y1="210.0" x2="400.0" y2="160.0" stroke="#72838c" stroke-width="1.6" stroke-linecap="round"/><line x1="500.0" y1="210.0" x2="500.0" y2="160.0" stroke="#72838c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="400.0" y1="160.0" x2="440.0" y2="160.0" stroke="#72838c" stroke-width="1.6" stroke-linecap="round"/><line x1="460.0" y1="160.0" x2="500.0" y2="160.0" stroke="#72838c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="440,151 440,169 457,160" fill="#9299a4"/><line x1="459.0" y1="151.0" x2="459.0" y2="169.0" stroke="#72838c" stroke-width="2.5" stroke-linecap="round"/>
+<text x="450.0" y="144.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">body diode (inside the MOSFET)</text>
+<text x="392.0" y="234.0" font-size="11" fill="#5a676e" text-anchor="end" font-weight="normal">source</text>
+<text x="508.0" y="234.0" font-size="11" fill="#5a676e" text-anchor="start" font-weight="normal">drain</text>
+<text x="40.0" y="385.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="bold">Who pulls the line LOW</text>
+<text x="240.0" y="385.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="bold">The MOSFET</text>
+<text x="580.0" y="385.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="bold">3.3 V side</text>
+<text x="700.0" y="385.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="bold">5 V side</text>
+<text x="40.0" y="411.0" font-size="12" fill="#1a202c" text-anchor="start" font-weight="bold">Nobody pulls LOW</text>
+<text x="240.0" y="411.0" font-size="12" fill="#1a202c" text-anchor="start" font-weight="normal">gate and source both at 3.3 V: off</text>
+<text x="580.0" y="411.0" font-size="12" fill="#1a202c" text-anchor="start" font-weight="normal">3.3 V</text>
+<text x="700.0" y="411.0" font-size="12" fill="#1a202c" text-anchor="start" font-weight="normal">5 V</text>
+<text x="40.0" y="437.0" font-size="12" fill="#1a202c" text-anchor="start" font-weight="bold">3.3 V side pulls LOW</text>
+<text x="240.0" y="437.0" font-size="12" fill="#1a202c" text-anchor="start" font-weight="normal">source at 0 V, gate at 3.3 V: on</text>
+<text x="580.0" y="437.0" font-size="12" fill="#1a202c" text-anchor="start" font-weight="normal">LOW</text>
+<text x="700.0" y="437.0" font-size="12" fill="#1a202c" text-anchor="start" font-weight="normal">LOW, through the MOSFET</text>
+<text x="40.0" y="463.0" font-size="12" fill="#1a202c" text-anchor="start" font-weight="bold">5 V side pulls LOW</text>
+<text x="240.0" y="463.0" font-size="12" fill="#1a202c" text-anchor="start" font-weight="normal">body diode pulls the source down, then on</text>
+<text x="580.0" y="463.0" font-size="12" fill="#1a202c" text-anchor="start" font-weight="normal">LOW</text>
+<text x="700.0" y="463.0" font-size="12" fill="#1a202c" text-anchor="start" font-weight="normal">LOW</text>
+</svg>

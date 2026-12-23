@@ -255,7 +255,7 @@ For each, which bus would you choose: a colour display that redraws the whole sc
 
 ## What's Next
 
-The MCP3008 sketch turns a knob into a number; [Building a Threshold Ladder](/electronics/threshold_output/) shows how to turn any reading into a row of LEDs, whichever bus it arrived on.
+Serial, I²C and SPI all assume both ends run at the same voltage. **[3.3 V and 5 V](/electronics/logic_levels/)** covers joining an Uno to the 3.3 V parts that many modules use. The MCP3008 sketch turns a knob into a number; [Building a Threshold Ladder](/electronics/threshold_output/) shows how to turn any reading into a row of LEDs, whichever bus it arrived on.
 
 ## Further Reading
 

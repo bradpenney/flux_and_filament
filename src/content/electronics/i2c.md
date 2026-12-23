@@ -216,7 +216,7 @@ Both send one bit at a time; they solve sharing and timing differently.
 I²C runs at logic voltages, so the risks are to parts and to a bus that silently stops working.
 
 :::warning[Pull Up to the Right Voltage]
-The pull-ups set the bus's HIGH voltage. On a 5 V Uno with a 3.3 V-only sensor, 5 V pull-ups put 5 V on the sensor's pins, which can damage it. Check every device's supply range in its datasheet; mixed-voltage buses need pull-ups to the lower voltage or a level-shifter made for I²C. And give each device on a bus its own address: two devices answering the same address corrupt each other's replies.
+The pull-ups set the bus's HIGH voltage. On a 5 V Uno with a 3.3 V-only sensor, 5 V pull-ups put 5 V on the sensor's pins, which can damage it. Check every device's supply range in its datasheet; mixed-voltage buses need pull-ups to the lower voltage or a level-shifter made for I²C, as [3.3 V and 5 V](/electronics/logic_levels/#both-directions-on-an-open-drain-bus-one-mosfet) shows. And give each device on a bus its own address: two devices answering the same address corrupt each other's replies.
 :::
 
 ## Practice
