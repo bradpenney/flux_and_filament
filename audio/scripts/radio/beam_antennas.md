@@ -125,6 +125,6 @@ And in quads and delta loops, each loop is about one wavelength around, three hu
 
 [pause 1]
 
-That completes Antennas and Feedlines. How a signal travels once it leaves the antenna, by ground wave, line of sight, or off the ionosphere, is the subject of the Propagation topic.
+Next comes V H F and U H F Antennas to Build, which puts a Yagi in your hands: W B two H O L's three-element beam for two metres, cut from steel tape measure, built alongside a quarter-wave ground plane.
 
 That's the end of Beam Antennas.

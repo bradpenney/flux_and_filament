@@ -1,11 +1,11 @@
 {
   "/radio/beam_antennas/": {
-    "hash": "9289f09f72ccd710",
+    "hash": "c73237f4bd88c35d",
+    "source": "3785af837c1a4b1c",
     "voice": "bm_george",
-    "seconds": 645,
-    "bytes": 5158588,
-    "title": "Beam Antennas",
-    "source": "56dd4956af130929"
+    "seconds": 648,
+    "bytes": 5180860,
+    "title": "Beam Antennas"
   },
   "/radio/dipoles_and_verticals/": {
     "hash": "a65811a942ed19a2",
@@ -54,5 +54,13 @@
     "bytes": 5997823,
     "title": "SWR and Matching",
     "source": "7453383ea4099c9c"
+  },
+  "/radio/vhf_uhf_antennas/": {
+    "hash": "21296db22a4bba39",
+    "source": "260427ac85a1fa59",
+    "voice": "bm_george",
+    "seconds": 952,
+    "bytes": 7613708,
+    "title": "VHF and UHF Antennas to Build"
   }
 }

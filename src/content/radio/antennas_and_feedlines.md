@@ -40,3 +40,12 @@ The theory underneath, impedance, reactance, and resonance, is in [Radio Fundame
   parasitic elements, reflector and director lengths, gain and front-to-back ratio, and quad and delta loops
 
 :::
+
+## 3. Building One
+
+:::cards
+- [VHF and UHF Antennas to Build: A Ground Plane and a Tape-Measure Yagi](/radio/vhf_uhf_antennas/)
+
+  the ARRL's quarter-wave ground plane and WB2HOL's tape-measure Yagi for 2 m, polarization, and trimming by SWR
+
+:::

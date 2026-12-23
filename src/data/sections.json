@@ -320,6 +320,10 @@
             {
               "slug": "beam_antennas",
               "title": "Beam Antennas"
+            },
+            {
+              "slug": "vhf_uhf_antennas",
+              "title": "VHF and UHF Antennas to Build"
             }
           ]
         },

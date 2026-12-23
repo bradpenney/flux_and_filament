@@ -648,6 +648,11 @@
               "title": "Beam Antennas",
               "slug": "beam_antennas",
               "url": "/radio/beam_antennas/"
+            },
+            {
+              "title": "VHF and UHF Antennas to Build",
+              "slug": "vhf_uhf_antennas",
+              "url": "/radio/vhf_uhf_antennas/"
             }
           ],
           "lede": "A transmitter's power is only useful once it leaves the antenna, and on the way it passes through a feedline that can lose much of it and a junction that can reflect it. This topic covers that path: the cable, the match, and the antenna itself. It's section B-006 of the Basic exam.",
@@ -665,6 +670,12 @@
               "slugs": [
                 "dipoles_and_verticals",
                 "beam_antennas"
+              ]
+            },
+            {
+              "name": "Building One",
+              "slugs": [
+                "vhf_uhf_antennas"
               ]
             }
           ]
@@ -1448,7 +1459,7 @@
               "url": "/radio/antennas_and_feedlines/",
               "section": "radio",
               "why": "coax, standing wave ratio (SWR), matching, dipoles, verticals, and beams (B-006).",
-              "count": 4
+              "count": 5
             },
             {
               "title": "Propagation",

@@ -172,7 +172,7 @@ Its polarization changes **from horizontal to vertical**.
 
 ## What's Next
 
-That completes Antennas & Feedlines: [the landing page](/radio/antennas_and_feedlines/) lists all four articles. How a signal travels once it leaves the antenna, by ground wave, line of sight, or off the ionosphere, is the subject of the exam's B-007 section.
+Next, [VHF and UHF Antennas to Build](/radio/vhf_uhf_antennas/) puts a Yagi in your hands: WB2HOL's three-element beam for 2 m, cut from steel tape measure, built alongside the ARRL's quarter-wave ground plane.
 
 ## Further Reading
 
