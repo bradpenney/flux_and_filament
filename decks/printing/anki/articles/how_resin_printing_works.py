@@ -108,6 +108,18 @@ def concept_cards():
         "The <b>vat film</b>, with every peel, and the <b>LCD</b>, a consumable worn by UV: replace it once dark "
         "spots appear. Keep at least 125 ml of resin in the vat to keep the screen cool.",
     )
+    yield Card(
+        "full-cure",
+        "Does the 30-minute UV post-cure fully cure a resin part?",
+        "No: Kudo3D says it mainly <b>dries the surface</b>. Full curing depends on resin and wall thickness, takes "
+        "longer for solid parts, and <b>can continue for weeks</b>.",
+    )
+    yield Card(
+        "vat-care",
+        "Kudo3D's routine for resin left in the vat?",
+        "<b>Strain</b> it (cured bits damage the film and LCD); empty the vat if idle <b>over 2 days</b>, cleaning it "
+        "gently with dish detergent; reuse with <b>at least half fresh</b> resin.",
+    )
 
 
 # ------------------------------------------------------------------ problem makers

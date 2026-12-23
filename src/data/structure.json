@@ -1072,6 +1072,11 @@
               "title": "First Print and Calibration",
               "slug": "first_print",
               "url": "/printing/first_print/"
+            },
+            {
+              "title": "Designing for Print",
+              "slug": "design_for_print",
+              "url": "/printing/design_for_print/"
             }
           ],
           "lede": "A fused-filament printer melts a strand of plastic and draws with it, one thin line at a time, one layer on top of the last. This topic follows that strand from the spool to a finished part, on a Bambu Lab A1 mini: what the machine does to it, what the plastic itself can and can't take, and how a slicer turns a 3D model into the lines the printer draws.",
@@ -1090,6 +1095,12 @@
                 "slicing",
                 "orientation_and_supports",
                 "first_print"
+              ]
+            },
+            {
+              "name": "Designing Your Own Parts",
+              "slugs": [
+                "design_for_print"
               ]
             }
           ]

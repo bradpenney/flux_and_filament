@@ -169,7 +169,7 @@ When the printer measures a textured plate, the nozzle meets the **tops** of the
 
 ## What's Next
 
-This is the last article in Printing Basics. From the [topic overview](/printing/printing_basics/), any of the four can be reread on its own; between them they cover the machine, the material, the slicer and the first layer.
+With a good first layer, the next step is printing parts of your own design. **[Designing for Print](/printing/design_for_print/)** covers the edges, holes, fits and walls that decide whether a part you drew prints well and fits what it's for.
 
 ## Further Reading
 

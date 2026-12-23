@@ -46,3 +46,14 @@ How a 3D model on screen becomes the moves a printer runs, and what decides how 
   what the printer checks before it starts, why the first layer's height matters to a tenth of a millimetre, and how to judge it
 
 :::
+
+## 3. Designing Your Own Parts
+
+What changes when the model is one you drew: the shapes, holes, gaps and walls that print well and fit.
+
+:::cards
+- [Designing for Print](/printing/design_for_print/)
+
+  chamfers over fillets, holes that print small and the slicer setting that corrects them, clearance for parts that move, walls in line widths, and hollow resin parts
+
+:::

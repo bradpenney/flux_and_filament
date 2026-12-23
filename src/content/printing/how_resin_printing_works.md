@@ -7,9 +7,9 @@ level: Beginner
 section: printing
 deck:
   file: /downloads/printing/how_resin_printing_works.apkg
-  cards: 17
+  cards: 19
   blurb: "How a screen and 405 nm light cure a whole layer at once, why the part grows upside down and the peel rules, washing and curing, and handling resin safely, on the Kudo3D Bean."
-  detail: "14 concept cards and 3 practice problems. They join your *Flux & Filament* deck under *3D Printing*, in *Resin Printing*, beside the cards from any other article you've added."
+  detail: "16 concept cards and 3 practice problems. They join your *Flux & Filament* deck under *3D Printing*, in *Resin Printing*, beside the cards from any other article you've added."
 ---
 
 :::about
@@ -104,6 +104,8 @@ The manual's sequence:
 5. **Cure.** Finish hardening it with ultraviolet light: "Usually, 30 minutes under an UV lamp is enough." Sunlight works too, turning the part every 15 minutes for an hour.
 6. **Trim.** Cut the supports off.
 
+The Bean's printing guide adds detail to two of those steps. Its wash is 2 to 5 minutes in clean IPA, then, if the part still isn't clean, further 2-minute soaks until it is, without shaking parts with fine, dangling features; like the manual, it warns that soaking too long can damage the surface. And it's explicit that the 30-minute post-cure "only dries up the surface". Full curing depends on the resin and the wall thickness, takes much longer for a solid part than a hollow one, and "could continue for weeks." [Designing for Print](/printing/design_for_print/#designing-for-resin) covers hollowing a part, with the vent holes it needs.
+
 ### Safety With Resin
 
 Resin printing's hazards are different from a filament printer's. There's no hot nozzle; the risks are chemical, and they start before anything is printed.
@@ -122,6 +124,12 @@ The other points, each from the source named:
 ### The Resin Itself
 
 Resin doesn't keep forever. Kudo3D's answer to how long unused resin lasts is "around 6 months", and "well over 6 months" if it's "stored in a cool and totally dark space". Light is what hardens it, so a bottle that has been in a bright room, or open, may have started curing. Resin that has gone thick or lumpy, or that has been stored for years, is worth replacing rather than testing on a print.
+
+Resin left in the vat needs looking after too. The printing guide's routine:
+
+- **Strain it.** Pour used resin out through a funnel with a fine strainer or filter: solid bits of cured resin left in the vat can damage the film and the LCD when the platform comes down to zero.
+- **Empty the vat between sessions.** If the printer won't be used for more than 2 days, recycle the resin into a bottle that blocks UV light and is chemically resistant (the FAQ's advice is a separate dark bottle, not the original). Clean the vat with dish detergent, gently: no excess force on the film and no abrasive cleaners, with IPA wiped on gently only if needed.
+- **Mix with fresh.** When reusing recycled resin, Kudo3D recommends making at least half of the vat fresh resin, to keep the printing settings steady.
 
 ### Looking After the Machine
 

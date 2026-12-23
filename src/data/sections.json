@@ -573,7 +573,8 @@
             "filament_materials",
             "slicing",
             "orientation_and_supports",
-            "first_print"
+            "first_print",
+            "design_for_print"
           ]
         },
         {
