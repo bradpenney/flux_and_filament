@@ -1233,6 +1233,11 @@
               "url": "/printing/ams_multicolour/"
             },
             {
+              "title": "Calibrating a Filament",
+              "slug": "calibration",
+              "url": "/printing/calibration/"
+            },
+            {
               "title": "Troubleshooting Prints",
               "slug": "troubleshooting",
               "url": "/printing/troubleshooting/"
@@ -1248,6 +1253,7 @@
                 "engineering_filaments",
                 "enclosed_printers",
                 "ams_multicolour",
+                "calibration",
                 "troubleshooting"
               ]
             }

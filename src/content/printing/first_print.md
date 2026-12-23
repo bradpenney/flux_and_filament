@@ -94,7 +94,7 @@ If the first layer is good and the print still fails later, the cause is somewhe
 
 There's one calibration number a printer can't measure by touching the plate: how much plastic actually comes out for a given push of the filament. Each filament profile carries a **flow ratio** that scales every extrusion in the file. Bambu Studio's description of it is that the material "may have volumetric change after switching between molten state and crystalline state", that the setting "changes all extrusion flow of this filament in gcode proportionally", and that the "recommended value range is between 0.95 and 1.05".
 
-Bambu's own profiles show how small these corrections are: 0.98 for PLA Basic and 1.00 for TPU (thermoplastic polyurethane). The PETG (polyethylene terephthalate glycol-modified) HF profile uses 0.94, just outside the range the description recommends, which shows the range is guidance rather than a limit. For a first print, leave the flow ratio as the profile sets it. It's worth changing only once prints are reliable and a surface shows a consistent fault, such as gaps on top surfaces.
+Bambu's own profiles show how small these corrections are: 0.98 for PLA Basic and 1.00 for TPU (thermoplastic polyurethane). The PETG (polyethylene terephthalate glycol-modified) HF profile uses 0.94, just outside the range the description recommends, which shows the range is guidance rather than a limit. For a first print, leave the flow ratio as the profile sets it. It's worth changing only once prints are reliable and a surface shows a consistent fault, such as gaps on top surfaces; [Calibrating a Filament](/printing/calibration/#flow-ratio) walks through the test.
 
 ## Where You Might Have Seen This
 

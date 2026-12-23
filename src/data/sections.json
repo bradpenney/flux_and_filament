@@ -610,6 +610,7 @@
             "engineering_filaments",
             "enclosed_printers",
             "ams_multicolour",
+            "calibration",
             "troubleshooting"
           ]
         },

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>A bar chart of the volumetric flow each feature of Bambu Studio's 0.20 millimetre Standard process for the A1 mini asks for, line width times layer height times speed: outer wall and top surface 16.8 cubic millimetres per second, internal solid infill 21.0, sparse infill 24.3, and inner wall 27.0. Dashed lines mark the profile limits: 12 for Generic PLA and 21 for Bambu PLA Basic. Anything past the limit, the slicer slows down until it fits.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="880" height="400" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">What the A1 mini's Standard process asks of the hotend</text>
+<text x="286.0" y="108.0" font-size="13" fill="#1a202c" text-anchor="end" font-weight="bold">Outer wall</text>
+<text x="286.0" y="124.0" font-size="11" fill="#5a676e" text-anchor="end" font-weight="normal">0.42 × 0.2 × 200 mm/s</text>
+<rect x="300" y="96" width="291.2" height="26" rx="4" fill="#f8bf60" stroke="#f59e0b"/>
+<text x="599.2" y="114.0" font-size="12" fill="#1a202c" text-anchor="start" font-weight="bold">16.8</text>
+<text x="286.0" y="154.0" font-size="13" fill="#1a202c" text-anchor="end" font-weight="bold">Top surface</text>
+<text x="286.0" y="170.0" font-size="11" fill="#5a676e" text-anchor="end" font-weight="normal">0.42 × 0.2 × 200 mm/s</text>
+<rect x="300" y="142" width="291.2" height="26" rx="4" fill="#f8bf60" stroke="#f59e0b"/>
+<text x="599.2" y="160.0" font-size="12" fill="#1a202c" text-anchor="start" font-weight="bold">16.8</text>
+<text x="286.0" y="200.0" font-size="13" fill="#1a202c" text-anchor="end" font-weight="bold">Internal solid infill</text>
+<text x="286.0" y="216.0" font-size="11" fill="#5a676e" text-anchor="end" font-weight="normal">0.42 × 0.2 × 250 mm/s</text>
+<rect x="300" y="188" width="364.0" height="26" rx="4" fill="#f8bf60" stroke="#f59e0b"/>
+<text x="672.0" y="206.0" font-size="12" fill="#1a202c" text-anchor="start" font-weight="bold">21</text>
+<text x="286.0" y="246.0" font-size="13" fill="#1a202c" text-anchor="end" font-weight="bold">Sparse infill</text>
+<text x="286.0" y="262.0" font-size="11" fill="#5a676e" text-anchor="end" font-weight="normal">0.45 × 0.2 × 270 mm/s</text>
+<rect x="300" y="234" width="421.2" height="26" rx="4" fill="#fdadad" stroke="#fb4a4a"/>
+<text x="729.2" y="252.0" font-size="12" fill="#1a202c" text-anchor="start" font-weight="bold">24.3</text>
+<text x="286.0" y="292.0" font-size="13" fill="#1a202c" text-anchor="end" font-weight="bold">Inner wall</text>
+<text x="286.0" y="308.0" font-size="11" fill="#5a676e" text-anchor="end" font-weight="normal">0.45 × 0.2 × 300 mm/s</text>
+<rect x="300" y="280" width="468.0" height="26" rx="4" fill="#fdadad" stroke="#fb4a4a"/>
+<text x="776.0" y="298.0" font-size="12" fill="#1a202c" text-anchor="start" font-weight="bold">27</text>
+<line x1="508.0" y1="84" x2="508.0" y2="326" stroke="#3182ce" stroke-width="2.4" stroke-dasharray="6 4"/>
+<text x="508.0" y="76.0" font-size="12" fill="#1d4e7b" text-anchor="middle" font-weight="bold">Generic PLA limit, 12</text>
+<line x1="664.0" y1="84" x2="664.0" y2="326" stroke="#48bb78" stroke-width="2.4" stroke-dasharray="6 4"/>
+<text x="664.0" y="76.0" font-size="12" fill="#2b7048" text-anchor="middle" font-weight="bold">Bambu PLA Basic limit, 21</text>
+<text x="300.0" y="344.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">0</text>
+<text x="386.7" y="344.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">5</text>
+<text x="473.3" y="344.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">10</text>
+<text x="560.0" y="344.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">15</text>
+<text x="646.7" y="344.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">20</text>
+<text x="733.3" y="344.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">25</text>
+<text x="820.0" y="344.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">30</text>
+<text x="560.0" y="364.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="bold">volumetric flow, mm³/s = line width × layer height × speed</text>
+<text x="450.0" y="398.0" font-size="12" fill="#1a202c" text-anchor="middle" font-weight="normal">Anything past a dashed line, the slicer slows down until it fits.</text>
+</svg>

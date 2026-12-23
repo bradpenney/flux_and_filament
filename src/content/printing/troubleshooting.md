@@ -73,7 +73,7 @@ Under-extrusion is too little plastic: lines too thin to touch, leaving a sparse
 - **Something resisting the filament**: a tangled spool, a kinked or blocked feed tube, jammed or worn extruder gears, or a partly clogged nozzle.
 - **The hotend can't melt it fast enough**: the print is too fast for the temperature, so raise the temperature slightly or slow down. If neither applies, the flow ratio may be set too low ([First Print and Calibration](/printing/first_print/#flow-ratio) explains it).
 
-If the thin lines appear **only at corners**, Bambu points to the **pressure advance** value instead. Pressure advance adjusts the extrusion as the toolhead slows into a corner and speeds out of it; when it's wrong, corners come out under- or over-filled. The printer's flow dynamics calibration measures it.
+If the thin lines appear **only at corners**, Bambu points to the **pressure advance** value instead. Pressure advance adjusts the extrusion as the toolhead slows into a corner and speeds out of it; when it's wrong, corners come out under- or over-filled. The printer's flow dynamics calibration measures it ([Calibrating a Filament](/printing/calibration/#pressure-advance) covers the manual tests).
 
 ### Cracks Between Layers
 

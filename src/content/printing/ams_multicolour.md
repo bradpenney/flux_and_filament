@@ -165,7 +165,7 @@ The prime tower must reach the **highest layer with a change**. With the logo on
 
 ## What's Next
 
-A purge that runs short shows as a discoloured layer; most failures are less obvious than that. **[Troubleshooting Prints](/printing/troubleshooting/)** works back from what a failed print looks like to where it went wrong.
+Every filament in the AMS has its own profile, and a spool from another maker starts on conservative generic values. **[Calibrating a Filament](/printing/calibration/)** measures the real ones: temperature, flow, and pressure advance.
 
 ## Further Reading
 

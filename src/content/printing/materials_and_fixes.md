@@ -1,7 +1,7 @@
 ---
 date: "2026-12-23 09:15"
 title: "Materials and Fixes: Wet Filament, Engineering Plastics, Failed Prints"
-description: "The Materials and Fixes articles in reading order: drying filament, plastics that need an enclosure, multi-colour printing, and fixing a failed print."
+description: "The Materials and Fixes articles in order: drying filament, plastics that need an enclosure, multi-colour printing, calibration, and fixing a failed print."
 heading: "Materials and Fixes"
 kind: topic
 section: printing
@@ -33,6 +33,10 @@ Keeping filament dry, choosing a plastic for heat or weather, managing an enclos
 - [Multi-Colour Printing with an AMS](/printing/ams_multicolour/)
 
   how the AMS changes filament, why every change flushes plastic, and the settings and layouts that waste less
+
+- [Calibrating a Filament: Temperature, Flow, and Pressure Advance](/printing/calibration/)
+
+  what the A1 mini measures by itself, the five tests for a new spool in order, and how to read and trust each result
 
 - [Troubleshooting Prints](/printing/troubleshooting/)
 

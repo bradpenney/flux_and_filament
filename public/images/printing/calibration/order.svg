@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Five filament calibrations in order. One, temperature: a tower of blocks, one temperature each. Two, maximum volumetric speed: how much plastic the hotend can melt, in cubic millimetres per second. Three, pressure advance: the K value, which pushes extra filament while speeding up and less while slowing; on the A1 mini this one is measured automatically. Four, flow ratio: scales every extrusion, about 0.95 to 1.05. Five, retraction: the pull-back before a travel move, against stringing. All but pressure advance come from the filament profile or a manual test.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="880" height="410" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">Five filament calibrations, in the order each depends on the last</text>
+<rect x="40" y="100" width="152" height="190" rx="10" fill="#e9edf3" stroke="#72838c"/>
+<circle cx="64" cy="126" r="14" fill="#f59e0b"/>
+<text x="64.0" y="131.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">1</text>
+<text x="116.0" y="170.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">Temperature</text>
+<text x="116.0" y="200.0" font-size="12" fill="#1a202c" text-anchor="middle" font-weight="normal">tower of blocks,</text>
+<text x="116.0" y="218.0" font-size="12" fill="#1a202c" text-anchor="middle" font-weight="normal">one temperature each</text>
+<rect x="50" y="245" width="132" height="30" rx="15" fill="#d4dae2" stroke="#73848d"/>
+<text x="116.0" y="265.0" font-size="12" fill="#505760" text-anchor="middle" font-weight="bold">profile or test</text>
+<path d="M 195 195 l 13 0" stroke="#73848d" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="212" y="100" width="152" height="190" rx="10" fill="#e9edf3" stroke="#72838c"/>
+<circle cx="236" cy="126" r="14" fill="#f59e0b"/>
+<text x="236.0" y="131.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">2</text>
+<text x="288.0" y="170.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">Max volumetric</text>
+<text x="288.0" y="200.0" font-size="12" fill="#1a202c" text-anchor="middle" font-weight="normal">how much plastic the</text>
+<text x="288.0" y="218.0" font-size="12" fill="#1a202c" text-anchor="middle" font-weight="normal">hotend can melt (mm³/s)</text>
+<rect x="222" y="245" width="132" height="30" rx="15" fill="#d4dae2" stroke="#73848d"/>
+<text x="288.0" y="265.0" font-size="12" fill="#505760" text-anchor="middle" font-weight="bold">profile or test</text>
+<path d="M 367 195 l 13 0" stroke="#73848d" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="384" y="100" width="152" height="190" rx="10" fill="#e9edf3" stroke="#72838c"/>
+<circle cx="408" cy="126" r="14" fill="#f59e0b"/>
+<text x="408.0" y="131.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">3</text>
+<text x="460.0" y="170.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">Pressure advance</text>
+<text x="460.0" y="200.0" font-size="12" fill="#1a202c" text-anchor="middle" font-weight="normal">the K value: extra push</text>
+<text x="460.0" y="218.0" font-size="12" fill="#1a202c" text-anchor="middle" font-weight="normal">speeding up, less slowing</text>
+<rect x="394" y="245" width="132" height="30" rx="15" fill="#ace0c2" stroke="#48bb78"/>
+<text x="460.0" y="265.0" font-size="12" fill="#245d3c" text-anchor="middle" font-weight="bold">A1 mini: automatic</text>
+<path d="M 539 195 l 13 0" stroke="#73848d" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="556" y="100" width="152" height="190" rx="10" fill="#e9edf3" stroke="#72838c"/>
+<circle cx="580" cy="126" r="14" fill="#f59e0b"/>
+<text x="580.0" y="131.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">4</text>
+<text x="632.0" y="170.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">Flow ratio</text>
+<text x="632.0" y="200.0" font-size="12" fill="#1a202c" text-anchor="middle" font-weight="normal">scales every extrusion,</text>
+<text x="632.0" y="218.0" font-size="12" fill="#1a202c" text-anchor="middle" font-weight="normal">about 0.95 to 1.05</text>
+<rect x="566" y="245" width="132" height="30" rx="15" fill="#d4dae2" stroke="#73848d"/>
+<text x="632.0" y="265.0" font-size="12" fill="#505760" text-anchor="middle" font-weight="bold">profile or test</text>
+<path d="M 711 195 l 13 0" stroke="#73848d" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="728" y="100" width="152" height="190" rx="10" fill="#e9edf3" stroke="#72838c"/>
+<circle cx="752" cy="126" r="14" fill="#f59e0b"/>
+<text x="752.0" y="131.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">5</text>
+<text x="804.0" y="170.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">Retraction</text>
+<text x="804.0" y="200.0" font-size="12" fill="#1a202c" text-anchor="middle" font-weight="normal">pull-back before travel</text>
+<text x="804.0" y="218.0" font-size="12" fill="#1a202c" text-anchor="middle" font-weight="normal">against stringing</text>
+<rect x="738" y="245" width="132" height="30" rx="15" fill="#d4dae2" stroke="#73848d"/>
+<text x="804.0" y="265.0" font-size="12" fill="#505760" text-anchor="middle" font-weight="bold">profile or test</text>
+<text x="450.0" y="330.0" font-size="13" fill="#1a202c" text-anchor="middle" font-weight="normal">On an A1 mini with Bambu filament, the profile already holds Bambu's numbers for 1, 2, 4 and 5,</text>
+<text x="450.0" y="352.0" font-size="13" fill="#1a202c" text-anchor="middle" font-weight="normal">and flow dynamics calibration can measure 3 before a print. A spool from another maker is where the tests earn their time.</text>
+<text x="450.0" y="392.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">Order from OrcaSlicer's calibration guide; the A1 series measures pressure advance with a sensor in the toolhead.</text>
+</svg>
