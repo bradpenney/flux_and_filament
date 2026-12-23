@@ -47,7 +47,7 @@ The directions follow the **right-hand rule**: point your right thumb along posi
 
 ## Machine Zero: Found by Homing
 
-Most hobby routers are driven by **stepper motors**, motors that turn in small fixed steps, one for each pulse the controller sends. Inside are [electromagnet](/electronics/magnetism/) coils switched in sequence, and the motor reports nothing back: the controller knows where an axis is only by counting the steps it has sent. Power the machine off and that count is gone. So every time you power up, the machine has to re-establish a reference point before it can trust any coordinate.
+Most hobby routers are driven by **[stepper motors](/electronics/stepper_motors/)**, motors that turn in small fixed steps, one for each pulse the controller sends. Inside are [electromagnet](/electronics/magnetism/) coils switched in sequence, and the motor reports nothing back: the controller knows where an axis is only by counting the steps it has sent. Power the machine off and that count is gone. So every time you power up, the machine has to re-establish a reference point before it can trust any coordinate.
 
 That's what **homing** does. The machine drives each axis toward a **limit switch**, a small switch mounted at the end of the axis's travel that closes when the carriage reaches it, read by the controller like [any other switch input](/electronics/pull_resistors/). When the switch triggers, the controller treats that exact point as **Machine Zero**. Sometimes called the Machine Coordinate System (MCS), this zero is fixed to the physical frame and never moves.
 

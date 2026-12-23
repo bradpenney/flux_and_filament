@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Three servo signals, each a pulse repeated about every 20 milliseconds. A 1.0 millisecond pulse turns the servo's horn to one end, 1.5 milliseconds to the neutral middle, and 2.0 milliseconds to the other end. Only the pulse's width matters, not how much of the time the signal is on.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="880" height="480" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">A servo reads the pulse's width, not the share of time it's on</text>
+<polyline points="150,150 150,100 173.5,100 173.5,150 620,150 620,100 643.5,100 643.5,150 657.5,150" fill="none" stroke="#b8322a" stroke-width="2.6"/>
+<text x="138.0" y="130.0" font-size="13" fill="#5a676e" text-anchor="end" font-weight="bold">1.0 ms</text>
+<circle cx="760" cy="124" r="34" fill="#e2e6ec" stroke="#73848d"/>
+<line x1="760" y1="124" x2="730.0" y2="124.0" stroke="#f59e0b" stroke-width="7" stroke-linecap="round"/>
+<circle cx="760" cy="124" r="6" fill="#ab6e07"/>
+<polyline points="150,270 150,220 185.25,220 185.25,270 620,270 620,220 655.25,220 655.25,270 669.25,270" fill="none" stroke="#b8322a" stroke-width="2.6"/>
+<text x="138.0" y="250.0" font-size="13" fill="#5a676e" text-anchor="end" font-weight="bold">1.5 ms, neutral</text>
+<circle cx="760" cy="244" r="34" fill="#e2e6ec" stroke="#73848d"/>
+<line x1="760" y1="244" x2="760.0" y2="214.0" stroke="#f59e0b" stroke-width="7" stroke-linecap="round"/>
+<circle cx="760" cy="244" r="6" fill="#ab6e07"/>
+<polyline points="150,390 150,340 197.0,340 197.0,390 620,390 620,340 667.0,340 667.0,390 681.0,390" fill="none" stroke="#b8322a" stroke-width="2.6"/>
+<text x="138.0" y="370.0" font-size="13" fill="#5a676e" text-anchor="end" font-weight="bold">2.0 ms</text>
+<circle cx="760" cy="364" r="34" fill="#e2e6ec" stroke="#73848d"/>
+<line x1="760" y1="364" x2="790.0" y2="364.0" stroke="#f59e0b" stroke-width="7" stroke-linecap="round"/>
+<circle cx="760" cy="364" r="6" fill="#ab6e07"/>
+<line x1="150" y1="450" x2="620" y2="450" stroke="#f59e0b" stroke-width="2"/>
+<line x1="150" y1="444" x2="150" y2="456" stroke="#f59e0b" stroke-width="2"/>
+<line x1="620" y1="444" x2="620" y2="456" stroke="#f59e0b" stroke-width="2"/>
+<text x="385.0" y="472.0" font-size="13" fill="#865606" text-anchor="middle" font-weight="bold">a pulse about every 20 ms (50 Hz)</text>
+<text x="760.0" y="452.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">the output shaft</text>
+</svg>

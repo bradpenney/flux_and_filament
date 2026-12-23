@@ -43,6 +43,10 @@
           44.2238
         ],
         [
+          -64.3692,
+          44.2215
+        ],
+        [
           -64.3658,
           44.2276
         ],
@@ -110,6 +114,17 @@
             "pull_resistors",
             "analog_input",
             "threshold_output"
+          ]
+        },
+        {
+          "name": "Motion",
+          "overview": {
+            "slug": "motion",
+            "title": "Overview"
+          },
+          "pages": [
+            "pwm_and_servos",
+            "stepper_motors"
           ]
         },
         {

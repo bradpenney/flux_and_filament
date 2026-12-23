@@ -200,7 +200,7 @@ The catch: the sketch now assumes everything is normal at the moment it powers u
 
 Read something analog, band it, act on the band: the pattern turns up constantly in embedded work, well beyond LEDs and temperature, and both of its building blocks (`analogRead()` and multi-pin output) are now in your toolkit.
 
-This is the last Microcontrollers article so far. A monitor in a closet eventually needs to run without a USB cable, and **[Cells and Batteries](/electronics/batteries/)** covers what it takes to power a project on its own.
+So far every output has been on or off. **[PWM and Servos](/electronics/pwm_and_servos/)** opens the Motion topic with outputs in between: an LED at any brightness, a fan at any speed, and a servo at any angle.
 
 ## Further Reading
 

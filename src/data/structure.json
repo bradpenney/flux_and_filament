@@ -283,6 +283,37 @@
           ]
         },
         {
+          "name": "Motion",
+          "overview": {
+            "title": "Overview",
+            "slug": "motion",
+            "url": "/electronics/motion/"
+          },
+          "pages": [
+            {
+              "title": "PWM and Servos",
+              "slug": "pwm_and_servos",
+              "url": "/electronics/pwm_and_servos/"
+            },
+            {
+              "title": "Stepper Motors",
+              "slug": "stepper_motors",
+              "url": "/electronics/stepper_motors/"
+            }
+          ],
+          "lede": "Everything in Microcontrollers switches a pin fully on or fully off. This topic is about making things move: first by switching fast enough to get something in between, then with the two motors a microcontroller drives most often. A servo measures where its shaft is and corrects itself; a stepper doesn't measure anything, and moves by counting. The second is what drives the axes in CNC and 3D Printing.",
+          "summary": "Everything in Microcontrollers switches a pin fully on or fully off.",
+          "stages": [
+            {
+              "name": "Making Things Move",
+              "slugs": [
+                "pwm_and_servos",
+                "stepper_motors"
+              ]
+            }
+          ]
+        },
+        {
           "name": "Communication",
           "overview": {
             "title": "Overview",

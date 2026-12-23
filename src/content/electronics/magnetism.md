@@ -104,7 +104,7 @@ The magnet was the current all along. The coil of wire made a field the moment c
 Electromagnets are everywhere a magnet needs to be switched:
 
 - **Relays** use a small current in a coil to pull a switch closed, so a small signal can control a large load.
-- **Motors** use electromagnets pushing against permanent magnets (or each other) to turn a shaft. A **stepper motor** switches its coils in sequence to turn in small fixed steps, so a CNC router's controller can track each axis by counting them ([Axes and Coordinate Systems](/cnc/axes_and_coordinate_systems/)).
+- **Motors** use electromagnets pushing against permanent magnets (or each other) to turn a shaft. A **[stepper motor](/electronics/stepper_motors/)** switches its coils in sequence to turn in small fixed steps, so a CNC router's controller can track each axis by counting them ([Axes and Coordinate Systems](/cnc/axes_and_coordinate_systems/)).
 - **Loudspeakers** push a coil back and forth against a permanent magnet in time with the audio signal.
 
 ### A Changing Field Makes a Voltage
