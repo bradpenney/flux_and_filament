@@ -395,9 +395,14 @@
               "title": "Voltage Regulators",
               "slug": "voltage_regulators",
               "url": "/electronics/voltage_regulators/"
+            },
+            {
+              "title": "Power Budgets",
+              "slug": "power_budgets",
+              "url": "/electronics/power_budgets/"
             }
           ],
-          "lede": "Every circuit in this section needs a steady voltage from somewhere. This topic covers both ends of that: the chemistry that stores energy in a battery, and the regulators and supplies that turn a sagging battery or a wall outlet into the exact voltage a circuit wants. The wall-outlet side lives in Voltage Regulators, and the bench supply that powers projects has its own tool page.",
+          "lede": "Every circuit in this section needs a steady voltage from somewhere. This topic covers both ends of that: the chemistry that stores energy in a battery, and the regulators and supplies that turn a sagging battery or a wall outlet into the exact voltage a circuit wants. Last, it adds up what a project draws, to check that the supply can give it, and for how long. The wall-outlet side lives in Voltage Regulators, and the bench supply that powers projects has its own tool page.",
           "summary": "Every circuit in this section needs a steady voltage from somewhere.",
           "stages": [
             {
@@ -410,6 +415,12 @@
               "name": "Steadying It",
               "slugs": [
                 "voltage_regulators"
+              ]
+            },
+            {
+              "name": "Budgeting It",
+              "slugs": [
+                "power_budgets"
               ]
             }
           ]

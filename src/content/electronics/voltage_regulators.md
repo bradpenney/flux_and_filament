@@ -258,7 +258,7 @@ For each, which would you choose: a battery-powered sensor that must run for mon
 
 ## What's Next
 
-A regulator is only as good as the supply behind it. On the bench, an adjustable one with a current limit is the safest way to power a new circuit: [Bench Power Supplies](/electronics/tools/bench_power_supply/) covers it. [Cells and Batteries](/electronics/batteries/) covers the portable end: how cells sag, and why internal resistance decides how much current they can deliver. On the mains side, [AC vs DC](/electronics/ac_dc/) explains the waveform every power supply starts from.
+How much current a regulator can give depends on its heat, and how much a project needs depends on every part in it: **[Power Budgets](/electronics/power_budgets/)** adds the two up. A regulator is only as good as the supply behind it. On the bench, an adjustable one with a current limit is the safest way to power a new circuit: [Bench Power Supplies](/electronics/tools/bench_power_supply/) covers it. [Cells and Batteries](/electronics/batteries/) covers the portable end: how cells sag, and why internal resistance decides how much current they can deliver. On the mains side, [AC vs DC](/electronics/ac_dc/) explains the waveform every power supply starts from.
 
 ## Further Reading
 

@@ -150,7 +150,8 @@
           },
           "pages": [
             "batteries",
-            "voltage_regulators"
+            "voltage_regulators",
+            "power_budgets"
           ]
         },
         {
