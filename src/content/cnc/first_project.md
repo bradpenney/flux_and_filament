@@ -13,7 +13,7 @@ deck:
 ---
 
 :::about
-Puts the whole CNC section to work on one job. It leans hardest on [CAM Basics](/cnc/cam_basics/), [V-Carving](/cnc/v_carving/), [Workholding and Surfacing](/cnc/workholding_and_surfacing/), [Running a Job](/cnc/running_a_job/) and [Probing and Tool Changes](/cnc/probing_and_tool_changes/), and links back to each step rather than repeating it.
+The first article in **[A First Project](/cnc/a_first_project/)**. Puts the whole CNC section to work on one job. It leans hardest on [CAM Basics](/cnc/cam_basics/), [V-Carving](/cnc/v_carving/), [Workholding and Surfacing](/cnc/workholding_and_surfacing/), [Running a Job](/cnc/running_a_job/) and [Probing and Tool Changes](/cnc/probing_and_tool_changes/), and links back to each step rather than repeating it.
 :::
 
 A routed name sign, the kind on a cottage door or a house-number post, is a good first job because it needs almost everything a small CNC router does and nothing exotic. Lettering is V-carved into the face, then the outline is cut all the way through to free the sign from the board. That's two bits, two kinds of toolpath, a cut through the full thickness, and a part that has to stay put until the end.
@@ -159,7 +159,7 @@ The bit's centre runs 3.175 mm out, at 253.175 mm, and its outer edge another 3.
 
 ## What's Next
 
-A sign that comes out the wrong size, or with its lettering off its centre line, is usually the machine's settings, not the file. **[Calibration](/cnc/calibration/)** checks that a commanded distance is the distance travelled.
+The sign is cut, and the shop is full of dust. **[Dust, Noise and Finishing](/cnc/dust_and_finishing/)** covers what that dust does to lungs and how it burns, the noise limit a long job runs into, and sanding and finishing the sign.
 
 ## Further Reading
 

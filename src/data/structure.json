@@ -296,18 +296,24 @@
               "url": "/electronics/pwm_and_servos/"
             },
             {
+              "title": "DC Motors and H-Bridges",
+              "slug": "dc_motors",
+              "url": "/electronics/dc_motors/"
+            },
+            {
               "title": "Stepper Motors",
               "slug": "stepper_motors",
               "url": "/electronics/stepper_motors/"
             }
           ],
-          "lede": "Everything in Microcontrollers switches a pin fully on or fully off. This topic is about making things move: first by switching fast enough to get something in between, then with the two motors a microcontroller drives most often. A servo measures where its shaft is and corrects itself; a stepper doesn't measure anything, and moves by counting. The second is what drives the axes in CNC and 3D Printing.",
+          "lede": "Everything in Microcontrollers switches a pin fully on or fully off. This topic is about making things move: first by switching fast enough to get something in between, then with the three motors a microcontroller drives most often. A servo measures where its shaft is and corrects itself; a DC motor turns either way, as fast as it's driven, and measures nothing; a stepper measures nothing either, but moves by counting. The stepper is what drives the axes in CNC and 3D Printing.",
           "summary": "Everything in Microcontrollers switches a pin fully on or fully off.",
           "stages": [
             {
               "name": "Making Things Move",
               "slugs": [
                 "pwm_and_servos",
+                "dc_motors",
                 "stepper_motors"
               ]
             }
@@ -1015,21 +1021,31 @@
         },
         {
           "name": "A First Project",
-          "overview": null,
+          "overview": {
+            "title": "Overview",
+            "slug": "a_first_project",
+            "url": "/cnc/a_first_project/"
+          },
           "pages": [
             {
               "title": "A First Project",
               "slug": "first_project",
               "url": "/cnc/first_project/"
+            },
+            {
+              "title": "Dust, Noise and Finishing",
+              "slug": "dust_and_finishing",
+              "url": "/cnc/dust_and_finishing/"
             }
           ],
-          "lede": "",
-          "summary": "One job end to end: a V-carved name sign cut free on tabs. The order of cuts, two bits in two files, the numbers worked out, and the run at the machine.",
+          "lede": "The other topics each cover one part of the work. This one puts them together on a single job, a V-carved name sign, and then deals with what every job leaves behind: dust in the air, hours of router noise, and a part still on its tabs.",
+          "summary": "The other topics each cover one part of the work.",
           "stages": [
             {
-              "name": "A First Project",
+              "name": "Cut It and Finish It",
               "slugs": [
-                "first_project"
+                "first_project",
+                "dust_and_finishing"
               ]
             }
           ]

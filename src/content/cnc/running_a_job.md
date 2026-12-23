@@ -159,3 +159,4 @@ A job that uses more than one bit needs Z found again after every change. **[Pro
 - [Feeds and Speeds](/cnc/feeds_and_speeds/) — what a live feed override is adjusting
 - [Probing and Tool Changes](/cnc/probing_and_tool_changes/) — a touch plate for Z, and one file per bit
 - [Calibration](/cnc/calibration/) — steps per millimetre, speed limits, and soft and hard limits
+- [Dust, Noise and Finishing](/cnc/dust_and_finishing/) — extraction, hearing protection and clean-up for every job

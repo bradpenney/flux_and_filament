@@ -176,7 +176,7 @@ A project has three servos, all wired to the Arduino's 5 V pin, and the board re
 
 ## What's Next
 
-A servo knows where its shaft is because it measures it. A stepper motor doesn't: it moves by counting steps, which is how a CNC router and a 3D printer work. **[Stepper Motors](/electronics/stepper_motors/)** covers the coils, the driver, and why a machine can lose its place.
+A transistor can set a motor's speed but not its direction. **[DC Motors and H-Bridges](/electronics/dc_motors/)** adds the four-switch circuit that reverses a motor, brakes it, and lets PWM set its speed either way.
 
 ## Further Reading
 

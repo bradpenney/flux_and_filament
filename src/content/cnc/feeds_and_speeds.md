@@ -106,7 +106,7 @@ A drill bit pressed lightly into hardwood at full speed tends to smoke and leave
 The failure at the bottom of the window is quiet. Nothing breaks; the bit just gets hotter, the wood darkens, and dust collects around a hot edge.
 
 :::danger[A Rubbing Bit Can Start a Fire]
-A bit run at too thin a chip load heats up instead of cutting, and fine wood dust around it can smoulder. Watch every cut on a new feed setting, clear dust from the cut, and stop the job if you smell burning or see smoke rather than letting it finish.
+A bit run at too thin a chip load heats up instead of cutting, and fine wood dust around it can smoulder. Watch every cut on a new feed setting, clear dust from the cut, and stop the job if you smell burning or see smoke rather than letting it finish. [Dust, Noise and Finishing](/cnc/dust_and_finishing/#idea-three-dust-can-burn) covers why fine dust burns.
 :::
 
 ## Practice

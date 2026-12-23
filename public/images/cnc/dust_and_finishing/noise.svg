@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Bars of the maximum daily noise exposure at a criterion level of 85 dBA with a 3 dBA exchange rate, as in Nova Scotia: 85 dBA for 8 hours, 88 for 4 hours, 91 for 2 hours, 94 for 1 hour, 97 for 30 minutes and 100 for 15 minutes. Every 3 decibels louder halves the time.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="880" height="450" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">Every 3 dB louder halves the safe time (85 dBA criterion, as in Nova Scotia)</text>
+<rect x="200" y="90" width="600.0" height="34" rx="4" fill="#40a86c" stroke="#2c754b"/>
+<text x="186.0" y="113.0" font-size="15" fill="#5a676e" text-anchor="end" font-weight="bold">85 dBA</text>
+<text x="810.0" y="113.0" font-size="14" fill="#205436" text-anchor="start" font-weight="bold">8 h</text>
+<rect x="200" y="145" width="300.0" height="34" rx="4" fill="#e8960a" stroke="#a26907"/>
+<text x="186.0" y="168.0" font-size="15" fill="#5a676e" text-anchor="end" font-weight="bold">88 dBA</text>
+<text x="510.0" y="168.0" font-size="14" fill="#744b05" text-anchor="start" font-weight="bold">4 h</text>
+<rect x="200" y="200" width="150.0" height="34" rx="4" fill="#dc8e09" stroke="#9a6306"/>
+<text x="186.0" y="223.0" font-size="15" fill="#5a676e" text-anchor="end" font-weight="bold">91 dBA</text>
+<text x="360.0" y="223.0" font-size="14" fill="#6e4704" text-anchor="start" font-weight="bold">2 h</text>
+<rect x="200" y="255" width="75.0" height="34" rx="4" fill="#d08609" stroke="#915d06"/>
+<text x="186.0" y="278.0" font-size="15" fill="#5a676e" text-anchor="end" font-weight="bold">94 dBA</text>
+<text x="285.0" y="278.0" font-size="14" fill="#684304" text-anchor="start" font-weight="bold">1 h</text>
+<rect x="200" y="310" width="37.5" height="34" rx="4" fill="#c47e08" stroke="#895805"/>
+<text x="186.0" y="333.0" font-size="15" fill="#5a676e" text-anchor="end" font-weight="bold">97 dBA</text>
+<text x="247.5" y="333.0" font-size="14" fill="#623f04" text-anchor="start" font-weight="bold">30 min</text>
+<rect x="200" y="365" width="18.8" height="34" rx="4" fill="#b77608" stroke="#805205"/>
+<text x="186.0" y="388.0" font-size="15" fill="#5a676e" text-anchor="end" font-weight="bold">100 dBA</text>
+<text x="228.8" y="388.0" font-size="14" fill="#5b3b04" text-anchor="start" font-weight="bold">15 min</text>
+<text x="450.0" y="440.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">Maximum daily exposure without hearing protection, from CCOHS's table for a 3 dBA exchange rate</text>
+</svg>

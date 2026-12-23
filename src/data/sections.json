@@ -124,6 +124,7 @@
           },
           "pages": [
             "pwm_and_servos",
+            "dc_motors",
             "stepper_motors"
           ]
         },
@@ -523,8 +524,13 @@
         },
         {
           "name": "A First Project",
+          "overview": {
+            "slug": "a_first_project",
+            "title": "Overview"
+          },
           "pages": [
-            "first_project"
+            "first_project",
+            "dust_and_finishing"
           ]
         }
       ]

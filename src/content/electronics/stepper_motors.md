@@ -13,7 +13,7 @@ deck:
 ---
 
 :::about
-The second article in **Motion**, after [PWM and Servos](/electronics/pwm_and_servos/). It builds on [Magnetism and Electromagnetism](/electronics/magnetism/) (a coil carrying current is a magnet) and [Inductors](/electronics/inductors/#idea-one-inductance-resists-change) (a coil resists changes in its current). The machines it explains are in [CNC](/cnc/axes_and_coordinate_systems/) and 3D Printing.
+The third article in **Motion**, after [DC Motors and H-Bridges](/electronics/dc_motors/). It builds on [Magnetism and Electromagnetism](/electronics/magnetism/) (a coil carrying current is a magnet) and [Inductors](/electronics/inductors/#idea-one-inductance-resists-change) (a coil resists changes in its current). The machines it explains are in [CNC](/cnc/axes_and_coordinate_systems/) and 3D Printing.
 :::
 
 A CNC router and a 3D printer both move their axes with stepper motors, and neither knows where its axes are. There's no sensor on the shaft. The controller sends pulses, each pulse turns the motor one small fixed step, and the position is a count of the pulses sent. [Axes and Coordinate Systems](/cnc/axes_and_coordinate_systems/) explains why that forces a machine to home at every power-up. This article is the electronics underneath: why a motor moves in steps, what the driver board between the controller and the motor does, and why the count can quietly go wrong.
