@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>A bit seen from above, moving into the stock. The dashed circle is where the previous flute cut; the thin crescent between it and the bit's edge now is what this flute removes. Its thickness, the chip load, is how far the bit advanced between flutes: feed rate divided by RPM times flutes. At 16,000 RPM with two flutes and 2,438 mm a minute, that is 0.076 mm.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="840" height="380" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="430.0" y="44.0" font-size="16" fill="#5a676e" text-anchor="middle" font-weight="bold">Seen from above: each flute takes a sliver as thick as the bit advanced since the last flute</text>
+<rect x="50" y="80" width="510" height="260" fill="#bdb8ae" stroke="#966d43"/>
+<path d="M 50,120 L 330,120 A 90,90 0 0 1 330,300 L 50,300 Z" fill="#eceae5"/>
+<path d="M 330,120 A 90,90 0 0 1 330,300 L 374,300 A 90,90 0 0 0 374,120 Z" fill="#f59e0b" fill-opacity="0.8"/>
+<circle cx="330" cy="210" r="90" fill="none" stroke="#73848d" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="374" cy="210" r="90" fill="none" stroke="#3a7690" stroke-width="3"/>
+<circle cx="374" cy="210" r="27.0" fill="#a8b8cc" stroke="#646e7a"/>
+<text x="150.0" y="215.0" font-size="13" fill="#434c51" text-anchor="middle" font-weight="normal">slot already cut</text>
+<line x1="150.0" y1="366.0" x2="300.0" y2="366.0" stroke="#f59e0b" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="320.0" y="371.0" font-size="13" fill="#5a676e" text-anchor="start" font-weight="normal">feed direction</text>
+<line x1="420" y1="98" x2="464" y2="98" stroke="#fb4a4a" stroke-width="2.5"/>
+<line x1="420" y1="90" x2="420" y2="180" stroke="#fb4a4a" stroke-dasharray="3 3"/>
+<line x1="464" y1="90" x2="464" y2="180" stroke="#fb4a4a" stroke-dasharray="3 3"/>
+<text x="590.0" y="140.0" font-size="16" fill="#5a676e" text-anchor="start" font-weight="bold">Chip load:</text>
+<text x="590.0" y="162.0" font-size="13" fill="#5a676e" text-anchor="start" font-weight="normal">how far the bit moved between</text>
+<text x="590.0" y="180.0" font-size="13" fill="#5a676e" text-anchor="start" font-weight="normal">one flute's pass and the next</text>
+<text x="590.0" y="220.0" font-size="15" fill="#5a676e" text-anchor="start" font-weight="bold">= feed rate ÷ (RPM × flutes)</text>
+<text x="590.0" y="254.0" font-size="13" fill="#5a676e" text-anchor="start" font-weight="normal">16,000 RPM, 2 flutes,</text>
+<text x="590.0" y="272.0" font-size="13" fill="#5a676e" text-anchor="start" font-weight="normal">2,438 mm a minute:</text>
+<text x="590.0" y="290.0" font-size="13" fill="#5a676e" text-anchor="start" font-weight="normal">0.076 mm a flute (0.003 inch)</text>
+<text x="590.0" y="330.0" font-size="13" fill="#5a676e" text-anchor="start" font-weight="bold">Not to scale: the real sliver is</text>
+<text x="590.0" y="348.0" font-size="13" fill="#5a676e" text-anchor="start" font-weight="bold">under a tenth of a millimetre.</text>
+</svg>

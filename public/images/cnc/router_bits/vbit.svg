@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Grooves cut by a 60 degree and a 90 degree V-bit at 1, 2 and 3 mm deep, drawn to scale. the 60 degree bit leaves 1.15 mm at 1 mm, 2.31 mm at 2 mm, 3.46 mm at 3 mm; the 90 degree bit leaves 2.00 mm at 1 mm, 4.00 mm at 2 mm, 6.00 mm at 3 mm.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="880" height="320" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">A V-bit's line gets wider the deeper it goes: width = 2 × depth × tan(angle ÷ 2)</text>
+<rect x="30" y="120" width="410" height="136" fill="#bdb8ae" stroke="#966d43"/>
+<polygon points="108.8,120 134.2,120 121.5,142" fill="#eceae5" stroke="#3a7690" stroke-width="2"/>
+<text x="121.5" y="232.0" font-size="13" fill="#434c51" text-anchor="middle" font-weight="normal">1 mm deep</text>
+<text x="121.5" y="108.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="bold">1.15 mm</text>
+<polygon points="184.2,120 235.0,120 209.6,164" fill="#eceae5" stroke="#3a7690" stroke-width="2"/>
+<text x="209.6" y="232.0" font-size="13" fill="#434c51" text-anchor="middle" font-weight="normal">2 mm deep</text>
+<text x="209.6" y="108.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="bold">2.31 mm</text>
+<polygon points="285.0,120 361.2,120 323.1,186" fill="#eceae5" stroke="#3a7690" stroke-width="2"/>
+<text x="323.1" y="232.0" font-size="13" fill="#434c51" text-anchor="middle" font-weight="normal">3 mm deep</text>
+<text x="323.1" y="108.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="bold">3.46 mm</text>
+<text x="235.0" y="290.0" font-size="16" fill="#5a676e" text-anchor="middle" font-weight="bold">60° V-bit</text>
+<rect x="460" y="120" width="410" height="136" fill="#bdb8ae" stroke="#966d43"/>
+<polygon points="483.0,120 527.0,120 505.0,142" fill="#eceae5" stroke="#3a7690" stroke-width="2"/>
+<text x="505.0" y="232.0" font-size="13" fill="#434c51" text-anchor="middle" font-weight="normal">1 mm deep</text>
+<text x="505.0" y="108.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="bold">2.00 mm</text>
+<polygon points="577.0,120 665.0,120 621.0,164" fill="#eceae5" stroke="#3a7690" stroke-width="2"/>
+<text x="621.0" y="232.0" font-size="13" fill="#434c51" text-anchor="middle" font-weight="normal">2 mm deep</text>
+<text x="621.0" y="108.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="bold">4.00 mm</text>
+<polygon points="715.0,120 847.0,120 781.0,186" fill="#eceae5" stroke="#3a7690" stroke-width="2"/>
+<text x="781.0" y="232.0" font-size="13" fill="#434c51" text-anchor="middle" font-weight="normal">3 mm deep</text>
+<text x="781.0" y="108.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="bold">6.00 mm</text>
+<text x="665.0" y="290.0" font-size="16" fill="#5a676e" text-anchor="middle" font-weight="bold">90° V-bit</text>
+</svg>

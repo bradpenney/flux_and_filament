@@ -830,6 +830,79 @@
               ]
             }
           ]
+        },
+        {
+          "name": "Materials and Cutting",
+          "overview": {
+            "title": "Materials and Cutting",
+            "slug": "materials_and_cutting",
+            "url": "/cnc/materials_and_cutting/"
+          },
+          "pages": [
+            {
+              "title": "Router Bits",
+              "slug": "router_bits",
+              "url": "/cnc/router_bits/"
+            },
+            {
+              "title": "Feeds and Speeds",
+              "slug": "feeds_and_speeds",
+              "url": "/cnc/feeds_and_speeds/"
+            }
+          ],
+          "lede": "A CNC router's G-code says where the bit goes; this topic is about what happens where it touches the stock. It follows one cut from the cutter to the chip, on a DeWalt DWP611 router: which bit to choose, and the spindle speed and feed rate that make that bit take a real chip instead of rubbing.",
+          "summary": "A CNC router's G-code says where the bit goes; this topic is about what happens where it touches the stock.",
+          "stages": [
+            {
+              "name": "The Cutter and the Cut",
+              "slugs": [
+                "router_bits",
+                "feeds_and_speeds"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CAD/CAM Workflow",
+          "overview": null,
+          "pages": [
+            {
+              "title": "CAM Basics",
+              "slug": "cam_basics",
+              "url": "/cnc/cam_basics/"
+            }
+          ],
+          "lede": "",
+          "summary": "",
+          "stages": [
+            {
+              "name": "CAD/CAM Workflow",
+              "slugs": [
+                "cam_basics"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Machine Control",
+          "overview": null,
+          "pages": [
+            {
+              "title": "Running a Job",
+              "slug": "running_a_job",
+              "url": "/cnc/running_a_job/"
+            }
+          ],
+          "lede": "",
+          "summary": "",
+          "stages": [
+            {
+              "name": "Machine Control",
+              "slugs": [
+                "running_a_job"
+              ]
+            }
+          ]
         }
       ],
       "shelf": null,

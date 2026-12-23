@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 460" width="860" height="460" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Chip load against feed rate at 16,000 RPM. With two flutes, chip load reaches Amana's range for a 1/8-inch spiral in wood, 0.076 to 0.127 mm, between 2,438 and 4,064 mm a minute. At 1,000 mm a minute it is only 0.031 mm, too thin a chip; a one-flute bit doubles the chip at the same feed.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="840" height="440" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="430.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">Chip load at 16,000 RPM, the DWP611's slowest setting, against feed rate</text>
+<rect x="110" y="151.9" width="640" height="95.2" fill="#c3d5dd"/>
+<text x="122.0" y="100.0" font-size="13" fill="#366d85" text-anchor="start" font-weight="bold">Shaded: Amana's range for a</text>
+<text x="122.0" y="117.0" font-size="13" fill="#366d85" text-anchor="start" font-weight="bold">1/8-inch two-flute spiral in wood,</text>
+<text x="122.0" y="134.0" font-size="13" fill="#366d85" text-anchor="start" font-weight="bold">0.076 to 0.127 mm a flute</text>
+<line x1="110.0" y1="390" x2="110.0" y2="396" stroke="#73848d"/>
+<text x="110.0" y="414.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">0</text>
+<line x1="181.1" y1="390" x2="181.1" y2="396" stroke="#73848d"/>
+<line x1="252.2" y1="390" x2="252.2" y2="396" stroke="#73848d"/>
+<text x="252.2" y="414.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">1,000</text>
+<line x1="323.3" y1="390" x2="323.3" y2="396" stroke="#73848d"/>
+<line x1="394.4" y1="390" x2="394.4" y2="396" stroke="#73848d"/>
+<text x="394.4" y="414.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">2,000</text>
+<line x1="465.6" y1="390" x2="465.6" y2="396" stroke="#73848d"/>
+<line x1="536.7" y1="390" x2="536.7" y2="396" stroke="#73848d"/>
+<text x="536.7" y="414.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">3,000</text>
+<line x1="607.8" y1="390" x2="607.8" y2="396" stroke="#73848d"/>
+<line x1="678.9" y1="390" x2="678.9" y2="396" stroke="#73848d"/>
+<text x="678.9" y="414.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">4,000</text>
+<line x1="750.0" y1="390" x2="750.0" y2="396" stroke="#73848d"/>
+<line x1="104" y1="390.0" x2="110" y2="390.0" stroke="#73848d"/>
+<text x="100.0" y="395.0" font-size="13" fill="#5a676e" text-anchor="end" font-weight="normal">0.00</text>
+<line x1="104" y1="315.0" x2="110" y2="315.0" stroke="#73848d"/>
+<text x="100.0" y="320.0" font-size="13" fill="#5a676e" text-anchor="end" font-weight="normal">0.04</text>
+<line x1="104" y1="240.0" x2="110" y2="240.0" stroke="#73848d"/>
+<text x="100.0" y="245.0" font-size="13" fill="#5a676e" text-anchor="end" font-weight="normal">0.08</text>
+<line x1="104" y1="165.0" x2="110" y2="165.0" stroke="#73848d"/>
+<text x="100.0" y="170.0" font-size="13" fill="#5a676e" text-anchor="end" font-weight="normal">0.12</text>
+<line x1="104" y1="90.0" x2="110" y2="90.0" stroke="#73848d"/>
+<text x="100.0" y="95.0" font-size="13" fill="#5a676e" text-anchor="end" font-weight="normal">0.16</text>
+<line x1="110" y1="390" x2="750" y2="390" stroke="#73848d"/><line x1="110" y1="390" x2="110" y2="90" stroke="#73848d"/>
+<text x="430.0" y="440.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="normal">feed rate, mm a minute</text>
+<text x="34" y="240.0" font-size="14" fill="#5a676e" text-anchor="middle" transform="rotate(-90 34 240.0)">chip load, mm a flute</text>
+<line x1="110.0" y1="390.0" x2="750.0" y2="126.3" stroke="#f59e0b" stroke-width="3"/>
+<text x="758.0" y="130.3" font-size="14" fill="#8f5c06" text-anchor="start" font-weight="bold">two flutes</text>
+<line x1="110.0" y1="390.0" x2="474.1" y2="90.0" stroke="#f59e0b" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="482.1" y="94.0" font-size="14" fill="#8f5c06" text-anchor="start" font-weight="bold">one flute</text>
+<circle cx="252.2" cy="331.4" r="6" fill="#fc8181"/>
+<text x="264.2" y="353.4" font-size="13" fill="#d00505" text-anchor="start" font-weight="bold">1,000 mm/min: 0.031 mm, too thin a chip to carry the heat away</text>
+<line x1="456.8" y1="247.1" x2="688.0" y2="151.9" stroke="#3a7690" stroke-width="6" stroke-linecap="round"/>
+<text x="450.8" y="273.1" font-size="13" fill="#366d85" text-anchor="start" font-weight="bold">2,438 to 4,064 mm/min</text>
+</svg>

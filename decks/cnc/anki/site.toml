@@ -19,4 +19,7 @@ guide_page = "../electronics/tools/flashcards.md"   # unused without snippets; t
 topics = [
     "Machine Foundations",
     "Reading G-code",
+    "Materials and Cutting",
+    "CAD/CAM Workflow",
+    "Machine Control",
 ]

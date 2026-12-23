@@ -162,7 +162,7 @@ Explain why a job typically uses `G0` to rapid to `X0 Y0` at the very start, but
 
 ## What's Next
 
-Files like the ones in this article come from CAM software. In FreeCAD, that's the CAM workbench (called the Path workbench before FreeCAD 1.0), which turns a model of a part into exactly the G-code you now know how to read.
+The `F` and `S` words in a file decide how the bit meets the wood. **[Router Bits](/cnc/router_bits/)** comes first: which bit to choose for a cut, before working out how fast to run it. Files like the ones in this article come from CAM software, covered in **[CAM Basics](/cnc/cam_basics/)**.
 
 A 3D printer runs the same language, with one more letter for the extruder. **[Slicing](/printing/slicing/)** shows how a printer's G-code is made from a model.
 
@@ -176,6 +176,8 @@ A 3D printer runs the same language, with one more letter for the extruder. **[S
 **Related Articles**
 
 - [Axes and Coordinate Systems](/cnc/axes_and_coordinate_systems/) — what `G54` and the X/Y/Z coordinates in this article are actually measured from
+- [CAM Basics](/cnc/cam_basics/) — how FreeCAD writes a file like the ones in this article
+- [Running a Job](/cnc/running_a_job/) — sending a file to the machine in UGS: check mode, feed hold, and starting partway
 
 **Practical Tools**
 

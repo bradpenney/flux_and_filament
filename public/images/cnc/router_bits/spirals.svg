@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" width="860" height="470" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Three spiral bits cutting through a board, seen from the side. The upcut lifts chips up and out of the cut and can fuzz the top edge. The downcut pushes chips down into the cut, leaves a clean top edge and holds small parts down. The compression bit has upcut flutes at its tip and downcut flutes above, so chips are squeezed toward the middle and both faces stay clean once the cut reaches past the upcut section.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker><linearGradient id="shank" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6d7784"/><stop offset="0.22" stop-color="#cfd7e2"/><stop offset="0.5" stop-color="#a8b8cc"/><stop offset="1" stop-color="#434951"/></linearGradient><linearGradient id="body" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#626b76"/><stop offset="0.22" stop-color="#c5cdd7"/><stop offset="0.5" stop-color="#97a5b7"/><stop offset="1" stop-color="#3c4249"/></linearGradient></defs>
+<rect x="10" y="10" width="840" height="450" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="430.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">The helix decides which way the chips go, and which face of the cut stays clean</text>
+<rect x="40" y="230" width="780" height="100" fill="#bdb8ae" stroke="#966d43"/>
+<line x1="44" y1="244" x2="816" y2="247" stroke="#cd9c6a" stroke-width="1.2"/>
+<line x1="44" y1="262" x2="816" y2="265" stroke="#cd9c6a" stroke-width="1.2"/>
+<line x1="44" y1="280" x2="816" y2="283" stroke="#cd9c6a" stroke-width="1.2"/>
+<line x1="44" y1="298" x2="816" y2="301" stroke="#cd9c6a" stroke-width="1.2"/>
+<line x1="44" y1="316" x2="816" y2="319" stroke="#cd9c6a" stroke-width="1.2"/>
+<rect x="136" y="230" width="48" height="100" fill="#eceae5" opacity="0.85"/>
+<rect x="143.0" y="90" width="34" height="60" fill="url(#shank)" rx="3"/>
+<rect x="143.0" y="150" width="34" height="176" fill="url(#body)" rx="4"/>
+<line x1="145.0" y1="163.0" x2="175.0" y2="149.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="145.0" y1="178.0" x2="175.0" y2="164.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="145.0" y1="193.0" x2="175.0" y2="179.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="145.0" y1="208.0" x2="175.0" y2="194.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="145.0" y1="223.0" x2="175.0" y2="209.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="145.0" y1="238.0" x2="175.0" y2="224.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="145.0" y1="253.0" x2="175.0" y2="239.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="145.0" y1="268.0" x2="175.0" y2="254.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="145.0" y1="283.0" x2="175.0" y2="269.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="145.0" y1="298.0" x2="175.0" y2="284.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="145.0" y1="313.0" x2="175.0" y2="299.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="206.0" y1="300.0" x2="206.0" y2="180.0" stroke="#f59e0b" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="160.0" y="372.0" font-size="16" fill="#5a676e" text-anchor="middle" font-weight="bold">Upcut</text>
+<text x="160.0" y="396.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">chips lifted up and out</text>
+<text x="160.0" y="418.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">top edge can fuzz or tear</text>
+<rect x="406" y="230" width="48" height="100" fill="#eceae5" opacity="0.85"/>
+<rect x="413.0" y="90" width="34" height="60" fill="url(#shank)" rx="3"/>
+<rect x="413.0" y="150" width="34" height="176" fill="url(#body)" rx="4"/>
+<line x1="415.0" y1="149.0" x2="445.0" y2="163.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="415.0" y1="164.0" x2="445.0" y2="178.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="415.0" y1="179.0" x2="445.0" y2="193.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="415.0" y1="194.0" x2="445.0" y2="208.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="415.0" y1="209.0" x2="445.0" y2="223.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="415.0" y1="224.0" x2="445.0" y2="238.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="415.0" y1="239.0" x2="445.0" y2="253.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="415.0" y1="254.0" x2="445.0" y2="268.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="415.0" y1="269.0" x2="445.0" y2="283.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="415.0" y1="284.0" x2="445.0" y2="298.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="415.0" y1="299.0" x2="445.0" y2="313.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="476.0" y1="210.0" x2="476.0" y2="310.0" stroke="#f59e0b" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="430.0" y="372.0" font-size="16" fill="#5a676e" text-anchor="middle" font-weight="bold">Downcut</text>
+<text x="430.0" y="396.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">chips pushed down into the cut</text>
+<text x="430.0" y="418.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">top edge clean; holds small parts down</text>
+<rect x="676" y="230" width="48" height="100" fill="#eceae5" opacity="0.85"/>
+<rect x="683.0" y="90" width="34" height="60" fill="url(#shank)" rx="3"/>
+<rect x="683.0" y="150" width="34" height="176" fill="url(#body)" rx="4"/>
+<line x1="685.0" y1="149.0" x2="715.0" y2="163.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="685.0" y1="164.0" x2="715.0" y2="178.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="685.0" y1="179.0" x2="715.0" y2="193.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="685.0" y1="194.0" x2="715.0" y2="208.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="685.0" y1="209.0" x2="715.0" y2="223.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="685.0" y1="224.0" x2="715.0" y2="238.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="685.0" y1="239.0" x2="715.0" y2="253.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="685.0" y1="254.0" x2="715.0" y2="268.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="685.0" y1="269.0" x2="715.0" y2="283.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="685.0" y1="298.0" x2="715.0" y2="284.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="685.0" y1="313.0" x2="715.0" y2="299.0" stroke="#4b525b" stroke-width="3" stroke-linecap="round"/>
+<line x1="746.0" y1="220.0" x2="746.0" y2="270.0" stroke="#f59e0b" stroke-width="2.4" marker-end="url(#arrow)"/>
+<line x1="746.0" y1="326.0" x2="746.0" y2="282.0" stroke="#f59e0b" stroke-width="2.4" marker-end="url(#arrow)"/>
+<line x1="670" y1="280" x2="730" y2="280" stroke="#f59e0b" stroke-dasharray="4 3"/>
+<text x="700.0" y="372.0" font-size="16" fill="#5a676e" text-anchor="middle" font-weight="bold">Compression</text>
+<text x="700.0" y="396.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">upcut tip, downcut body</text>
+<text x="700.0" y="418.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">both faces clean, once the cut is deep enough</text>
+<text x="56.0" y="222.0" font-size="13" fill="#5a676e" text-anchor="start" font-weight="normal">top face</text>
+<text x="56.0" y="350.0" font-size="13" fill="#5a676e" text-anchor="start" font-weight="normal">bottom face</text>
+</svg>

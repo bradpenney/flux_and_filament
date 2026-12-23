@@ -419,6 +419,18 @@
         [
           -64.3364,
           44.2483
+        ],
+        [
+          -64.3591,
+          44.2399
+        ],
+        [
+          -64.3485,
+          44.2247
+        ],
+        [
+          -64.3407,
+          44.2285
         ]
       ],
       "nav": [
@@ -432,6 +444,26 @@
           "name": "Reading G-code",
           "pages": [
             "reading_gcode_basics"
+          ]
+        },
+        {
+          "name": "Materials and Cutting",
+          "overview": "materials_and_cutting",
+          "pages": [
+            "router_bits",
+            "feeds_and_speeds"
+          ]
+        },
+        {
+          "name": "CAD/CAM Workflow",
+          "pages": [
+            "cam_basics"
+          ]
+        },
+        {
+          "name": "Machine Control",
+          "pages": [
+            "running_a_job"
           ]
         }
       ]
