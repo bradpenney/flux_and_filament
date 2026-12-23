@@ -1,0 +1,174 @@
+---
+// The Logbook: a signed-in reader's summary of the reading log (worker/index.js keeps it; components/Logbook.astro
+// writes it). The page itself is static: every article, in reading order, is embedded as JSON, and the browser
+// draws the rings, recent reads, the 13-week grid and the topic bars once /api/progress answers.
+// Signed out, it explains the log and offers the sign-in; nothing is fetched.
+import Base from '../layouts/Base.astro';
+import { SECTIONS, type SectionKey } from '../data/sections';
+import { STRUCTURE } from '../data/structure';
+
+const sections = (Object.keys(SECTIONS) as SectionKey[]).map((key) => {
+  const s = STRUCTURE[key];
+  const topics = [...s.topics, ...(s.shelf ? [s.shelf] : [])].map((t) => ({ name: t.name, href: (t.overview ?? t.pages[0]).url, pages: t.pages.map((p) => ({ url: p.url, title: p.title })) }));
+  return { key, name: SECTIONS[key].name, colour: SECTIONS[key].colour, href: `/${key}/`, topics };
+});
+const total = sections.reduce((n, s) => n + s.topics.reduce((m, t) => m + t.pages.length, 0), 0);
+---
+<Base title="Logbook | Flux & Filament" description="Your reading log on Flux & Filament: how much of each section you've read, your most recent reads, and what's next. Shown when you're signed in.">
+  <div class="logbook-page">
+    <header class="logbook-head">
+      <h1>Logbook</h1>
+      <p class="lede logbook-lede">A ship's log records each day's passage. This one records yours: every article you've marked read, across all {sections.length} sections and {total} articles.</p>
+    </header>
+
+    <section class="logbook-signedout" data-pagefind-ignore>
+      <p>The logbook fills in as you mark articles read, and follows you across devices. It needs you to sign in: an emailed one-time code, no password. Every article reads the same without it.</p>
+      <p><a class="deck-add logbook-cta" href="/api/login?next=/logbook/">Sign in to see your logbook</a></p>
+      <p class="logbook-small">What signing in stores, and how to erase it, is in the <a href="/privacy/">privacy notice</a>.</p>
+    </section>
+
+    <div class="logbook-dash" hidden data-pagefind-ignore>
+      <section class="lb-overview" aria-labelledby="lb-overall">
+        <h2 id="lb-overall" class="visually-hidden">Overall</h2>
+        <figure class="lb-ring-big"></figure>
+        <div class="lb-stats">
+          <p class="lb-stat"><span class="lb-num" data-stat="read">0</span> articles logged</p>
+          <p class="lb-stat"><span class="lb-num" data-stat="week">0</span> in the last 7 days</p>
+          <p class="lb-stat"><span class="lb-num" data-stat="days">0</span> days with a log entry</p>
+          <p class="lb-stat"><span class="lb-num" data-stat="topics">0</span> topics finished</p>
+          <p class="lb-who"></p>
+        </div>
+      </section>
+
+      <section aria-labelledby="lb-sections">
+        <h2 id="lb-sections">By section</h2>
+        <div class="lb-sections"></div>
+      </section>
+
+      <div class="lb-two">
+        <section aria-labelledby="lb-recent">
+          <h2 id="lb-recent">Most recent</h2>
+          <ol class="lb-recent"></ol>
+          <p class="lb-empty" hidden>Nothing logged yet. Open any article and press <strong>Mark as read</strong> at the end of it.</p>
+        </section>
+        <section aria-labelledby="lb-tide">
+          <h2 id="lb-tide">The last 13 weeks</h2>
+          <figure class="lb-tide"></figure>
+          <p class="logbook-small">One square a day, darker for more articles logged.</p>
+        </section>
+      </div>
+
+      <section aria-labelledby="lb-topics">
+        <h2 id="lb-topics">Every topic</h2>
+        <div class="lb-topics"></div>
+      </section>
+    </div>
+  </div>
+
+  <script type="application/json" id="lb-data" set:html={JSON.stringify(sections)} />
+  <script is:inline>
+    (() => {
+      let wanted = false;
+      try { wanted = localStorage.getItem('ff-logbook') === '1'; } catch (e) {}
+      const signin = document.querySelector('.logbook-cta');
+      signin.addEventListener('click', () => { try { localStorage.setItem('ff-logbook', '1'); } catch (e) {} });
+      if (!wanted) return;
+      const out = document.querySelector('.logbook-signedout');
+      out.hidden = true;   // signed in, most likely: don't flash the sign-in panel while the log loads
+      const sections = JSON.parse(document.getElementById('lb-data').textContent);
+      const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+      const day = (d) => d.toLocaleDateString('en-CA');   // the reader's own calendar day, YYYY-MM-DD
+      const nice = (iso) => new Date(iso).toLocaleDateString('en-CA', { month: 'long', day: 'numeric', year: 'numeric' });
+      const NS = 'http://www.w3.org/2000/svg';
+
+      // a ring of coloured arcs: parts = [{ value, colour }], out of total
+      const ring = (parts, total, size, stroke, centre, sub) => {
+        const r = (size - stroke) / 2, c = 2 * Math.PI * r;
+        let off = 0, arcs = '';
+        for (const p of parts) {
+          if (!p.value) continue;
+          const len = (p.value / total) * c;
+          arcs += `<circle cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke="${p.colour}" stroke-width="${stroke}" stroke-dasharray="${len} ${c - len}" stroke-dashoffset="${-off}" transform="rotate(-90 ${size / 2} ${size / 2})"/>`;
+          off += len;
+        }
+        return `<svg viewBox="0 0 ${size} ${size}" width="${size}" height="${size}" aria-hidden="true">` +
+          `<circle cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke="var(--rule)" stroke-width="${stroke}"/>${arcs}` +
+          `<text x="50%" y="${sub ? '47%' : '53%'}" text-anchor="middle" class="lb-ring-num">${centre}</text>` +
+          (sub ? `<text x="50%" y="63%" text-anchor="middle" class="lb-ring-sub">${sub}</text>` : '') + '</svg>';
+      };
+
+      fetch('/api/progress', { redirect: 'manual', credentials: 'same-origin', headers: { accept: 'application/json' } })
+        .then((r) => (r.ok && r.headers.get('content-type')?.includes('json') ? r.json() : Promise.reject(r)))
+        .then(({ email, read }) => {
+          document.querySelector('.logbook-signedout').hidden = true;
+          const dash = document.querySelector('.logbook-dash');
+          dash.hidden = false;
+          const title = {}, where = {};
+          for (const s of sections) for (const t of s.topics) for (const p of t.pages) { title[p.url] = p.title; where[p.url] = s; }
+          const logged = Object.entries(read).filter(([u]) => u in title);   // pages since removed don't count
+          const total = Object.keys(title).length;
+
+          // overall ring, one arc per section
+          const parts = sections.map((s) => ({ colour: s.colour, value: logged.filter(([u]) => where[u] === s).length }));
+          const pct = total ? Math.round((logged.length / total) * 100) : 0;
+          const big = document.querySelector('.lb-ring-big');
+          big.innerHTML = ring(parts, total, 220, 22, `${pct}%`, `${logged.length} of ${total}`) +
+            `<figcaption class="visually-hidden">${logged.length} of ${total} articles read, ${pct} percent.</figcaption>`;
+
+          const now = Date.now();
+          const days = new Set(logged.map(([, at]) => day(new Date(at))));
+          let finished = 0;
+          for (const s of sections) for (const t of s.topics) if (t.pages.length && t.pages.every((p) => p.url in read)) finished++;
+          const stat = (k, v) => { dash.querySelector(`[data-stat="${k}"]`).textContent = v; };
+          stat('read', logged.length);
+          stat('week', logged.filter(([, at]) => now - new Date(at) < 7 * 864e5).length);
+          stat('days', days.size);
+          stat('topics', finished);
+          dash.querySelector('.lb-who').textContent = `Signed in as ${email}.`;
+
+          // a card per section: its ring, and the next unread article in reading order
+          dash.querySelector('.lb-sections').innerHTML = sections.map((s) => {
+            const pages = s.topics.flatMap((t) => t.pages);
+            const n = pages.filter((p) => p.url in read).length;
+            const next = pages.find((p) => !(p.url in read));
+            return `<article class="lb-section" style="--mark: ${s.colour}">` +
+              ring([{ value: n, colour: s.colour }], pages.length, 96, 10, `${n}`, `of ${pages.length}`) +
+              `<div><h3><a href="${s.href}">${esc(s.name)}</a></h3>` +
+              (next ? `<p>Next: <a href="${next.url}">${esc(next.title)}</a></p>` : '<p>Every article read.</p>') + '</div></article>';
+          }).join('');
+
+          // most recent, newest first
+          const recent = [...logged].sort((a, b) => b[1].localeCompare(a[1])).slice(0, 10);
+          dash.querySelector('.lb-recent').innerHTML = recent.map(([u, at]) =>
+            `<li><a href="${u}">${esc(title[u])}</a> <span class="lb-meta" style="--mark: ${where[u].colour}">${esc(where[u].name)}, ${nice(at)}</span></li>`).join('');
+          dash.querySelector('.lb-empty').hidden = recent.length > 0;
+
+          // 13 weeks of days, Sunday-topped columns, ending today
+          const perDay = {};
+          for (const [, at] of logged) { const d = day(new Date(at)); perDay[d] = (perDay[d] || 0) + 1; }
+          const today = new Date(); today.setHours(12, 0, 0, 0);
+          const start = new Date(today); start.setDate(start.getDate() - today.getDay() - 7 * 12);
+          const cell = 17, gap = 4, head = 18;
+          let cells = '';
+          for (let i = 0, d = new Date(start); d <= today; i++, d.setDate(d.getDate() + 1)) {
+            const n = perDay[day(d)] || 0;
+            const level = n === 0 ? 0 : n === 1 ? 1 : n <= 3 ? 2 : 3;
+            const x = Math.floor(i / 7) * (cell + gap), y = head + (i % 7) * (cell + gap);
+            if (d.getDate() <= 7 && i % 7 === 0) cells += `<text x="${x}" y="12" class="lb-month">${d.toLocaleDateString('en-CA', { month: 'short' })}</text>`;   // a month's first week
+            cells += `<rect x="${x}" y="${y}" width="${cell}" height="${cell}" rx="2" class="lb-day lb-l${level}"><title>${nice(d.toISOString())}: ${n} logged</title></rect>`;   // noon local, so the date is the right day
+          }
+          const wGrid = 13 * (cell + gap), hGrid = head + 7 * (cell + gap);
+          dash.querySelector('.lb-tide').innerHTML = `<svg viewBox="0 0 ${wGrid} ${hGrid}" width="${wGrid}" height="${hGrid}" role="img" aria-label="Articles logged per day over the last 13 weeks">${cells}</svg>`;
+
+          // every topic, as a bar
+          dash.querySelector('.lb-topics').innerHTML = sections.map((s) =>
+            `<details class="lb-topic-group" style="--mark: ${s.colour}"><summary>${esc(s.name)}</summary><ul>` +
+            s.topics.map((t) => {
+              const n = t.pages.filter((p) => p.url in read).length;
+              return `<li><a href="${t.href}">${esc(t.name)}</a><span class="lb-bar" role="img" aria-label="${n} of ${t.pages.length} read"><span style="width: ${t.pages.length ? (n / t.pages.length) * 100 : 0}%"></span></span><span class="lb-count">${n}/${t.pages.length}</span></li>`;
+            }).join('') + '</ul></details>').join('');
+        })
+        .catch(() => { out.hidden = false; signin.textContent = 'Sign in again to see your logbook'; });
+    })();
+  </script>
+</Base>
