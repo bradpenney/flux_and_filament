@@ -138,7 +138,11 @@ def section_chart(key: str, sec: dict, W: int = 0, H: int = 0, sid: str = "") ->
     BACKGROUND[(key, sid)] = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">'
                               + "".join(parts) + "</svg>\n")
     parts = [f'<defs><clipPath id="{clip_frame}"><rect x="{view.inset}" y="{view.inset}" width="{w - 2 * view.inset}" height="{h - 2 * view.inset}"/></clipPath></defs>',
-             f'<image href="/charts/{key}{sid}.svg" x="0" y="0" width="{w}" height="{h}"/>']
+             # a plain water-and-land silhouette under the cached image, so the map still reads where a network
+             # blocks or rewrites /charts/ (Brad's work network, 2026-12-24); the image paints over it when it loads
+             f'<rect width="{w}" height="{h}" fill="{WATER}"/>',
+             f'<path d="{" ".join(path(l, 6) for l in coast)}" fill="{LAND}" fill-rule="evenodd" stroke="{INK}" stroke-width="1" clip-path="url(#{clip_frame})"/>',
+             f'<image href="/charts/{key}{sid}.svg" x="0" y="0" width="{w}" height="{h}" onerror="this.remove()"/>']  # no broken-image icon over the fallback
 
     boxes = []  # placed names, and the buoys they must not cover
     for (x, y) in centres:

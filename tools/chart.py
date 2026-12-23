@@ -82,7 +82,10 @@ def build(v: View, sid: str = "", cartouche: bool = True) -> tuple[str, str]:
     background = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {v.w} {v.h}" width="{v.w}" height="{v.h}">'
                   + "".join(body) + "</svg>\n")
     body = [f'<defs><clipPath id="chart-frame{sid}"><rect x="{v.inset}" y="{v.inset}" width="{v.w - 2 * v.inset}" height="{v.h - 2 * v.inset}"/></clipPath></defs>',
-            f'<image href="/charts/home{sid}.svg" x="0" y="0" width="{v.w}" height="{v.h}"/>']
+            # fallback silhouette under the cached image, for networks that block /charts/ (see tools/maps.py)
+            f'<rect width="{v.w}" height="{v.h}" fill="{WATER}"/>',
+            f'<path d="{" ".join(path(l, 6) for l in coast)}" fill="{LAND}" fill-rule="evenodd" stroke="{INK}" stroke-width="1" clip-path="url(#chart-frame{sid})"/>',
+            f'<image href="/charts/home{sid}.svg" x="0" y="0" width="{v.w}" height="{v.h}" onerror="this.remove()"/>']
 
     # recommended voyage: Electronics to Radio, through open water
     by_href = {i[1]: i for i in isles}

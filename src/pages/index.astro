@@ -32,7 +32,7 @@ const calcList = `${calcNames.slice(0, -1).join(', ')} and ${calcNames.at(-1)}`;
           const st = STRUCTURE[key];
           return (
             <li class="legend-entry" style={`--mark: ${s.colour}`}>
-              <a class="legend-thumb" href={`/${key}/`} tabindex="-1" aria-hidden="true"><img src={`/charts/${key}.svg`} alt="" loading="lazy" /></a>
+              <a class="legend-thumb" href={`/${key}/`} tabindex="-1" aria-hidden="true"><img src={`/charts/${key}.svg`} alt="" loading="lazy" onerror="this.remove()" /></a>
               <h3><a href={`/${key}/`}>{s.name}</a></h3>
               <p class="legend-text">{s.blurb}</p>
               <p class="legend-meta">{st.topics.length} {st.topics.length === 1 ? 'topic' : 'topics'}, {count(st)} articles</p>
