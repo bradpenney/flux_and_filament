@@ -3,8 +3,10 @@
 // framework: each one is a <div class="calc" data-calc="..."> already in the HTML.
 ---
 <script>
+  // significant figures, not decimal places: toLocaleString alone keeps three decimals, so 0.0002 read as 0
   const fmt = (n: number, digits = 3) =>
-    (Math.abs(n) >= 1000 ? Math.round(n).toLocaleString('en-CA') : Number(n.toPrecision(digits)).toLocaleString('en-CA')).replace('-', '−');
+    (Math.abs(n) >= 1000 ? Math.round(n).toLocaleString('en-CA') : n.toLocaleString('en-CA', { maximumSignificantDigits: digits })).replace('-', '−');
+  const watts = (p: number) => (p >= 1 ? `${fmt(p)} W` : p >= 1e-3 ? `${fmt(p * 1e3)} mW` : `${fmt(p * 1e6)} µW`);
   const signed = (n: number) => (n > 0 ? '+' : '') + fmt(n);
 
   // The article's rule of thumb for a total: built from 3 dB (x2) and 10 dB (x10) steps.
@@ -51,8 +53,8 @@
       const rule = thumb(total);
       out.innerHTML =
         `<span class="calc-sum">${dbs.length > 1 ? `${sum} = ` : 'Total '}<strong>${signed(total)} dB</strong></span>` +
-        `<span class="calc-result">${fmt(p0)} W becomes <strong>${fmt(p1)} W</strong></span>` +
-        `<span class="calc-note">Exactly ×${fmt(ratio)}${rule ? `; by the anchors, ${rule}` : ''}. In dBm, ${signed(dbm(p0))} dBm becomes ${signed(dbm(p1))} dBm.</span>`;
+        `<span class="calc-result">${watts(p0)} becomes <strong>${watts(p1)}</strong></span>` +
+        `<span class="calc-note">The formula gives ×${fmt(ratio)}${rule ? `; by the anchors, ${rule}` : ''}. In dBm, ${signed(dbm(p0))} dBm becomes ${signed(dbm(p1))} dBm.</span>`;
     }
 
     calc.querySelector('.calc-add')!.addEventListener('click', () => { addStage(`stage ${n + 1}`, 0); update(); });
@@ -68,7 +70,6 @@
   const num = (root: Element, id: string) => parseFloat((root.querySelector<HTMLInputElement>(`#${id}`)!).value);
   const ohms = (r: number) => (r >= 1e6 ? `${fmt(r / 1e6)} MΩ` : r >= 1e3 ? `${fmt(r / 1e3)} kΩ` : `${fmt(r)} Ω`);
   const amps = (i: number) => (Math.abs(i) >= 1 ? `${fmt(i)} A` : Math.abs(i) >= 1e-3 ? `${fmt(i * 1e3)} mA` : `${fmt(i * 1e6)} µA`);
-  const watts = (p: number) => (p >= 1 ? `${fmt(p)} W` : p >= 1e-3 ? `${fmt(p * 1e3)} mW` : `${fmt(p * 1e6)} µW`);
   const metres = (m: number) => (m >= 1 ? `${fmt(m)} m` : `${fmt(m * 100)} cm`);
   // the next E12 value at or above r: rounding up keeps the current at or below the target
   function e12Up(r: number) {
