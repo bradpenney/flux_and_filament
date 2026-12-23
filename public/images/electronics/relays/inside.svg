@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Two views of a relay. A copper-wound coil sits under a pivoting iron armature held up by a spring; the armature carries the common contact, COM. With the coil off, the spring holds COM against the normally closed contact, NC. With current in the coil, its magnetic field pulls the armature down, and COM moves to the normally open contact, NO.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="880" height="360" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">A relay: a coil that moves a switch</text>
+<text x="230.0" y="80.0" font-size="14" fill="#5a676e" text-anchor="middle" font-weight="bold">Coil off: the spring holds COM on NC</text>
+<text x="680.0" y="80.0" font-size="14" fill="#932821" text-anchor="middle" font-weight="bold">Coil on: the field pulls COM to NO</text>
+<rect x="100" y="210" width="70" height="90" rx="6" fill="#b8bfca" stroke="#a7a298" stroke-width="2"/>
+<line x1="96" y1="218" x2="174" y2="222" stroke="#c05621" stroke-width="4" stroke-linecap="round"/>
+<line x1="96" y1="229" x2="174" y2="233" stroke="#c05621" stroke-width="4" stroke-linecap="round"/>
+<line x1="96" y1="240" x2="174" y2="244" stroke="#c05621" stroke-width="4" stroke-linecap="round"/>
+<line x1="96" y1="251" x2="174" y2="255" stroke="#c05621" stroke-width="4" stroke-linecap="round"/>
+<line x1="96" y1="262" x2="174" y2="266" stroke="#c05621" stroke-width="4" stroke-linecap="round"/>
+<line x1="96" y1="273" x2="174" y2="277" stroke="#c05621" stroke-width="4" stroke-linecap="round"/>
+<line x1="96" y1="284" x2="174" y2="288" stroke="#c05621" stroke-width="4" stroke-linecap="round"/>
+<text x="135.0" y="322.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="bold">coil</text>
+<text x="135.0" y="340.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">no current</text>
+<line x1="90" y1="190" x2="290" y2="152" stroke="#7d8d95" stroke-width="9" stroke-linecap="round"/>
+<circle cx="90" cy="190" r="6" fill="#c1bcb3"/>
+<text x="180.0" y="156.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="bold">armature</text>
+<polyline points="230,110 238,117 222,123 238,130 222,137 238,143 222,150 238,157 230,159" fill="none" stroke="#a7a298" stroke-width="2"/>
+<line x1="214" y1="110" x2="246" y2="110" stroke="#a7a298" stroke-width="3"/>
+<text x="244.0" y="124.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="bold">spring</text>
+<line x1="285" y1="142" x2="350" y2="142" stroke="#a7a298" stroke-width="3"/>
+<circle cx="290" cy="142" r="5" fill="#6cc893" stroke="#a7a298"/>
+<text x="358.0" y="147.0" font-size="14" fill="#2b7048" text-anchor="start" font-weight="bold">NC</text>
+<line x1="285" y1="192" x2="350" y2="192" stroke="#a7a298" stroke-width="3"/>
+<circle cx="290" cy="192" r="5" fill="#73848d" stroke="#a7a298"/>
+<text x="358.0" y="197.0" font-size="14" fill="#5a676e" text-anchor="start" font-weight="bold">NO</text>
+<text x="276.0" y="174.0" font-size="12" fill="#5a676e" text-anchor="end" font-weight="bold">COM</text>
+<circle cx="290" cy="152" r="6" fill="#48bb78" stroke="#a7a298"/>
+<rect x="550" y="210" width="70" height="90" rx="6" fill="#b8bfca" stroke="#a7a298" stroke-width="2"/>
+<line x1="546" y1="218" x2="624" y2="222" stroke="#c05621" stroke-width="4" stroke-linecap="round"/>
+<line x1="546" y1="229" x2="624" y2="233" stroke="#c05621" stroke-width="4" stroke-linecap="round"/>
+<line x1="546" y1="240" x2="624" y2="244" stroke="#c05621" stroke-width="4" stroke-linecap="round"/>
+<line x1="546" y1="251" x2="624" y2="255" stroke="#c05621" stroke-width="4" stroke-linecap="round"/>
+<line x1="546" y1="262" x2="624" y2="266" stroke="#c05621" stroke-width="4" stroke-linecap="round"/>
+<line x1="546" y1="273" x2="624" y2="277" stroke="#c05621" stroke-width="4" stroke-linecap="round"/>
+<line x1="546" y1="284" x2="624" y2="288" stroke="#c05621" stroke-width="4" stroke-linecap="round"/>
+<text x="585.0" y="322.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="bold">coil</text>
+<text x="585.0" y="340.0" font-size="12" fill="#932821" text-anchor="middle" font-weight="bold">71.4 mA flowing</text>
+<ellipse cx="585" cy="202" rx="44" ry="10" fill="none" stroke="#f59e0b" stroke-width="1.6" stroke-dasharray="4 4"/>
+<ellipse cx="585" cy="202" rx="60" ry="15" fill="none" stroke="#f59e0b" stroke-width="1.6" stroke-dasharray="4 4"/>
+<line x1="540" y1="190" x2="740" y2="182" stroke="#7d8d95" stroke-width="9" stroke-linecap="round"/>
+<circle cx="540" cy="190" r="6" fill="#c1bcb3"/>
+<text x="630.0" y="178.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="bold">armature</text>
+<polyline points="680,110 688,119 672,129 688,138 672,147 688,156 672,166 688,175 680,180" fill="none" stroke="#a7a298" stroke-width="2"/>
+<line x1="664" y1="110" x2="696" y2="110" stroke="#a7a298" stroke-width="3"/>
+<text x="694.0" y="124.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="bold">spring</text>
+<line x1="735" y1="142" x2="800" y2="142" stroke="#a7a298" stroke-width="3"/>
+<circle cx="740" cy="142" r="5" fill="#73848d" stroke="#a7a298"/>
+<text x="808.0" y="147.0" font-size="14" fill="#5a676e" text-anchor="start" font-weight="bold">NC</text>
+<line x1="735" y1="192" x2="800" y2="192" stroke="#a7a298" stroke-width="3"/>
+<circle cx="740" cy="192" r="5" fill="#6cc893" stroke="#a7a298"/>
+<text x="808.0" y="197.0" font-size="14" fill="#2b7048" text-anchor="start" font-weight="bold">NO</text>
+<text x="726.0" y="170.0" font-size="12" fill="#5a676e" text-anchor="end" font-weight="bold">COM</text>
+<circle cx="740" cy="182" r="6" fill="#48bb78" stroke="#a7a298"/>
+</svg>

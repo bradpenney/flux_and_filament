@@ -96,6 +96,7 @@
             "resistor_types",
             "diodes_and_leds",
             "transistors",
+            "relays",
             "vacuum_tubes",
             "temperature_sensors",
             "package_types"

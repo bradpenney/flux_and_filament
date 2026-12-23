@@ -262,7 +262,7 @@ On large signals the transistor is being driven out of its linear active region 
 
 ## What's Next
 
-Before the transistor, the same jobs were done by glass tubes with the air pumped out. **[Vacuum Tubes](/electronics/vacuum_tubes/)** shows how a heated cathode and a wire grid make a voltage-controlled amplifier, why it behaves so like a FET, and why tubes are still made.
+A transistor switches electrically. **[Relays](/electronics/relays/)** switch mechanically: a coil moves real contacts, so the controlling circuit and the load share no wire, and the load can be AC or DC.
 
 ## Further Reading
 

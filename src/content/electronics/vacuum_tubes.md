@@ -15,7 +15,7 @@ deck:
 <!-- Converted from exploring_electronics/docs/vacuum_tubes.md by tools/convert.py. -->
 
 :::about
-This article is in the **Components** topic. It builds on [Diodes and LEDs](/electronics/diodes_and_leds/) and [Transistors](/electronics/transistors/), especially the field-effect transistor. No other prior knowledge required.
+This article is in the **Components** topic. It follows [Relays](/electronics/relays/) and builds on [Diodes and LEDs](/electronics/diodes_and_leds/) and [Transistors](/electronics/transistors/), especially the field-effect transistor. No other prior knowledge required.
 :::
 
 The `12AX7` is a small glass tube that RCA released in 1947, the same year the transistor was invented. It's still in production. Before it amplifies anything, its heater draws 300 mA at 6.3 V, nearly 2 W spent just keeping it hot, and it wants up to 300 V on one of its electrodes. A transistor doing a similar job needs no heater, runs from a few volts, and costs a fraction as much. Yet new guitar amplifiers are still built around 12AX7s, and high-power radio transmitters still use tubes.

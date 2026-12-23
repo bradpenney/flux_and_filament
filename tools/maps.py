@@ -205,7 +205,8 @@ def section_chart(key: str, sec: dict, W: int = 0, H: int = 0, sid: str = "") ->
 def topic_map(key: str, t: dict) -> str:
     """One row per stage (wrapping past PER stops). Each row starts under the
     column where the last one ended, where it fits, so the route drops
-    straight down. A stop's title hangs below and to the right of it, clear of
+    straight down; a row too long for that starts at the nearer edge, and the
+    route takes one diagonal leg to it. A stop's title hangs below and to the right of it, clear of
     both the row's line and the drop; stage labels sit on the side the row
     runs toward."""
     PER = 4
@@ -232,7 +233,9 @@ def topic_map(key: str, t: dict) -> str:
                     begin, way = end, d
                     break
             else:
-                raise SystemExit(f"{t['name']}: stage of {k} cannot start under column {end}; maps.py needs a rule for it")
+                # a row too long to start under the last stop (a full row after a short one): start it at the
+                # edge nearer that stop and run it across, so the route takes one diagonal leg down to it
+                begin, way = (0, 1) if end < (PER - 1) / 2 else (PER - 1, -1)
         cols = [begin + way * i for i in range(k)]
         end = cols[-1]
         y = top + r * row_h
@@ -252,7 +255,7 @@ def topic_map(key: str, t: dict) -> str:
             if a[4] == b[4]:
                 d += f" L {b[0]:.1f},{b[1]:.1f}"
             else:
-                d += f" L {b[0]:.1f},{b[1]:.1f}"  # always the same column: see the layout rule
+                d += f" L {b[0]:.1f},{b[1]:.1f}"  # straight down, or one diagonal leg where a full row follows a short one
         parts.append(f'<path d="{d}" fill="none" stroke="{INK}" stroke-width="1.6" stroke-dasharray="9 5"/>')
     for x, y, anchor, text in labels:
         parts.append(f'<text class="stage-name halo" x="{x:.0f}" y="{y:.0f}" text-anchor="{anchor}">{escape(text)}</text>'

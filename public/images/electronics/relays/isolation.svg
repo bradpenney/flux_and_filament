@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Two circuits side by side, separated by a dashed line. On the left, an Arduino pin drives a transistor through a 1 kilohm resistor; the transistor switches the relay's 5 volt coil, 70 ohms drawing 71.4 milliamps, with a flyback diode across it. On the right, a 12 volt supply feeds a lamp through the relay's COM and NO contacts. No wire crosses between the two sides; only the coil's magnetic field reaches the contacts.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="880" height="380" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">Two circuits, joined only by a magnetic field</text>
+<line x1="470" y1="70" x2="470" y2="360" stroke="#73848d" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="240.0" y="80.0" font-size="14" fill="#932821" text-anchor="middle" font-weight="bold">Control side: 5 V, the Arduino</text>
+<text x="690.0" y="80.0" font-size="14" fill="#8d5b06" text-anchor="middle" font-weight="bold">Load side: 12 V, a lamp</text>
+<rect x="50" y="250" width="90" height="60" rx="6" fill="#accdeb" stroke="#a7a298"/>
+<text x="95.0" y="276.0" font-size="13" fill="#434d52" text-anchor="middle" font-weight="bold">Arduino</text>
+<text x="95.0" y="294.0" font-size="12" fill="#434c51" text-anchor="middle" font-weight="normal">pin 7</text>
+<line x1="140" y1="280" x2="234" y2="280" stroke="#a7a298" stroke-width="2.5"/>
+<text x="187.0" y="272.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">1 kΩ</text>
+<circle cx="260" cy="280" r="26" fill="none" stroke="#a7a298" stroke-width="2"/>
+<line x1="234" y1="280" x2="248" y2="280" stroke="#a7a298" stroke-width="2.5"/>
+<line x1="248" y1="264" x2="248" y2="296" stroke="#a7a298" stroke-width="2.5"/>
+<line x1="248" y1="272" x2="268" y2="258" stroke="#a7a298" stroke-width="2.5"/>
+<line x1="248" y1="288" x2="268" y2="302" stroke="#a7a298" stroke-width="2.5"/>
+<text x="292.0" y="300.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">transistor</text>
+<line x1="268" y1="258" x2="268" y2="250" stroke="#a7a298" stroke-width="2.5"/>
+<line x1="268" y1="250" x2="440" y2="250" stroke="#a7a298" stroke-width="2.5"/>
+<line x1="268" y1="302" x2="268" y2="345" stroke="#a7a298" stroke-width="2.5"/>
+<line x1="95" y1="310" x2="95" y2="345" stroke="#a7a298" stroke-width="2.5"/>
+<line x1="95" y1="345" x2="268" y2="345" stroke="#a7a298" stroke-width="2.5"/>
+<text x="180.0" y="362.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">0 V (Arduino GND)</text>
+<line x1="330" y1="110" x2="440" y2="110" stroke="#a7a298" stroke-width="2.5"/>
+<text x="326.0" y="114.0" font-size="12" fill="#5a676e" text-anchor="end" font-weight="bold">+5 V</text>
+<line x1="392" y1="110" x2="392" y2="140" stroke="#a7a298" stroke-width="2.5"/>
+<line x1="392" y1="230" x2="392" y2="250" stroke="#a7a298" stroke-width="2.5"/>
+<rect x="372" y="140" width="40" height="90" rx="5" fill="#b8bfca" stroke="#a7a298"/>
+<line x1="368" y1="148" x2="416" y2="152" stroke="#c05621" stroke-width="4" stroke-linecap="round"/>
+<line x1="368" y1="162" x2="416" y2="166" stroke="#c05621" stroke-width="4" stroke-linecap="round"/>
+<line x1="368" y1="176" x2="416" y2="180" stroke="#c05621" stroke-width="4" stroke-linecap="round"/>
+<line x1="368" y1="190" x2="416" y2="194" stroke="#c05621" stroke-width="4" stroke-linecap="round"/>
+<line x1="368" y1="204" x2="416" y2="208" stroke="#c05621" stroke-width="4" stroke-linecap="round"/>
+<line x1="368" y1="218" x2="416" y2="222" stroke="#c05621" stroke-width="4" stroke-linecap="round"/>
+<text x="320.0" y="186.0" font-size="12" fill="#5a676e" text-anchor="end" font-weight="bold">coil</text>
+<text x="320.0" y="202.0" font-size="12" fill="#5a676e" text-anchor="end" font-weight="normal">70 Ω, 71.4 mA</text>
+<line x1="440" y1="110" x2="440" y2="172" stroke="#a7a298" stroke-width="2.5"/>
+<line x1="440" y1="192" x2="440" y2="250" stroke="#a7a298" stroke-width="2.5"/>
+<polygon points="430,192 450,192 440,174" fill="#c1bcb3"/>
+<line x1="430" y1="173" x2="450" y2="173" stroke="#a7a298" stroke-width="2.5"/>
+<text x="440.0" y="270.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">flyback diode</text>
+<path d="M 470 145 A 40 40 0 0 1 470 225" fill="none" stroke="#f59e0b" stroke-width="1.6" stroke-dasharray="4 4"/>
+<path d="M 470 129 A 56 56 0 0 1 470 241" fill="none" stroke="#f59e0b" stroke-width="1.6" stroke-dasharray="4 4"/>
+<text x="470.0" y="380.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">no wire crosses this line</text>
+<rect x="760" y="190" width="70" height="80" rx="6" fill="#fbd89d" stroke="#a7a298"/>
+<text x="795.0" y="226.0" font-size="14" fill="#4c575d" text-anchor="middle" font-weight="bold">12 V</text>
+<text x="795.0" y="244.0" font-size="12" fill="#4c575d" text-anchor="middle" font-weight="normal">supply</text>
+<line x1="795" y1="190" x2="795" y2="130" stroke="#a7a298" stroke-width="2.5"/>
+<line x1="795" y1="130" x2="560" y2="130" stroke="#a7a298" stroke-width="2.5"/>
+<circle cx="560" cy="130" r="5" fill="#c1bcb3"/>
+<text x="560.0" y="118.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="bold">COM</text>
+<line x1="560" y1="130" x2="600" y2="160" stroke="#a7a298" stroke-width="2.5"/>
+<circle cx="604" cy="166" r="5" fill="#48bb78" stroke="#a7a298"/>
+<text x="604.0" y="190.0" font-size="12" fill="#2b7048" text-anchor="middle" font-weight="bold">NO</text>
+<line x1="604" y1="166" x2="680" y2="166" stroke="#a7a298" stroke-width="2.5"/>
+<line x1="680" y1="166" x2="680" y2="220" stroke="#a7a298" stroke-width="2.5"/>
+<circle cx="680" cy="240" r="20" fill="#d9d5cb" stroke="#a7a298" stroke-width="2"/>
+<line x1="666" y1="226" x2="694" y2="254" stroke="#a7a298" stroke-width="2.5"/>
+<line x1="694" y1="226" x2="666" y2="254" stroke="#a7a298" stroke-width="2.5"/>
+<text x="680.0" y="290.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">lamp</text>
+<line x1="680" y1="260" x2="680" y2="320" stroke="#a7a298" stroke-width="2.5"/>
+<line x1="680" y1="320" x2="795" y2="320" stroke="#a7a298" stroke-width="2.5"/>
+<line x1="795" y1="320" x2="795" y2="270" stroke="#a7a298" stroke-width="2.5"/>
+</svg>

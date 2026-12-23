@@ -1,7 +1,7 @@
 ---
 date: "2026-10-02 23:00"
 title: "Components: The Parts on the Bench"
-description: "The Components articles in reading order: resistors, diodes and LEDs, transistors, vacuum tubes, temperature sensors, and the physical packages parts come in."
+description: "The Components articles in reading order: resistors, diodes and LEDs, transistors, relays, vacuum tubes, temperature sensors, and the packages parts come in."
 heading: "Components"
 kind: topic
 section: electronics
@@ -32,7 +32,7 @@ Resistors come first, because nearly every circuit in this section has at least 
 
 ## 2. Valves for Current
 
-These three parts control which way current flows, or how much of it.
+These four parts control which way current flows, how much of it, or whether it flows at all.
 
 :::cards
 - [Diodes and LEDs](/electronics/diodes_and_leds/)
@@ -42,6 +42,10 @@ These three parts control which way current flows, or how much of it.
 - [Transistors](/electronics/transistors/)
 
   small currents controlling large ones, as switches and amplifiers
+
+- [Relays](/electronics/relays/)
+
+  a coil that moves a separate switch: COM, NO and NC, coil and contact ratings, and relay or transistor
 
 - [Vacuum Tubes](/electronics/vacuum_tubes/)
 

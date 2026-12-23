@@ -175,6 +175,11 @@
               "url": "/electronics/transistors/"
             },
             {
+              "title": "Relays",
+              "slug": "relays",
+              "url": "/electronics/relays/"
+            },
+            {
               "title": "Vacuum Tubes",
               "slug": "vacuum_tubes",
               "url": "/electronics/vacuum_tubes/"
@@ -205,6 +210,7 @@
               "slugs": [
                 "diodes_and_leds",
                 "transistors",
+                "relays",
                 "vacuum_tubes"
               ]
             },
