@@ -37,6 +37,10 @@ How a 3D model on screen becomes the moves a printer runs, and what decides how 
 
   walls, solid shells, sparse infill and supports: what a slicer decides for every layer, and the G-code it writes
 
+- [Orientation and Supports](/printing/orientation_and_supports/)
+
+  which way up a part prints: strength, supports, plate contact and clean faces, and what auto-orient weighs
+
 - [First Print and Calibration](/printing/first_print/)
 
   what the printer checks before it starts, why the first layer's height matters to a tenth of a millimetre, and how to judge it

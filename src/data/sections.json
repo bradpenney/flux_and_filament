@@ -460,14 +460,19 @@
         },
         {
           "name": "CAD/CAM Workflow",
+          "overview": "cad_cam_workflow",
           "pages": [
-            "cam_basics"
+            "cam_basics",
+            "v_carving"
           ]
         },
         {
           "name": "Machine Control",
+          "overview": "machine_control",
           "pages": [
-            "running_a_job"
+            "workholding_and_surfacing",
+            "running_a_job",
+            "probing_and_tool_changes"
           ]
         },
         {
@@ -517,6 +522,7 @@
             "how_fdm_printing_works",
             "filament_materials",
             "slicing",
+            "orientation_and_supports",
             "first_print"
           ]
         },

@@ -151,7 +151,7 @@ You're cutting a round hole with an inside profile and want climb milling, spind
 
 ## What's Next
 
-The file is written; the next step is the machine. **[Running a Job](/cnc/running_a_job/)** takes a G-code file from loaded to finished in Universal Gcode Sender: homing, zeroing, checking, starting, pausing, and stopping safely.
+A profile or pocket cuts at a fixed depth. **[V-Carving](/cnc/v_carving/)** turns that around, running a V-bit down the middle of each shape and varying its depth so the groove's width follows the drawing.
 
 ## Further Reading
 
@@ -170,4 +170,6 @@ The file is written; the next step is the machine. **[Running a Job](/cnc/runnin
 
 - [Feeds and Speeds](/cnc/feeds_and_speeds/) — the spindle speed and feed rates that go into a Tool Controller
 - [Router Bits](/cnc/router_bits/) — the bit whose radius every offset is built from
+- [V-Carving](/cnc/v_carving/) — an operation whose depth changes along the path
+- [Workholding and Surfacing](/cnc/workholding_and_surfacing/) — the clamps the model doesn't know about, and the spoilboard under the stock
 - [Slicing](/printing/slicing/) — the same planning job for a 3D printer, in 3D Printing

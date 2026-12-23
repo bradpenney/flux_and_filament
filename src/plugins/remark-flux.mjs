@@ -17,6 +17,7 @@ import { readFileSync } from 'node:fs';
 import { basename, dirname, join } from 'node:path';
 import { visit, SKIP } from 'unist-util-visit';
 import { CALCS } from './calcs.mjs';
+import { MARK } from './ec-annotations.mjs';
 
 const LABELS = { tip: 'Tip', warning: 'Warning', danger: 'Danger', info: 'Info', question: 'Question', example: 'Example', abstract: 'Summary' };
 
@@ -42,9 +43,30 @@ function flashcards(deck) {
   ];
 }
 
+// A code block whose lines end in `; (1)`, `; (2)`... is annotated by the ordered list right after it.
+// Pair them: the block gets an id in its meta for ec-annotations.mjs, the list and its items get the ids
+// the badges link to. A marked block without a matching list stops the build.
+function annotate(tree, file) {
+  let k = 0;
+  visit(tree, 'code', (node, index, parent) => {
+    const marks = (node.value ?? '').split('\n').map((l) => l.match(MARK)?.[1]).filter(Boolean);
+    if (!marks.length) return;
+    const list = parent.children[index + 1];
+    const want = marks.map((_, i) => String(i + 1)).join(',');
+    if (list?.type !== 'list' || !list.ordered || list.children.length !== marks.length || marks.join(',') !== want) {
+      throw new Error(`${file.path}: code block marks (${marks.join(',')}) need an ordered list of ${marks.length} right after it`);
+    }
+    const id = `note-${++k}`;
+    node.meta = `${node.meta ?? ''} annotations="${id}"`.trim();
+    list.data = { ...list.data, hProperties: { className: ['annotations'], id } };
+    list.children.forEach((item, i) => { item.data = { ...item.data, hProperties: { id: `${id}-${i + 1}` } }; });
+  });
+}
+
 export default function remarkFlux() {
   return (tree, file) => {
     const fm = file.data.astro?.frontmatter ?? {};
+    annotate(tree, file);
     visit(tree, (node, index, parent) => {
       if (node.type === 'textDirective') {
         parent.children.splice(index, 1, text(':' + node.name), ...(node.children ?? []));

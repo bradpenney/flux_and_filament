@@ -171,7 +171,7 @@ Doubling the density doubles the infill: 2.65 + 0.92 ≈ **3.57 cm³**, about 35
 
 ## What's Next
 
-A sliced file is ready to print. **[First Print and Calibration](/printing/first_print/)** covers what the A1 mini checks before its first layer, and how to judge a first print.
+The slicer finds the overhangs, but which way up the part sits decides how many there are. **[Orientation and Supports](/printing/orientation_and_supports/)** weighs strength, supports, plate contact and clean faces, and what Bambu Studio's auto-orient does and doesn't consider.
 
 ## Further Reading
 
@@ -183,6 +183,7 @@ A sliced file is ready to print. **[First Print and Calibration](/printing/first
 **Related Articles**
 
 - [How FDM Printing Works](/printing/how_fdm_printing_works/) — lines, layers and overhangs, the problems slicing solves
+- [Orientation and Supports](/printing/orientation_and_supports/) — choosing which way up, and the support settings that remain
 - [Filament Materials](/printing/filament_materials/) — the volumetric speed limits behind the profile's speeds
 - [Reading G-code](/cnc/reading_gcode_basics/) — the language the slicer writes, from the CNC side
 - [CAM Basics](/cnc/cam_basics/) — the CNC router's slicer: FreeCAD planning where a cutter's centre goes

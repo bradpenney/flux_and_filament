@@ -864,42 +864,68 @@
         },
         {
           "name": "CAD/CAM Workflow",
-          "overview": null,
+          "overview": {
+            "title": "CAD/CAM Workflow",
+            "slug": "cad_cam_workflow",
+            "url": "/cnc/cad_cam_workflow/"
+          },
           "pages": [
             {
               "title": "CAM Basics",
               "slug": "cam_basics",
               "url": "/cnc/cam_basics/"
+            },
+            {
+              "title": "V-Carving",
+              "slug": "v_carving",
+              "url": "/cnc/v_carving/"
             }
           ],
-          "lede": "",
-          "summary": "A model has no bit in it. CAM decides where the bit's centre travels: which side of the line, how deep each pass, which way around, and what holds the part.",
+          "lede": "A drawing has no bit in it; this topic is about turning one into a toolpath. CAM (computer-aided manufacturing) software decides where the bit's centre travels and how deep it goes, and writes the G-code. Both articles use FreeCAD's CAM workbench, which is free and open source: first the plan every operation shares, then a kind of cut whose depth changes as it goes.",
+          "summary": "A drawing has no bit in it; this topic is about turning one into a toolpath.",
           "stages": [
             {
-              "name": "CAD/CAM Workflow",
+              "name": "Planning the Cut",
               "slugs": [
-                "cam_basics"
+                "cam_basics",
+                "v_carving"
               ]
             }
           ]
         },
         {
           "name": "Machine Control",
-          "overview": null,
+          "overview": {
+            "title": "Machine Control",
+            "slug": "machine_control",
+            "url": "/cnc/machine_control/"
+          },
           "pages": [
+            {
+              "title": "Workholding and Surfacing",
+              "slug": "workholding_and_surfacing",
+              "url": "/cnc/workholding_and_surfacing/"
+            },
             {
               "title": "Running a Job",
               "slug": "running_a_job",
               "url": "/cnc/running_a_job/"
+            },
+            {
+              "title": "Probing and Tool Changes",
+              "slug": "probing_and_tool_changes",
+              "url": "/cnc/probing_and_tool_changes/"
             }
           ],
-          "lede": "",
-          "summary": "GRBL is always in one state, and every control in Universal Gcode Sender moves it to another. Home, zero, check, run, pause and stop without losing position.",
+          "lede": "The G-code file is finished; this topic is about the machine that runs it. It follows a job at the machine: holding the stock still on a flat spoilboard, then, in Universal Gcode Sender (UGS) Platform talking to a GRBL controller, the states the controller moves through from power-on to the last line, and the touch plate that finds Z for every bit a job uses.",
+          "summary": "The G-code file is finished; this topic is about the machine that runs it.",
           "stages": [
             {
-              "name": "Machine Control",
+              "name": "At the Machine",
               "slugs": [
-                "running_a_job"
+                "workholding_and_surfacing",
+                "running_a_job",
+                "probing_and_tool_changes"
               ]
             }
           ]
@@ -955,6 +981,11 @@
               "url": "/printing/slicing/"
             },
             {
+              "title": "Orientation and Supports",
+              "slug": "orientation_and_supports",
+              "url": "/printing/orientation_and_supports/"
+            },
+            {
               "title": "First Print and Calibration",
               "slug": "first_print",
               "url": "/printing/first_print/"
@@ -974,6 +1005,7 @@
               "name": "From Model to Part",
               "slugs": [
                 "slicing",
+                "orientation_and_supports",
                 "first_print"
               ]
             }

@@ -6,6 +6,7 @@ import { readFileSync } from 'node:fs';
 // Shiki has no G-code grammar: ours colours G words, M words, axes and comments
 const gcode = JSON.parse(readFileSync(new URL('./src/grammars/gcode.tmLanguage.json', import.meta.url), 'utf8'));
 import { pluginLineNumbers } from '@expressive-code/plugin-line-numbers';
+import { pluginAnnotations } from './src/plugins/ec-annotations.mjs';
 import remarkDirective from 'remark-directive';
 import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
@@ -19,7 +20,7 @@ export default defineConfig({
     expressiveCode({
       themes: ['github-light'],
       shiki: { langs: [gcode] },
-      plugins: [pluginLineNumbers()],
+      plugins: [pluginLineNumbers(), pluginAnnotations()],
       defaultProps: { showLineNumbers: true, wrap: true },
       styleOverrides: {
         borderRadius: '2px',

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>A Z probe in four steps, with a 15 mm touch plate lying on the stock. 1: the bit moves down at the fast feed until it touches the plate. 2: it backs off a few millimetres. 3: it touches again slowly, and that contact is the reading kept. 4: the tip is 15 mm above the stock, so G10 L20 P1 Z15 makes the current position Z 15, which puts Z zero on the stock's top. A clip on the bit completes the circuit when they touch.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="880" height="420" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">A Z probe: touch, back off, touch slowly, then set Z</text>
+<rect x="40" y="330" width="820" height="60" fill="#c8925a"/>
+<text x="54.0" y="366.0" font-size="13" fill="#3b2a18" text-anchor="start" font-weight="bold">top of the stock</text>
+<rect x="100" y="284" width="100" height="46" rx="3" fill="#8e9cad" stroke="#545c66"/>
+<rect x="120" y="146" width="60" height="46" rx="5" fill="#346a81"/>
+<rect x="139.0" y="192" width="22" height="92" fill="#718bac" stroke="#646e7a"/>
+<line x1="139.0" y1="224" x2="161.0" y2="233" stroke="#5c6570" stroke-width="2"/>
+<line x1="139.0" y1="236" x2="161.0" y2="245" stroke="#5c6570" stroke-width="2"/>
+<line x1="139.0" y1="248" x2="161.0" y2="257" stroke="#5c6570" stroke-width="2"/>
+<line x1="139.0" y1="260" x2="161.0" y2="269" stroke="#5c6570" stroke-width="2"/>
+<line x1="139.0" y1="272" x2="161.0" y2="281" stroke="#5c6570" stroke-width="2"/>
+<text x="150.0" y="84.0" font-size="15" fill="#5a676e" text-anchor="middle" font-weight="bold">1  Fast touch</text>
+<text x="150.0" y="104.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">G38.2 down at the fast feed</text>
+<circle cx="150" cy="284" r="7" fill="#48bb78"/>
+<rect x="300" y="284" width="100" height="46" rx="3" fill="#8e9cad" stroke="#545c66"/>
+<rect x="320" y="120" width="60" height="46" rx="5" fill="#346a81"/>
+<rect x="339.0" y="166" width="22" height="92" fill="#718bac" stroke="#646e7a"/>
+<line x1="339.0" y1="198" x2="361.0" y2="207" stroke="#5c6570" stroke-width="2"/>
+<line x1="339.0" y1="210" x2="361.0" y2="219" stroke="#5c6570" stroke-width="2"/>
+<line x1="339.0" y1="222" x2="361.0" y2="231" stroke="#5c6570" stroke-width="2"/>
+<line x1="339.0" y1="234" x2="361.0" y2="243" stroke="#5c6570" stroke-width="2"/>
+<line x1="339.0" y1="246" x2="361.0" y2="255" stroke="#5c6570" stroke-width="2"/>
+<text x="350.0" y="84.0" font-size="15" fill="#5a676e" text-anchor="middle" font-weight="bold">2  Back off</text>
+<text x="350.0" y="104.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">a short rapid move up</text>
+<line x1="390.0" y1="276.0" x2="390.0" y2="240.0" stroke="#f59e0b" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="500" y="284" width="100" height="46" rx="3" fill="#8e9cad" stroke="#545c66"/>
+<rect x="520" y="146" width="60" height="46" rx="5" fill="#346a81"/>
+<rect x="539.0" y="192" width="22" height="92" fill="#718bac" stroke="#646e7a"/>
+<line x1="539.0" y1="224" x2="561.0" y2="233" stroke="#5c6570" stroke-width="2"/>
+<line x1="539.0" y1="236" x2="561.0" y2="245" stroke="#5c6570" stroke-width="2"/>
+<line x1="539.0" y1="248" x2="561.0" y2="257" stroke="#5c6570" stroke-width="2"/>
+<line x1="539.0" y1="260" x2="561.0" y2="269" stroke="#5c6570" stroke-width="2"/>
+<line x1="539.0" y1="272" x2="561.0" y2="281" stroke="#5c6570" stroke-width="2"/>
+<text x="550.0" y="84.0" font-size="15" fill="#5a676e" text-anchor="middle" font-weight="bold">3  Slow touch</text>
+<text x="550.0" y="104.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">G38.2 again, slowly: the reading kept</text>
+<circle cx="550" cy="284" r="7" fill="#48bb78"/>
+<rect x="700" y="284" width="100" height="46" rx="3" fill="#8e9cad" stroke="#545c66"/>
+<rect x="720" y="146" width="60" height="46" rx="5" fill="#346a81"/>
+<rect x="739.0" y="192" width="22" height="92" fill="#718bac" stroke="#646e7a"/>
+<line x1="739.0" y1="224" x2="761.0" y2="233" stroke="#5c6570" stroke-width="2"/>
+<line x1="739.0" y1="236" x2="761.0" y2="245" stroke="#5c6570" stroke-width="2"/>
+<line x1="739.0" y1="248" x2="761.0" y2="257" stroke="#5c6570" stroke-width="2"/>
+<line x1="739.0" y1="260" x2="761.0" y2="269" stroke="#5c6570" stroke-width="2"/>
+<line x1="739.0" y1="272" x2="761.0" y2="281" stroke="#5c6570" stroke-width="2"/>
+<text x="750.0" y="84.0" font-size="15" fill="#5a676e" text-anchor="middle" font-weight="bold">4  Set Z</text>
+<text x="750.0" y="104.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">G10 L20 P1 Z15</text>
+<line x1="814" y1="284" x2="814" y2="330" stroke="#f59e0b" stroke-width="2.4"/>
+<text x="822.0" y="312.0" font-size="13" fill="#8f5c06" text-anchor="start" font-weight="bold">15 mm</text>
+<text x="450.0" y="418.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">At contact the tip is 15 mm above the stock, so setting Z = 15 puts Z zero on the stock's top.</text>
+</svg>

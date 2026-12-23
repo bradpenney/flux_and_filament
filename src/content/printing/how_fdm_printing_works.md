@@ -113,7 +113,7 @@ The strength gap has a practical side, and it's the most useful thing in this ar
 
 A wall hook makes the case. Printed standing up, as it hangs, the hook's weight pulls its curve open across the layers, and it snaps at a layer line. Printed lying on its side, the same curve runs along the lines, and it holds much more. The slicer will print either; only the person setting up the print knows where the load will be.
 
-Orientation also decides how many overhangs need support, how much of the part touches the plate, and which surfaces show layer lines. These pull in different directions, and choosing between them is part of slicing.
+Orientation also decides how many overhangs need support, how much of the part touches the plate, and which surfaces show layer lines. These pull in different directions, and [Orientation and Supports](/printing/orientation_and_supports/) weighs them against each other.
 
 ## Safety at the Printer
 

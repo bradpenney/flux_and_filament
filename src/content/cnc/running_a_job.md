@@ -141,7 +141,7 @@ The spindle start, `M3` with its `S` speed, was near the top of the file, long b
 
 ## What's Next
 
-Every move in a job is only as accurate as the controller's idea of a millimetre. **[Calibration](/cnc/calibration/)** sets that from the machine's drive, checks it with a ruler, and sets the speed and travel limits that keep the machine safe.
+A job that uses more than one bit needs Z found again after every change. **[Probing and Tool Changes](/cnc/probing_and_tool_changes/)** finds it with a touch plate and `G38.2`, and splits a multi-bit job into one file per bit.
 
 ## Further Reading
 
@@ -157,4 +157,5 @@ Every move in a job is only as accurate as the controller's idea of a millimetre
 - [Reading G-code](/cnc/reading_gcode_basics/) — previewing, the air run, and modal state
 - [Axes and Coordinate Systems](/cnc/axes_and_coordinate_systems/) — homing, machine zero and `G54`
 - [Feeds and Speeds](/cnc/feeds_and_speeds/) — what a live feed override is adjusting
+- [Probing and Tool Changes](/cnc/probing_and_tool_changes/) — a touch plate for Z, and one file per bit
 - [Calibration](/cnc/calibration/) — steps per millimetre, speed limits, and soft and hard limits

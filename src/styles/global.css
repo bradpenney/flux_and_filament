@@ -597,3 +597,17 @@ details.callout-question details.callout { margin: 0.8rem 0 0; background: var(-
 .table-does { margin: 0; color: var(--ink-soft); }
 .table-entry .calc { margin: 1rem 0 0.6rem; }
 .table-from { font-size: var(--s-1); margin: 0; }
+
+/* Code annotations (src/plugins/ec-annotations.mjs): a numbered badge at the end of a code line, linked to
+   the matching item in the list after the block, which wears the same badge. */
+.expressive-code .annot, ol.annotations > li::before {
+  display: inline-grid; place-items: center; width: 1.35em; height: 1.35em; border-radius: 50%;
+  background: var(--depth); color: #fff; font: 600 0.72rem/1 'IBM Plex Sans', system-ui, sans-serif;
+  font-variant-numeric: tabular-nums; text-decoration: none;
+}
+.expressive-code .annot { margin-left: 1.2em; vertical-align: 0.1em; }
+.expressive-code .annot:hover, .expressive-code .annot:focus-visible { background: var(--section); }
+.prose ol.annotations { list-style: none; counter-reset: note; padding-left: 0; margin-top: 0.4rem; }
+ol.annotations > li { counter-increment: note; position: relative; padding-left: 2rem; }
+ol.annotations > li::before { content: counter(note); position: absolute; left: 0.1rem; top: 0.25em; }
+ol.annotations > li:target { background: color-mix(in srgb, var(--depth) 10%, transparent); }

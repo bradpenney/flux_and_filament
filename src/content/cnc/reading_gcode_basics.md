@@ -26,7 +26,7 @@ By the end of this article, you'll be able to open a generated file and tell wha
 
 ## A Line Is Just a Set of Words
 
-Every line of G-code is built from **words**, each a letter followed by a number. Anything after a semicolon `;`, or between parentheses `( )`, is a **comment**: the controller skips it, and GRBL accepts both styles. The annotated lines below use `;`. They assume work zero, the point you set on the stock in [Axes and Coordinate Systems](/cnc/axes_and_coordinate_systems/), at a top corner of the stock:
+Every line of G-code is built from **words**, each a letter followed by a number. Anything after a semicolon `;`, or between parentheses `( )`, is a **comment**: the controller skips it, and GRBL accepts both styles. The numbered notes under the lines below explain each one. They assume work zero, the point you set on the stock in [Axes and Coordinate Systems](/cnc/axes_and_coordinate_systems/), at a top corner of the stock:
 
 ```gcode title="A Few Lines from a Real Toolpath"
 G21               ; (1)

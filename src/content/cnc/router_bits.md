@@ -174,3 +174,5 @@ A bit cuts cleanly only at the right combination of spindle speed and feed rate.
 
 - [Feeds and Speeds](/cnc/feeds_and_speeds/) — how flute count, spindle speed and feed rate combine into the chip each flute takes
 - [Axes and Coordinate Systems](/cnc/axes_and_coordinate_systems/) — setting the Z zero a V-bit's line width depends on
+- [Probing and Tool Changes](/cnc/probing_and_tool_changes/) — finding Z again after every bit change
+- [V-Carving](/cnc/v_carving/) — the V-bit's width rule run continuously along a shape
