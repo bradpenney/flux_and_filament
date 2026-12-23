@@ -897,21 +897,31 @@
         },
         {
           "name": "Reading G-code",
-          "overview": null,
+          "overview": {
+            "title": "Overview",
+            "slug": "reading_gcode",
+            "url": "/cnc/reading_gcode/"
+          },
           "pages": [
             {
               "title": "Reading G-code",
               "slug": "reading_gcode_basics",
               "url": "/cnc/reading_gcode_basics/"
+            },
+            {
+              "title": "Arcs, Modes and Offsets",
+              "slug": "gcode_arcs_and_offsets",
+              "url": "/cnc/gcode_arcs_and_offsets/"
             }
           ],
-          "lede": "",
-          "summary": "A generated G-code file looks like a wall of numbers. Learn the handful of G and M words behind nearly every line, and why modal state changes what comes next.",
+          "lede": "Every job ends as a text file of G-code, the language a CNC controller reads one line at a time. This topic is about reading that file: what a line says, and what the controller has to remember from earlier lines to make sense of it. Being able to read it is how you catch a wrong unit, a missing work offset or a plunge before the bit does.",
+          "summary": "Every job ends as a text file of G-code, the language a CNC controller reads one line at a time.",
           "stages": [
             {
-              "name": "Reading G-code",
+              "name": "Reading a File",
               "slugs": [
-                "reading_gcode_basics"
+                "reading_gcode_basics",
+                "gcode_arcs_and_offsets"
               ]
             }
           ]

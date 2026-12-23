@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Two bars measuring the bit's X position from machine zero to machine X 150. Before: a G54 offset of 100, then work X of 50, so work X reads 50. After G92 X0 at the same spot: the G54 offset of 100 plus a G92 offset of 50 fill the whole distance, so work X reads 0 although the G54 offset never changed. The formula from GRBL's source: work position equals machine position minus the G54 offset, minus G92, minus the tool length offset.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="880" height="340" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">Where work X comes from: WPos = MPos − G54 − G92 − TLO</text>
+<text x="70.0" y="84.0" font-size="14" fill="#1a202c" text-anchor="start" font-weight="bold">Before</text>
+<rect x="70" y="98" width="360" height="24" fill="#92b3c1" stroke="#3a7690"/>
+<text x="250.0" y="115.0" font-size="12" fill="#1a202c" text-anchor="middle" font-weight="bold">G54 offset 100</text>
+<rect x="430" y="98" width="180" height="24" fill="#ace0c2" stroke="#48bb78"/>
+<text x="520.0" y="115.0" font-size="12" fill="#1a202c" text-anchor="middle" font-weight="bold">work X 50</text>
+<line x1="70" y1="88" x2="70" y2="132" stroke="#1a202c" stroke-width="2"/>
+<line x1="610" y1="88" x2="610" y2="132" stroke="#f59e0b" stroke-width="3"/>
+<text x="620.0" y="104.0" font-size="12" fill="#8e5b06" text-anchor="start" font-weight="bold">bit: machine X 150</text>
+<text x="620.0" y="122.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">work X = 150 − 100 − 0 = 50</text>
+<text x="70.0" y="204.0" font-size="14" fill="#1a202c" text-anchor="start" font-weight="bold">After G92 X0</text>
+<rect x="70" y="218" width="360" height="24" fill="#92b3c1" stroke="#3a7690"/>
+<text x="250.0" y="235.0" font-size="12" fill="#1a202c" text-anchor="middle" font-weight="bold">G54 offset 100</text>
+<rect x="430" y="218" width="180" height="24" fill="#fdc6c6" stroke="#fb4a4a"/>
+<text x="520.0" y="235.0" font-size="12" fill="#1a202c" text-anchor="middle" font-weight="bold">G92 50</text>
+<line x1="70" y1="208" x2="70" y2="252" stroke="#1a202c" stroke-width="2"/>
+<line x1="610" y1="208" x2="610" y2="252" stroke="#f59e0b" stroke-width="3"/>
+<text x="620.0" y="224.0" font-size="12" fill="#8e5b06" text-anchor="start" font-weight="bold">bit: machine X 150</text>
+<text x="620.0" y="242.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">work X = 150 − 100 − 50 = 0</text>
+<text x="70.0" y="330.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">machine zero</text>
+<text x="450.0" y="330.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">Illustrative numbers. G92 shifts every coordinate system, and GRBL forgets it at a reset.</text>
+</svg>

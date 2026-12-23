@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Two plots on X and Y axes. On the left, an arc from a start at 0, 0 to an end at 20, 0 with I10 J0: an amber arrow from the start to the centre at 10, 0, and a clockwise semicircle over the top through 10, 10; both radii are 10 millimetres. On the right, the same line typed with I9: the centre moves to 9, 0, the start is 9 millimetres from it and the end 11, shown as two dashed circles that don't meet; GRBL refuses this arc with error 33.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="880" height="410" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">G2 X20 Y0 I10 J0, from X0 Y0</text>
+<line x1="70" y1="290" x2="402" y2="290" stroke="#73848d" stroke-width="1"/>
+<line x1="90" y1="330" x2="90" y2="122" stroke="#73848d" stroke-width="1"/>
+<text x="408.0" y="294.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">X</text>
+<text x="94.0" y="118.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">Y</text>
+<path d="M 90 290 A 120 120 0 0 1 330 290" fill="none" stroke="#3a7690" stroke-width="3.5"/>
+<polygon points="216,163 230,170 216,177" fill="#3a7690"/>
+<line x1="90.0" y1="308.0" x2="204.0" y2="308.0" stroke="#f59e0b" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="150.0" y="326.0" font-size="12" fill="#8e5b06" text-anchor="middle" font-weight="bold">I10 J0: start to centre</text>
+<circle cx="90" cy="290" r="6" fill="#48bb78" stroke="#a7a298"/>
+<text x="82.0" y="280.0" font-size="12" fill="#1a202c" text-anchor="end" font-weight="bold">start (0, 0)</text>
+<circle cx="330" cy="290" r="6" fill="#48bb78" stroke="#a7a298"/>
+<text x="338.0" y="280.0" font-size="12" fill="#1a202c" text-anchor="start" font-weight="bold">end (20, 0)</text>
+<circle cx="210" cy="290" r="5" fill="#f59e0b" stroke="#a7a298"/>
+<text x="210.0" y="278.0" font-size="12" fill="#1a202c" text-anchor="middle" font-weight="bold">centre (10, 0)</text>
+<text x="210.0" y="156.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">clockwise, seen from above</text>
+<text x="210.0" y="405.0" font-size="13" fill="#2b7048" text-anchor="middle" font-weight="bold">both radii 10 mm: a true semicircle</text>
+<line x1="500" y1="250" x2="832" y2="250" stroke="#73848d" stroke-width="1"/>
+<line x1="520" y1="290" x2="520" y2="82" stroke="#73848d" stroke-width="1"/>
+<text x="838.0" y="254.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">X</text>
+<text x="524.0" y="78.0" font-size="12" fill="#5a676e" text-anchor="start" font-weight="normal">Y</text>
+<circle cx="628" cy="250" r="108" fill="none" stroke="#73848d" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="628" cy="250" r="132" fill="none" stroke="#fb4a4a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="628" y1="250" x2="520" y2="250" stroke="#73848d" stroke-width="2"/>
+<line x1="628" y1="250" x2="760" y2="250" stroke="#fb4a4a" stroke-width="2"/>
+<circle cx="520" cy="250" r="6" fill="#48bb78" stroke="#a7a298"/>
+<circle cx="760" cy="250" r="6" fill="#48bb78" stroke="#a7a298"/>
+<circle cx="628" cy="250" r="5" fill="#f59e0b" stroke="#a7a298"/>
+<text x="574.0" y="272.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="bold">9 mm</text>
+<text x="694.0" y="272.0" font-size="12" fill="#d00505" text-anchor="middle" font-weight="bold">11 mm</text>
+<text x="640.0" y="84.0" font-size="14" fill="#1a202c" text-anchor="middle" font-weight="bold">Typed as I9: centre at (9, 0)</text>
+<text x="640.0" y="405.0" font-size="13" fill="#d00505" text-anchor="middle" font-weight="bold">radii differ by 2 mm: GRBL refuses it (error 33)</text>
+</svg>

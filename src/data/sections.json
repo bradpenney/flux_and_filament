@@ -490,8 +490,13 @@
         {
           "name": "Reading G-code",
           "pages": [
-            "reading_gcode_basics"
-          ]
+            "reading_gcode_basics",
+            "gcode_arcs_and_offsets"
+          ],
+          "overview": {
+            "slug": "reading_gcode",
+            "title": "Overview"
+          }
         },
         {
           "name": "Materials and Cutting",

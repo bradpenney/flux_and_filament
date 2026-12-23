@@ -162,7 +162,7 @@ Explain why a job typically uses `G0` to rapid to `X0 Y0` at the very start, but
 
 ## What's Next
 
-The `F` and `S` words in a file decide how the bit meets the wood. **[Router Bits](/cnc/router_bits/)** comes first: which bit to choose for a cut, before working out how fast to run it. Files like the ones in this article come from CAM software, covered in **[CAM Basics](/cnc/cam_basics/)**.
+Each line here leaned on things the controller remembered from earlier ones: the units, absolute distances, `G54`. **[Arcs, Modes and Offsets](/cnc/gcode_arcs_and_offsets/)** goes into that memory, and into how a `G2` arc is defined. Files like the ones in this article come from CAM software, covered in **[CAM Basics](/cnc/cam_basics/)**.
 
 A 3D printer runs the same language, with one more letter for the extruder. **[Slicing](/printing/slicing/)** shows how a printer's G-code is made from a model.
 
