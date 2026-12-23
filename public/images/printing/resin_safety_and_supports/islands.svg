@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Three consecutive slice images, white where the layer cures on black. Layers 120 and 121 show only the part's main section. Layer 122 adds a small white dot to one side, with nothing under it in the layers before: an island, which would cure attached to nothing and needs a support.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="880" height="320" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">Checking the slices: a white dot with nothing under it</text>
+<rect x="90" y="80" width="200" height="200" rx="6" fill="#111111" data-shade="1"/>
+<ellipse cx="170" cy="180" rx="50" ry="62" fill="#ffffff" data-shade="1"/>
+<circle cx="250" cy="120" r="20" fill="none" stroke="#73848d" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="190.0" y="306.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="bold">nothing here</text>
+<text x="190.0" y="72.0" font-size="13" fill="#1a202c" text-anchor="middle" font-weight="bold">layer 120</text>
+<rect x="350" y="80" width="200" height="200" rx="6" fill="#111111" data-shade="1"/>
+<ellipse cx="430" cy="180" rx="50" ry="62" fill="#ffffff" data-shade="1"/>
+<circle cx="510" cy="120" r="20" fill="none" stroke="#73848d" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="450.0" y="306.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="bold">nothing here</text>
+<text x="450.0" y="72.0" font-size="13" fill="#1a202c" text-anchor="middle" font-weight="bold">layer 121</text>
+<rect x="610" y="80" width="200" height="200" rx="6" fill="#111111" data-shade="1"/>
+<ellipse cx="690" cy="180" rx="50" ry="62" fill="#ffffff" data-shade="1"/>
+<circle cx="770" cy="120" r="9" fill="#ffffff" data-shade="1"/>
+<circle cx="770" cy="120" r="20" fill="none" stroke="#fb4a4a" stroke-width="3"/>
+<text x="710.0" y="306.0" font-size="12" fill="#d00505" text-anchor="middle" font-weight="bold">new white, nothing below: an island</text>
+<text x="710.0" y="72.0" font-size="13" fill="#1a202c" text-anchor="middle" font-weight="bold">layer 122</text>
+<line x1="296.0" y1="180.0" x2="344.0" y2="180.0" stroke="#73848d" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="556.0" y1="180.0" x2="604.0" y2="180.0" stroke="#73848d" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>

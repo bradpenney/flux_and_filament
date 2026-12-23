@@ -1232,6 +1232,11 @@
               "title": "How Resin Printing Works",
               "slug": "how_resin_printing_works",
               "url": "/printing/how_resin_printing_works/"
+            },
+            {
+              "title": "Resin Supports and Safety",
+              "slug": "resin_safety_and_supports",
+              "url": "/printing/resin_safety_and_supports/"
             }
           ],
           "lede": "A resin printer doesn't melt or draw anything. It shines light, in the shape of one layer, through the floor of a tray of liquid plastic, and the liquid hardens wherever the light reaches. This topic explains how that works, using the Kudo3D Bean as its example machine: a small, metal-bodied desktop resin printer.",
@@ -1241,6 +1246,12 @@
               "name": "Light Instead of Heat",
               "slugs": [
                 "how_resin_printing_works"
+              ]
+            },
+            {
+              "name": "Supports and Safety",
+              "slugs": [
+                "resin_safety_and_supports"
               ]
             }
           ]

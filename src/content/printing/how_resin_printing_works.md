@@ -208,7 +208,7 @@ Kudo3D puts unused resin's life at **around 6 months**, longer if it's kept cool
 
 ## What's Next
 
-This is the first article in Resin Printing. For the other way to print a part, with melted plastic drawn in lines, [How FDM Printing Works](/printing/how_fdm_printing_works/) starts Printing Basics.
+Where a part's supports go, how to find a missing one before printing, and what a resin's safety data sheet asks of you: **[Resin Supports and Safety](/printing/resin_safety_and_supports/)**. For the other way to print a part, with melted plastic drawn in lines, [How FDM Printing Works](/printing/how_fdm_printing_works/) starts Printing Basics.
 
 ## Further Reading
 

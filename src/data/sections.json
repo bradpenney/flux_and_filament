@@ -611,7 +611,8 @@
           "name": "Resin Printing",
           "overview": "resin_printing",
           "pages": [
-            "how_resin_printing_works"
+            "how_resin_printing_works",
+            "resin_safety_and_supports"
           ]
         }
       ]
