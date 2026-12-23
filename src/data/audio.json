@@ -1,9 +1,30 @@
 {
-  "/radio/feedlines/": {
-    "hash": "efdec95c85ab877d",
+  "/radio/beam_antennas/": {
+    "hash": "c61726d1ca78ac69",
     "voice": "bm_george",
-    "seconds": 850,
-    "bytes": 6797112,
+    "seconds": 645,
+    "bytes": 5158588,
+    "title": "Beam Antennas"
+  },
+  "/radio/dipoles_and_verticals/": {
+    "hash": "9b1ad46ad967e5d9",
+    "voice": "bm_george",
+    "seconds": 1020,
+    "bytes": 8157828,
+    "title": "Dipoles and Verticals"
+  },
+  "/radio/feedlines/": {
+    "hash": "0f1389cac969bc15",
+    "voice": "bm_george",
+    "seconds": 854,
+    "bytes": 6831672,
     "title": "Feedlines"
+  },
+  "/radio/swr_and_matching/": {
+    "hash": "3c4f974f9d42a197",
+    "voice": "bm_george",
+    "seconds": 750,
+    "bytes": 5997823,
+    "title": "SWR and Matching"
   }
 }

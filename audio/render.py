@@ -3,6 +3,8 @@
 
     cd audio && poetry run python render.py radio/feedlines      # render, encode, upload one script
     cd audio && poetry run python render.py --all                # every script whose text changed
+    cd audio && poetry run python render.py --no-upload KEY ...  # render only (background jobs have no network)
+    cd audio && poetry run python render.py --upload-only KEY ...  # then upload what was rendered
     python3 audio/render.py --check                              # stdlib only: fail if any MP3 is stale
 
 A script is plain text, one spoken paragraph per block. Lines starting with '#' are spoken
@@ -44,6 +46,21 @@ BUCKET = "flux-audio"
 VOICE, LANG, SPEED = "bm_george", "en-gb", 1.0
 GAP, HEADING_GAP = 0.55, 1.1           # seconds of silence after a paragraph, and around a heading
 
+# Words Kokoro's dictionary reads wrongly, and the spelling that makes it say them right.
+# Scripts keep the real word; this is applied at render time. Part of the hash, so adding
+# an entry marks every script stale and `--check` lists the ones to re-render.
+SAY_AS = {
+    "coax": "co-ax",    # the verb "to coax" rhymes with hoax; the cable is co-axe
+}
+SAY_RE = re.compile(r"\b(" + "|".join(map(re.escape, SAY_AS)) + r")\b", re.IGNORECASE)
+
+
+def say_as(text: str) -> str:
+    def swap(m: re.Match) -> str:
+        out = SAY_AS[m.group(0).lower()]
+        return out[0].upper() + out[1:] if m.group(0)[0].isupper() else out
+    return SAY_RE.sub(swap, text)
+
 
 def parse(text: str) -> tuple[dict, list[tuple[str, object]]]:
     """Front matter, then ('say', text) / ('heading', text) / ('pause', seconds) items."""
@@ -59,14 +76,14 @@ def parse(text: str) -> tuple[dict, list[tuple[str, object]]]:
         if m := re.fullmatch(r"\[pause (\d+(?:\.\d+)?)\]", block):
             items.append(("pause", float(m.group(1))))
         elif block.startswith("#"):
-            items.append(("heading", block.lstrip("#").strip()))
+            items.append(("heading", say_as(block.lstrip("#").strip())))
         elif block:
-            items.append(("say", block))
+            items.append(("say", say_as(block)))
     return meta, items
 
 
 def digest(text: str) -> str:
-    return hashlib.sha256(f"{VOICE}|{LANG}|{SPEED}|{text}".encode()).hexdigest()[:16]
+    return hashlib.sha256(f"{VOICE}|{LANG}|{SPEED}|{sorted(SAY_AS.items())}|{text}".encode()).hexdigest()[:16]
 
 
 def load_manifest() -> dict:
@@ -140,6 +157,8 @@ def main() -> int:
     ap.add_argument("--all", action="store_true", help="render every script whose text changed")
     ap.add_argument("--check", action="store_true", help="fail if any script differs from its rendered MP3; render nothing")
     ap.add_argument("--no-upload", action="store_true", help="render locally only")
+    ap.add_argument("--upload-only", action="store_true",
+                    help="upload already-rendered MP3s from audio/out/ (after a --no-upload render, e.g. in the background)")
     args = ap.parse_args()
 
     manifest = load_manifest()
@@ -154,6 +173,13 @@ def main() -> int:
         if not stale and not orphans:
             print(f"audio: in step ({len(scripts)} scripts)")
         return 1 if stale or orphans else 0
+
+    if args.upload_only:
+        for k in args.keys:
+            if manifest.get(f"/{k}/", {}).get("hash") != digest((SCRIPTS / f"{k}.md").read_text()):
+                sys.exit(f"{k}: the rendered MP3 doesn't match its script; render it first")
+            upload(OUT / f"{k.replace('/', '__')}.mp3", k)
+        return 0
 
     todo = [SCRIPTS / f"{k}.md" for k in args.keys]
     if args.all:
