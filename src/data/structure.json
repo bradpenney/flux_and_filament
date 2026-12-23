@@ -755,21 +755,31 @@
         },
         {
           "name": "Digital Modes & SDR",
-          "overview": null,
+          "overview": {
+            "title": "Overview",
+            "slug": "digital_modes_and_sdr",
+            "url": "/radio/digital_modes_and_sdr/"
+          },
           "pages": [
             {
               "title": "Digital Modes",
               "slug": "digital_modes",
               "url": "/radio/digital_modes/"
+            },
+            {
+              "title": "Software-Defined Radio",
+              "slug": "software_defined_radio",
+              "url": "/radio/software_defined_radio/"
             }
           ],
-          "lede": "",
-          "summary": "How data goes on the air: digital as agreed values, sound-card modes through an SSB radio, why FT8 is so narrow, and packet radio's digipeaters and ARQ.",
+          "lede": "Most radio on the other topics is voice or Morse, sent and received by circuits. This topic is about the two places a computer joins in: generating and decoding the signal itself, as the digital modes do, and replacing most of the receiver, as a software-defined radio (SDR) does. The first article covers topic B-003-015 of the Basic exam; the second goes beyond the exam.",
+          "summary": "Most radio on the other topics is voice or Morse, sent and received by circuits.",
           "stages": [
             {
-              "name": "Digital Modes & SDR",
+              "name": "Data and Software",
               "slugs": [
-                "digital_modes"
+                "digital_modes",
+                "software_defined_radio"
               ]
             }
           ]
@@ -968,6 +978,27 @@
               "name": "Calibration",
               "slugs": [
                 "calibration"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "A First Project",
+          "overview": null,
+          "pages": [
+            {
+              "title": "A First Project",
+              "slug": "first_project",
+              "url": "/cnc/first_project/"
+            }
+          ],
+          "lede": "",
+          "summary": "One job end to end: a V-carved name sign cut free on tabs. The order of cuts, two bits in two files, the numbers worked out, and the run at the machine.",
+          "stages": [
+            {
+              "name": "A First Project",
+              "slugs": [
+                "first_project"
               ]
             }
           ]
@@ -1289,6 +1320,14 @@
               "section": "radio",
               "why": "setting up a station, working safely around its power, and interference (station topics from B-003, and all of B-008).",
               "count": 4
+            },
+            {
+              "title": "Digital Modes & SDR",
+              "slug": "digital_modes_and_sdr",
+              "url": "/radio/digital_modes_and_sdr/",
+              "section": "radio",
+              "why": "[Digital Modes](/radio/digital_modes/), on RTTY, PSK31, FT8 and packet radio (B-003-015), then [Software-Defined Radio](/radio/software_defined_radio/), which goes beyond the exam.",
+              "count": 2
             }
           ]
         }

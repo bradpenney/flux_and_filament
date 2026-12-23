@@ -381,10 +381,18 @@
         },
         {
           "name": "Digital Modes & SDR",
+          "overview": {
+            "slug": "digital_modes_and_sdr",
+            "title": "Overview"
+          },
           "pages": [
             {
               "slug": "digital_modes",
               "title": "Digital Modes"
+            },
+            {
+              "slug": "software_defined_radio",
+              "title": "Software-Defined Radio"
             }
           ]
         },
@@ -448,6 +456,10 @@
         [
           -64.3627,
           44.2162
+        ],
+        [
+          -64.3643,
+          44.2192
         ]
       ],
       "nav": [
@@ -492,6 +504,12 @@
           "name": "Calibration",
           "pages": [
             "calibration"
+          ]
+        },
+        {
+          "name": "A First Project",
+          "pages": [
+            "first_project"
           ]
         }
       ]

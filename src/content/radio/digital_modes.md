@@ -13,7 +13,7 @@ deck:
 ---
 
 :::about
-The first article in **Digital Modes & SDR**, the topic after Station & Safety. Covers Basic exam section B-003 (Station Assembly, Practice and Safety), topic B-003-015. Before this: [Modulation](/radio/modulation/) and [Repeaters and Simplex](/radio/repeaters_and_simplex/).
+The first article in **[Digital Modes & SDR](/radio/digital_modes_and_sdr/)**, the topic after Station & Safety. Covers Basic exam section B-003 (Station Assembly, Practice and Safety), topic B-003-015. Before this: [Modulation](/radio/modulation/) and [Repeaters and Simplex](/radio/repeaters_and_simplex/).
 :::
 
 Amateur packet radio began in Canada. In 1978, after getting authorization from the Canadian government, four members of the Montreal Amateur Radio Club started sending ASCII text over VHF with home-built equipment ([Wikipedia, Packet radio](https://en.wikipedia.org/wiki/Packet_radio)). Today most digital operating needs no special hardware at all: a computer's sound card makes audio tones, and an ordinary SSB (single sideband) transceiver puts them on the air.
@@ -140,7 +140,7 @@ Station A can't hear station B directly, but both can hear a digipeater on a hil
 
 ## What's Next
 
-This topic goes on past the exam, to receiving with software-defined radios; its next articles are still to be written. Until then, [Logs, Maps, and Time](/radio/logs_maps_and_time/) is the closest neighbour: FT8's 15-second periods are one more reason a station's clock has to be right.
+Every signal in this article is easier to find when you can see the band. **[Software-Defined Radio](/radio/software_defined_radio/)** covers receivers that sample a slice of spectrum and draw it as a waterfall, where FT8 and packet bursts show up at a glance.
 
 ## Further Reading
 

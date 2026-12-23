@@ -161,7 +161,7 @@ A G-code file has a move to X900 on a machine whose X travel is 750 mm. What hap
 
 ## What's Next
 
-That's the CNC section's whole path, from the two zeros to a calibrated machine. The machine's starting point is still where everything begins: **[Axes and Coordinate Systems](/cnc/axes_and_coordinate_systems/)** covers the homing and work zero every calibrated move is measured from.
+With the machine calibrated, everything in the section can go into one job. **[A First Project](/cnc/first_project/)** cuts a V-carved name sign from drawing to finished part, with two bits, two files and the numbers worked out.
 
 ## Further Reading
 

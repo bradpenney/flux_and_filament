@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>A side section through the profile cut. The 18 millimetre board sits on the spoilboard with Z zero on its top. The slot the quarter-inch bit cuts, 6.35 millimetres wide, between the sign and the waste, is cut in five passes: Z minus 4, minus 8, minus 12, minus 16, and minus 18.5, the last 0.5 millimetres into the spoilboard. On the sign's top, a V-carved stroke 8 millimetres wide and 4 millimetres deep was cut first.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="880" height="450" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">The profile in section: five passes, the last one into the spoilboard</text>
+<rect x="80" y="362" width="720" height="56" fill="#9c9992" stroke="#58656c"/>
+<text x="790.0" y="395.0" font-size="12" fill="#3b4448" text-anchor="end" font-weight="bold">spoilboard</text>
+<rect x="120" y="110" width="310" height="252" fill="#aea89c" stroke="#785736"/>
+<rect x="518.9" y="110" width="241.10000000000002" height="252" fill="#9f988a" stroke="#785736"/>
+<rect x="430" y="362" width="88.89999999999998" height="7.0" fill="#6e7f87"/>
+<rect x="430" y="110" width="88.89999999999998" height="56" fill="#a6c1cd" stroke="#2e5e73" stroke-width="1"/>
+<text x="528.9" y="162.0" font-size="12" fill="#224656" text-anchor="start" font-weight="bold">pass 1: Z -4</text>
+<rect x="430" y="166" width="88.89999999999998" height="56" fill="#96b6c4" stroke="#2e5e73" stroke-width="1"/>
+<text x="528.9" y="218.0" font-size="12" fill="#224656" text-anchor="start" font-weight="bold">pass 2: Z -8</text>
+<rect x="430" y="222" width="88.89999999999998" height="56" fill="#86abbb" stroke="#2e5e73" stroke-width="1"/>
+<text x="528.9" y="274.0" font-size="12" fill="#224656" text-anchor="start" font-weight="bold">pass 3: Z -12</text>
+<rect x="430" y="278" width="88.89999999999998" height="56" fill="#77a0b2" stroke="#2e5e73" stroke-width="1"/>
+<text x="528.9" y="330.0" font-size="12" fill="#224656" text-anchor="start" font-weight="bold">pass 4: Z -16</text>
+<rect x="430" y="334" width="88.89999999999998" height="35.0" fill="#6795a9" stroke="#2e5e73" stroke-width="1"/>
+<text x="528.9" y="365.0" font-size="12" fill="#224656" text-anchor="start" font-weight="bold">pass 5: Z -18.5</text>
+<text x="474.4" y="100.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="normal">6.35</text>
+<polygon points="204,110 316,110 260,166" fill="#eceae5" stroke="#503a24" stroke-width="1.6"/>
+<text x="260.0" y="188.0" font-size="12" fill="#3c2b1b" text-anchor="middle" font-weight="bold">V-carved stroke, 8 mm wide,</text>
+<text x="260.0" y="204.0" font-size="12" fill="#3c2b1b" text-anchor="middle" font-weight="normal">4 mm deep: cut first</text>
+<text x="130.0" y="278.0" font-size="14" fill="#3c2b1b" text-anchor="start" font-weight="bold">sign</text>
+<text x="750.0" y="278.0" font-size="14" fill="#503a24" text-anchor="end" font-weight="bold">waste</text>
+<line x1="70" y1="110" x2="112" y2="110" stroke="#fb4a4a" stroke-width="2"/>
+<text x="66.0" y="115.0" font-size="13" fill="#a04c4c" text-anchor="end" font-weight="bold">Z0</text>
+<line x1="90.0" y1="116.0" x2="90.0" y2="356.0" stroke="#73848d" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="82.0" y="241.0" font-size="13" fill="#5a676e" text-anchor="end" font-weight="bold">18</text>
+<text x="450.0" y="438.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">Step Down 4 mm to a Final Depth of -18.5 mm: four full passes and a last one of 2.5 mm, 0.5 mm into the spoilboard</text>
+</svg>

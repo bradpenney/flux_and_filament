@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Two receivers compared. A superheterodyne receiver is a chain of hardware stages: RF amplifier, mixer and local oscillator, IF filter, detector, audio. An RTL-SDR has only a tuner that picks a slice of spectrum, an 8-bit analog-to-digital converter producing I/Q samples, and USB; filtering, demodulation and the display are done by a program on the computer.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="880" height="420" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">The same job, in parts and in software</text>
+<text x="40.0" y="88.0" font-size="14" fill="#5a676e" text-anchor="start" font-weight="bold">Superheterodyne receiver: every stage is hardware</text>
+<rect x="60" y="100" width="120" height="50" rx="6" fill="#adb2bb" stroke="#333b48" stroke-width="1.6"/>
+<text x="120.0" y="130.0" font-size="13" fill="#1d2229" text-anchor="middle" font-weight="bold">RF amp</text>
+<line x1="182.0" y1="125.0" x2="220.0" y2="125.0" stroke="#73848d" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="225" y="100" width="120" height="50" rx="6" fill="#adb2bb" stroke="#333b48" stroke-width="1.6"/>
+<text x="285.0" y="130.0" font-size="13" fill="#1d2229" text-anchor="middle" font-weight="bold">mixer + LO</text>
+<line x1="347.0" y1="125.0" x2="385.0" y2="125.0" stroke="#73848d" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="390" y="100" width="120" height="50" rx="6" fill="#adb2bb" stroke="#333b48" stroke-width="1.6"/>
+<text x="450.0" y="130.0" font-size="13" fill="#1d2229" text-anchor="middle" font-weight="bold">IF filter</text>
+<line x1="512.0" y1="125.0" x2="550.0" y2="125.0" stroke="#73848d" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="555" y="100" width="120" height="50" rx="6" fill="#adb2bb" stroke="#333b48" stroke-width="1.6"/>
+<text x="615.0" y="130.0" font-size="13" fill="#1d2229" text-anchor="middle" font-weight="bold">detector</text>
+<line x1="677.0" y1="125.0" x2="715.0" y2="125.0" stroke="#73848d" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="720" y="100" width="120" height="50" rx="6" fill="#adb2bb" stroke="#333b48" stroke-width="1.6"/>
+<text x="780.0" y="130.0" font-size="13" fill="#1d2229" text-anchor="middle" font-weight="bold">audio</text>
+<text x="40.0" y="238.0" font-size="14" fill="#5a676e" text-anchor="start" font-weight="bold">RTL-SDR: tune and sample a slice, then hand it to software</text>
+<rect x="60" y="250" width="120" height="50" rx="6" fill="#adb2bb" stroke="#333b48" stroke-width="1.6"/>
+<text x="120.0" y="272.0" font-size="13" fill="#1d2229" text-anchor="middle" font-weight="bold">tuner</text>
+<text x="120.0" y="289.0" font-size="11" fill="#252a34" text-anchor="middle" font-weight="normal">picks the slice</text>
+<line x1="182.0" y1="275.0" x2="220.0" y2="275.0" stroke="#73848d" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="225" y="250" width="120" height="50" rx="6" fill="#adb2bb" stroke="#333b48" stroke-width="1.6"/>
+<text x="285.0" y="272.0" font-size="13" fill="#1d2229" text-anchor="middle" font-weight="bold">8-bit ADC</text>
+<text x="285.0" y="289.0" font-size="11" fill="#252a34" text-anchor="middle" font-weight="normal">I/Q samples</text>
+<line x1="347.0" y1="275.0" x2="385.0" y2="275.0" stroke="#73848d" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="390" y="250" width="80" height="50" rx="6" fill="#adb2bb" stroke="#333b48" stroke-width="1.6"/>
+<text x="430.0" y="280.0" font-size="13" fill="#1d2229" text-anchor="middle" font-weight="bold">USB</text>
+<line x1="472.0" y1="275.0" x2="510.0" y2="275.0" stroke="#73848d" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="515" y="230" width="345" height="90" rx="8" fill="none" stroke="#805ad5" stroke-width="1.8" stroke-dasharray="6 4"/>
+<rect x="530" y="250" width="98" height="50" rx="6" fill="#c5b4ec" stroke="#593e95" stroke-width="1.6"/>
+<text x="579.0" y="280.0" font-size="13" fill="#332455" text-anchor="middle" font-weight="bold">filter</text>
+<rect x="640" y="250" width="98" height="50" rx="6" fill="#c5b4ec" stroke="#593e95" stroke-width="1.6"/>
+<text x="689.0" y="280.0" font-size="13" fill="#332455" text-anchor="middle" font-weight="bold">demodulate</text>
+<rect x="750" y="250" width="98" height="50" rx="6" fill="#c5b4ec" stroke="#593e95" stroke-width="1.6"/>
+<text x="799.0" y="280.0" font-size="13" fill="#332455" text-anchor="middle" font-weight="bold">display</text>
+<text x="687.0" y="338.0" font-size="12" fill="#4c367f" text-anchor="middle" font-weight="bold">a program on the computer</text>
+<text x="450.0" y="400.0" font-size="13" fill="#5a676e" text-anchor="middle" font-weight="normal">The dongle's hardware stops at the samples. Changing mode, bandwidth or filter is a change in software.</text>
+</svg>

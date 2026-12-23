@@ -28,7 +28,7 @@ The Basic Qualification exam is divided into eight sections, numbered B-001 to B
 4. **[Propagation](/radio/propagation/):** ground wave, line of sight, the ionosphere, skip, and the sun (B-007).
 5. **[On the Air](/radio/on_the_air/):** conduct, repeaters, voice and Morse procedure, emergencies, and logging (B-002).
 6. **[Station & Safety](/radio/station_and_safety/):** setting up a station, working safely around its power, and interference (station topics from B-003, and all of B-008).
-7. **Digital Modes & SDR:** [Digital Modes](/radio/digital_modes/), on RTTY, PSK31, FT8 and packet radio (B-003-015); the rest of the topic, on software-defined radio receivers, goes beyond the exam.
+7. **[Digital Modes & SDR](/radio/digital_modes_and_sdr/):** [Digital Modes](/radio/digital_modes/), on RTTY, PSK31, FT8 and packet radio (B-003-015), then [Software-Defined Radio](/radio/software_defined_radio/), which goes beyond the exam.
 
 Radio Fundamentals is where the electricity matters. If Ohm's law, AC and capacitors are already familiar, go straight to it; if not, take the path below first.
 
@@ -270,7 +270,7 @@ Two more pages are worth knowing about from the start:
 - **[The Amateur's Code](/radio/amateurs_code/):** the two short codes of conduct every operator is expected to follow.
 - **[The ISED Basic Qualification Anki deck](/radio/tools/ised_basic_anki_deck/):** all 984 exam questions as flashcards, organized by syllabus section. Drill each section's cards after reading its articles, not before.
 
-One topic is only begun: **Digital Modes & SDR** has its first article, [Digital Modes](/radio/digital_modes/), and its articles on software-defined radio receivers, which go beyond the exam, will follow once they're written.
+The last topic, **Digital Modes & SDR**, starts on the exam with [Digital Modes](/radio/digital_modes/) and goes past it with [Software-Defined Radio](/radio/software_defined_radio/).
 
 ## Further Reading
 
