@@ -1,6 +1,6 @@
 ---
 date: "2026-12-05 12:00"
-title: "Flashcards: An Anki Deck That Grows Article by Article"
+title: "Electronics Flashcards: An Anki Deck That Grows Article by Article"
 description: "Free Anki flashcards for the Electronics section articles. Add an article's cards when you finish it; re-imports update cards and keep your history."
 heading: "Flashcards"
 level: Beginner
