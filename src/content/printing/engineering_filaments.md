@@ -143,7 +143,7 @@ Where should a printer running ABS sit: the home office, or a spare room with a 
 
 ## What's Next
 
-Warping is one of several ways a print can fail, and the plastic is only one of the causes. **[Troubleshooting Prints](/printing/troubleshooting/)** works back from what a failed print looks like to what went wrong.
+The chamber these plastics need is the same one PLA and PETG print in. **[Enclosed Printers](/printing/enclosed_printers/)** covers when that warm air softens them, when to open the door, and what the P2S does with its air and fumes.
 
 ## Further Reading
 

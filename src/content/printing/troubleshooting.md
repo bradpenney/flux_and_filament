@@ -90,7 +90,7 @@ When nothing comes out, or the extrusion is uneven, the fault is somewhere betwe
 
 Bambu separates clogs by where they happen:
 
-- **In the extruder.** The filament is deformed and jammed at the drive gears. Bambu's causes: a chamber so warm that PLA or PETG softens and gets flattened by the gears (the fix is to open an enclosed printer's door or lid for these plastics), worn or faulty gears, very soft filament such as TPU 85A, and filament that's thicker or thinner in places.
+- **In the extruder.** The filament is deformed and jammed at the drive gears. Bambu's causes: a chamber so warm that PLA or PETG softens and gets flattened by the gears (the fix is to open an enclosed printer's door or lid for these plastics, as [Enclosed Printers](/printing/enclosed_printers/#question-one-what-does-the-enclosure-do-to-pla-and-petg) explains), worn or faulty gears, very soft filament such as TPU 85A, and filament that's thicker or thinner in places.
 - **In the nozzle.** The plastic doesn't melt fully or can't flow: the temperature is too low, the print is too fast to melt the filament in time, or debris has built up inside, which fibre-filled filaments are prone to leave.
 
 Bambu's own test separates the two: heat the nozzle to 220 °C, load PLA and extrude by hand. A long, smooth strand dropping straight down means the nozzle is clear and the gears work; a short, rough one means the nozzle channel is narrowed or the gears are at fault.

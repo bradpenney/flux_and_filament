@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Two schematic top views of a P2S. In cooling mode, for PLA and PETG, the intake unit draws outside air into the chamber, across the bed, and the warm air leaves through the rear vents. In heating mode, for ABS, ASA, PC and nylon, the intake is closed and the chamber air circulates through the activated-carbon filter at the rear right and back, while the bed and hotend warm it.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeebe5"/><stop offset="1" stop-color="#e9e5de"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="10" y="10" width="880" height="380" rx="14" fill="url(#panel)" stroke="#aaa395" stroke-opacity="0.6"/>
+<text x="450.0" y="44.0" font-size="17" fill="#5a676e" text-anchor="middle" font-weight="bold">The P2S's two air modes: draw cool air in, or keep warm air in</text>
+<text x="270.0" y="86.0" font-size="14" fill="#225b90" text-anchor="middle" font-weight="bold">Cooling mode: PLA, PETG</text>
+<text x="700.0" y="86.0" font-size="14" fill="#9a4a16" text-anchor="middle" font-weight="bold">Heating mode: ABS, ASA, PC, nylon</text>
+<rect x="110" y="150" width="320" height="200" rx="10" fill="#e3e5e8" stroke="#a7a298" stroke-width="3"/>
+<rect x="205" y="265" width="150" height="55" rx="4" fill="#efbc9a" stroke="#b05519"/>
+<text x="280.0" y="297.0" font-size="12" fill="#6e3510" text-anchor="middle" font-weight="bold">bed + hotend</text>
+<rect x="120" y="168" width="64" height="44" rx="5" fill="#accdeb" stroke="#2768a4"/>
+<text x="152.0" y="186.0" font-size="11" fill="#184167" text-anchor="middle" font-weight="bold">intake</text>
+<text x="152.0" y="201.0" font-size="11" fill="#184167" text-anchor="middle" font-weight="bold">unit</text>
+<rect x="356" y="168" width="64" height="44" rx="5" fill="#d4dae2" stroke="#707986"/>
+<text x="388.0" y="186.0" font-size="11" fill="#40454c" text-anchor="middle" font-weight="bold">carbon</text>
+<text x="388.0" y="201.0" font-size="11" fill="#40454c" text-anchor="middle" font-weight="bold">filter</text>
+<text x="270.0" y="140.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">rear</text>
+<text x="270.0" y="368.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">front door</text>
+<line x1="60.0" y1="190.0" x2="118.0" y2="190.0" stroke="#3182ce" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="64.0" y="172.0" font-size="12" fill="#2768a5" text-anchor="middle" font-weight="bold">outside air</text>
+<path d="M 170 216 C 190 260, 230 258, 260 260" fill="none" stroke="#3182ce" stroke-width="3"/>
+<line x1="250.0" y1="259.0" x2="262.0" y2="261.0" stroke="#3182ce" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 350 263 C 360 230, 330 190, 310 156" fill="none" stroke="#dd6b20" stroke-width="3"/>
+<line x1="312.0" y1="160.0" x2="310.0" y2="128.0" stroke="#dd6b20" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="322.0" y="138.0" font-size="12" fill="#a34f18" text-anchor="start" font-weight="bold">out the rear vents</text>
+<rect x="540" y="150" width="320" height="200" rx="10" fill="#e3e5e8" stroke="#a7a298" stroke-width="3"/>
+<rect x="635" y="265" width="150" height="55" rx="4" fill="#efbc9a" stroke="#b05519"/>
+<text x="710.0" y="297.0" font-size="12" fill="#6e3510" text-anchor="middle" font-weight="bold">bed + hotend</text>
+<rect x="550" y="168" width="64" height="44" rx="5" fill="#accdeb" stroke="#2768a4"/>
+<text x="582.0" y="186.0" font-size="11" fill="#184167" text-anchor="middle" font-weight="bold">intake</text>
+<text x="582.0" y="201.0" font-size="11" fill="#184167" text-anchor="middle" font-weight="bold">unit</text>
+<rect x="786" y="168" width="64" height="44" rx="5" fill="#d4dae2" stroke="#707986"/>
+<text x="818.0" y="186.0" font-size="11" fill="#40454c" text-anchor="middle" font-weight="bold">carbon</text>
+<text x="818.0" y="201.0" font-size="11" fill="#40454c" text-anchor="middle" font-weight="bold">filter</text>
+<text x="700.0" y="140.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">rear</text>
+<text x="700.0" y="368.0" font-size="11" fill="#5a676e" text-anchor="middle" font-weight="normal">front door</text>
+<line x1="494" y1="190" x2="542" y2="190" stroke="#73848d" stroke-width="3" stroke-dasharray="5 5"/>
+<line x1="510" y1="178" x2="526" y2="202" stroke="#fb4a4a" stroke-width="3"/>
+<line x1="526" y1="178" x2="510" y2="202" stroke="#fb4a4a" stroke-width="3"/>
+<text x="518.0" y="224.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="bold">intake</text>
+<text x="518.0" y="239.0" font-size="12" fill="#5a676e" text-anchor="middle" font-weight="bold">closed</text>
+<path d="M 614 200 C 680 220, 740 220, 784 200 M 810 214 C 820 290, 810 335, 700 335 C 600 335, 570 290, 580 216" fill="none" stroke="#dd6b20" stroke-width="3"/>
+<line x1="760.0" y1="206.0" x2="782.0" y2="200.0" stroke="#dd6b20" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="582.0" y1="234.0" x2="580.0" y2="216.0" stroke="#dd6b20" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>

@@ -1140,12 +1140,17 @@
               "url": "/printing/engineering_filaments/"
             },
             {
+              "title": "Enclosed Printers",
+              "slug": "enclosed_printers",
+              "url": "/printing/enclosed_printers/"
+            },
+            {
               "title": "Troubleshooting Prints",
               "slug": "troubleshooting",
               "url": "/printing/troubleshooting/"
             }
           ],
-          "lede": "Printing Basics ends with a first print; this topic is about what comes after it. It starts with the water every spool absorbs and how to get it out, moves on to the plastics that do more than PLA and PETG and need an enclosed printer to do it, and ends by working back from a failed print to its cause.",
+          "lede": "Printing Basics ends with a first print; this topic is about what comes after it. It starts with the water every spool absorbs and how to get it out, moves on to the plastics that do more than PLA and PETG and need an enclosed printer to do it, then to running that printer for every plastic, and ends by working back from a failed print to its cause.",
           "summary": "Printing Basics ends with a first print; this topic is about what comes after it.",
           "stages": [
             {
@@ -1153,6 +1158,7 @@
               "slugs": [
                 "drying_and_storage",
                 "engineering_filaments",
+                "enclosed_printers",
                 "troubleshooting"
               ]
             }

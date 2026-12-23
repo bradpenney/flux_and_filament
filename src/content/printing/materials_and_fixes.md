@@ -7,7 +7,7 @@ kind: topic
 section: printing
 ---
 
-Printing Basics ends with a first print; this topic is about what comes after it. It starts with the water every spool absorbs and how to get it out, moves on to the plastics that do more than PLA and PETG and need an enclosed printer to do it, and ends by working back from a failed print to its cause.
+Printing Basics ends with a first print; this topic is about what comes after it. It starts with the water every spool absorbs and how to get it out, moves on to the plastics that do more than PLA and PETG and need an enclosed printer to do it, then to running that printer for every plastic, and ends by working back from a failed print to its cause.
 
 Each article stands on its own, but they're written to be read in this order. [Filament Materials](/printing/filament_materials/) and [First Print and Calibration](/printing/first_print/) come first if the printer is new.
 
@@ -15,7 +15,7 @@ Each article stands on its own, but they're written to be read in this order. [F
 
 ## 1. Past the First Print
 
-Keeping filament dry, choosing a plastic for heat or weather, and diagnosing what went wrong.
+Keeping filament dry, choosing a plastic for heat or weather, managing an enclosed printer's air, and diagnosing what went wrong.
 
 :::cards
 - [Drying and Storing Filament](/printing/drying_and_storage/)
@@ -25,6 +25,10 @@ Keeping filament dry, choosing a plastic for heat or weather, and diagnosing wha
 - [Engineering Filaments](/printing/engineering_filaments/)
 
   ABS, ASA, PC and nylon: the heat and weather they take, why they warp on an open printer, fumes and hardened nozzles
+
+- [Enclosed Printers: Heat, Airflow and Filters in a Closed Chamber](/printing/enclosed_printers/)
+
+  when a warm chamber softens PLA and PETG, the door rule, the P2S's two airflow modes, and what its carbon filter can't do
 
 - [Troubleshooting Prints](/printing/troubleshooting/)
 
