@@ -13,6 +13,7 @@
   --rule: #c5c1b8;
   --magenta: #a3166a;
   --buoy-red: #b8322a;
+  --buoy-red-text: #ad2f27; /* the same red, darkened to 4.6:1 on the danger callout's tint */
   --buoy-green: #2c7a4b;
   --section: var(--magenta);
   --brown: #9a7446;      /* height contours */
@@ -317,7 +318,7 @@ main { display: block; }
 .callout-title, .callout > summary { font-weight: 600; margin: 0 0 0.4rem; }
 .callout-warning { border-left-color: var(--amber); background: var(--callout-warning); }
 .callout-danger { border-left-color: var(--buoy-red); background: var(--callout-danger); }
-.callout-danger .callout-title { color: var(--buoy-red); }
+.callout-danger .callout-title { color: var(--buoy-red-text); }
 .callout-tip { border-left-color: var(--buoy-green); background: var(--callout-tip); }
 
 details.callout > summary { cursor: pointer; margin: 0; list-style: none; display: flex; gap: 0.6rem; align-items: baseline; }
