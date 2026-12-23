@@ -1,0 +1,8 @@
+#!/bin/sh
+# Refuse a commit while any narration is out of date: a spoken script changed without a re-render,
+# or a narrated article changed since it was narrated (Brad, 2026-12-23). Standard library only.
+# Enabled per clone with:  git config core.hooksPath .githooks
+# Fix as the message says, or, for an edit that changes nothing spoken:  python3 audio/render.py --accept <key>
+python3 audio/render.py --check >&2 && exit 0
+echo "pre-commit: narration out of date (see above). Not committed." >&2
+exit 1

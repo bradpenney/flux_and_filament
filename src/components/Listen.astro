@@ -8,6 +8,8 @@
 // topic's first unread article. When one ends it's marked read in the logbook and the next unread
 // one starts, in the same <audio> element, so a locked phone keeps going. The lock screen and a
 // car's controls (Media Session) can play, pause, skip 15 s back or 30 s on, and change article.
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import audio from '../data/audio.json';
 import { STRUCTURE } from '../data/structure';
 import type { SectionKey } from '../data/sections';
@@ -15,11 +17,21 @@ import { SECTIONS } from '../data/sections';
 
 interface Props { section: SectionKey; slug: string; isTopic: boolean }
 const { section, slug, isTopic } = Astro.props;
-const narrated = audio as Record<string, { seconds: number; title: string }>;
+const narrated = audio as Record<string, { seconds: number; title: string; source?: string }>;
+// Same hash as audio/render.py's article_hash(): the article body, front matter left out. If the
+// article was edited after it was narrated, say so rather than play it as if it were current.
+const warned: Set<string> = ((globalThis as any).__ffAudioWarned ??= new Set());
+const outdated = (url: string) => {
+  let text = readFileSync(`src/content${url.replace(/\/$/, '')}.md`, 'utf8');
+  if (text.startsWith('---\n')) text = text.slice(4).split('\n---\n').slice(1).join('\n---\n');
+  const stale = createHash('sha256').update(text).digest('hex').slice(0, 16) !== narrated[url].source;
+  if (stale && !warned.has(url)) { warned.add(url); console.warn(`\naudio: ${url} was edited after it was narrated; see audio/render.py --check`); }
+  return stale;
+};
 const s = STRUCTURE[section];
 const queue = s.topics.flatMap((t) => t.pages.filter((p) => narrated[p.url]).map((p) => ({
   path: p.url, title: p.title, topic: t.name, seconds: narrated[p.url].seconds,
-  src: `/api/audio${p.url.replace(/\/$/, '')}.mp3`,
+  src: `/api/audio${p.url.replace(/\/$/, '')}.mp3`, outdated: outdated(p.url),
 })));
 const here = `/${section}/${slug}/`;
 const topic = isTopic ? s.topics.find((t) => t.overview?.url === here) : null;
@@ -93,7 +105,7 @@ const minutes = isTopic ? mins(queue.filter((q) => topicPaths.includes(q.path)).
       $('.listen-now').innerHTML = '';
       const a = document.createElement('a');
       a.href = q.path; a.textContent = q.title;
-      $('.listen-now').append('Now playing: ', a, ` (${q.topic})`);
+      $('.listen-now').append('Now playing: ', a, ` (${q.topic})`, q.outdated ? '. Recorded before the article\'s latest edit.' : '');
       $('.listen-bar').hidden = false;
       return audio.play().catch(() => {});
     };

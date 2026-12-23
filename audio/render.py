@@ -6,6 +6,7 @@
     cd audio && poetry run python render.py --no-upload KEY ...  # render only (background jobs have no network)
     cd audio && poetry run python render.py --upload-only KEY ...  # then upload what was rendered
     python3 audio/render.py --check                              # stdlib only: fail if any MP3 is stale
+    python3 audio/render.py --accept KEY ...                     # the article changed, but not what's spoken
 
 A script is plain text, one spoken paragraph per block. Lines starting with '#' are spoken
 headings, with a longer pause around them; '[pause N]' is N seconds of silence. Front matter
@@ -15,8 +16,16 @@ The voice is Kokoro (kokoro-onnx, on the CPU), British male "bm_george" (Brad's 
 Model files live in ~/.cache/flux-audio. Output: 64 kbps mono MP3, about 0.5 MB a minute.
 
 src/data/audio.json is the manifest the site reads: for each article path, the script's hash,
-the voice, the duration and the size. --check compares hashes, so a script edited without
-re-rendering fails `npm run check`.
+the hash of the article it was narrated from ("source"), the voice, the duration and the size.
+--check fails `npm run check` in two cases:
+  - the script changed since its MP3 was rendered: render it again;
+  - the ARTICLE changed since it was narrated (Brad, 2026-12-23: "if the article changes, the
+    audio gets regenerated"): bring audio/scripts/<key>.md in line with the article and render
+    it, or, if the edit changes nothing that's spoken (a link, a typo in a figure caption), run
+    --accept <key> to record the article as narrated as it stands.
+The same check runs as a git pre-commit hook (.githooks/pre-commit; enable in a fresh clone with
+`git config core.hooksPath .githooks`). The build can't render (no Kokoro, no R2 key on Cloudflare), so components/Listen.astro repeats
+the source check at build time and tells listeners when a narration predates the article's edit.
 
 Uploads read ~/.config/flux-audio/r2.env (R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY,
 a token limited to the flux-audio bucket) and hand them to rclone through its environment; they
@@ -86,6 +95,14 @@ def digest(text: str) -> str:
     return hashlib.sha256(f"{VOICE}|{LANG}|{SPEED}|{sorted(SAY_AS.items())}|{text}".encode()).hexdigest()[:16]
 
 
+def article_hash(key: str) -> str:
+    """Hash of an article's body (front matter left out), as Listen.astro computes it at build time."""
+    text = (ROOT / "src" / "content" / f"{key}.md").read_text()
+    if text.startswith("---\n"):
+        text = text[4:].split("\n---\n", 1)[1]
+    return hashlib.sha256(text.encode()).hexdigest()[:16]
+
+
 def load_manifest() -> dict:
     return json.loads(MANIFEST.read_text()) if MANIFEST.exists() else {}
 
@@ -127,7 +144,7 @@ def render(script: Path) -> dict:
                         str(mp3)], check=True)
     seconds = round(len(audio) / rate)
     print(f"  {key_of(script)}: {seconds // 60}:{seconds % 60:02d}, {mp3.stat().st_size / 1e6:.1f} MB")
-    return {"hash": digest(text), "voice": VOICE, "seconds": seconds, "bytes": mp3.stat().st_size,
+    return {"hash": digest(text), "source": article_hash(key_of(script)), "voice": VOICE, "seconds": seconds, "bytes": mp3.stat().st_size,
             "title": meta.get("title", ""), "file": mp3}
 
 
@@ -156,6 +173,8 @@ def main() -> int:
     ap.add_argument("keys", nargs="*", help="scripts to render, as section/slug")
     ap.add_argument("--all", action="store_true", help="render every script whose text changed")
     ap.add_argument("--check", action="store_true", help="fail if any script differs from its rendered MP3; render nothing")
+    ap.add_argument("--accept", action="store_true",
+                    help="record the articles as narrated as they stand (an edit that changes nothing spoken)")
     ap.add_argument("--no-upload", action="store_true", help="render locally only")
     ap.add_argument("--upload-only", action="store_true",
                     help="upload already-rendered MP3s from audio/out/ (after a --no-upload render, e.g. in the background)")
@@ -170,9 +189,24 @@ def main() -> int:
             print(f"audio: stale or never rendered: {k} (cd audio && poetry run python render.py {k})")
         for k in orphans:
             print(f"audio: in the manifest with no script: {k}")
-        if not stale and not orphans:
+        moved = [key_of(s) for s in scripts if key_of(s) not in stale
+                 and manifest[f"/{key_of(s)}/"].get("source") != article_hash(key_of(s))]
+        for k in moved:
+            print(f"audio: the article changed since it was narrated: {k} (update audio/scripts/{k}.md and render it, "
+                  f"or if nothing spoken changed: python3 audio/render.py --accept {k})")
+        if not stale and not orphans and not moved:
             print(f"audio: in step ({len(scripts)} scripts)")
-        return 1 if stale or orphans else 0
+        return 1 if stale or orphans or moved else 0
+
+    if args.accept:
+        for k in args.keys:
+            entry = manifest.get(f"/{k}/")
+            if not entry or entry.get("hash") != digest((SCRIPTS / f"{k}.md").read_text()):
+                sys.exit(f"{k}: its script isn't rendered as it stands; render it instead of accepting")
+            entry["source"] = article_hash(k)
+            print(f"  accepted {k}: narration stands for the article as it is now")
+        MANIFEST.write_text(json.dumps(dict(sorted(manifest.items())), indent=2) + "\n")
+        return 0
 
     if args.upload_only:
         for k in args.keys:
