@@ -506,7 +506,8 @@
           "overview": "cad_cam_workflow",
           "pages": [
             "cam_basics",
-            "v_carving"
+            "v_carving",
+            "pockets_and_inlays"
           ]
         },
         {

@@ -143,7 +143,7 @@ Toward a corner, the largest circle that fits between the two edges shrinks to n
 
 ## What's Next
 
-The file is written, and a V-carve depends on the stock sitting flat and still more than any other cut. **[Workholding and Surfacing](/cnc/workholding_and_surfacing/)** holds the board where work zero was set, and cuts the spoilboard flat to the machine.
+A V-carve can also cut half of a joint. **[Pockets and Inlays](/cnc/pockets_and_inlays/)** clears areas with Pocket Shape, shows why a flat inlay won't fit at its corners, and uses two mirrored V-carves to set one wood into another.
 
 ## Further Reading
 

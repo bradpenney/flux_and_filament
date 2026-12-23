@@ -964,16 +964,22 @@
               "title": "V-Carving",
               "slug": "v_carving",
               "url": "/cnc/v_carving/"
+            },
+            {
+              "title": "Pockets and Inlays",
+              "slug": "pockets_and_inlays",
+              "url": "/cnc/pockets_and_inlays/"
             }
           ],
-          "lede": "A drawing has no bit in it; this topic is about turning one into a toolpath. CAM (computer-aided manufacturing) software decides where the bit's centre travels and how deep it goes, and writes the G-code. Both articles use FreeCAD's CAM workbench, which is free and open source: first the plan every operation shares, then a kind of cut whose depth changes as it goes.",
+          "lede": "A drawing has no bit in it; this topic is about turning one into a toolpath. CAM (computer-aided manufacturing) software decides where the bit's centre travels and how deep it goes, and writes the G-code. The articles use FreeCAD's CAM workbench, which is free and open source: first the plan every operation shares, then a kind of cut whose depth changes as it goes, then clearing whole areas and fitting one wood into another.",
           "summary": "A drawing has no bit in it; this topic is about turning one into a toolpath.",
           "stages": [
             {
               "name": "Planning the Cut",
               "slugs": [
                 "cam_basics",
-                "v_carving"
+                "v_carving",
+                "pockets_and_inlays"
               ]
             }
           ]

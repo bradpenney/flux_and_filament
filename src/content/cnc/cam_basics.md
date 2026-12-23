@@ -55,7 +55,7 @@ The offset fixes where the bit goes in X and Y. Z comes next, because a bit can'
 - **Step Down** — how deep each pass goes. A 12 mm deep profile with a 3 mm Step Down cuts four passes.
 - **Finish Depth** — an optional thin last pass, for a cleaner floor.
 
-A cut that clears a whole area, such as a recess for an inlay, needs one more setting. FreeCAD's **Pocket Shape** operation clears a pocket in rows, and its **Step Over** is how far apart they are, as a percent of the bit's diameter. A smaller step over leaves a cleaner floor at the cost of more passes. The **Adaptive** operation takes a different approach: it varies the path so the amount of bit in the material never exceeds a set maximum, which keeps the load on the bit even where an ordinary pocket would bury it in a corner.
+A cut that clears a whole area, such as a recess for an [inlay](/cnc/pockets_and_inlays/), needs one more setting. FreeCAD's **Pocket Shape** operation clears a pocket in rows, and its **Step Over** is how far apart they are, as a percent of the bit's diameter. A smaller step over leaves a cleaner floor at the cost of more passes. The **Adaptive** operation takes a different approach: it varies the path so the amount of bit in the material never exceeds a set maximum, which keeps the load on the bit even where an ordinary pocket would bury it in a corner.
 
 ## Idea Four: Which Way Around the Part
 
