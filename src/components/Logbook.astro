@@ -8,8 +8,8 @@
 // other readers' pages make no request.
 ---
 <p class="logbook-foot" data-pagefind-ignore>
-  <span class="logbook-out"><a class="logbook-signin" href="/api/login?next=/">Sign in</a> to keep a reading log across devices. Every page reads the same without it.</span>
-  <span class="logbook-in" hidden>Reading log: signed in as <span class="logbook-who"></span>. <a href="/cdn-cgi/access/logout" class="logbook-signout">Sign out</a></span>
+  <span class="logbook-out"><a class="logbook-signin" href="/api/login?next=/">Sign in</a> to keep a reading log across devices. Every page reads the same without it; the <a href="/privacy/">privacy notice</a> says what signing in stores.</span>
+  <span class="logbook-in" hidden>Reading log: signed in as <span class="logbook-who"></span>. <a href="/api/progress?download=1" download>Download my log</a>, <button type="button" class="logbook-erase">Delete my log</button>, or <a href="/cdn-cgi/access/logout" class="logbook-signout">Sign out</a>. <a href="/privacy/">Privacy</a>.</span>
 </p>
 <script is:inline>
   (() => {
@@ -60,6 +60,14 @@
         foot.querySelector('.logbook-who').textContent = body.email;
         window.ffLogbook = Object.keys(read);
         paint();
+        foot.querySelector('.logbook-erase').addEventListener('click', async (ev) => {
+          const n = Object.keys(read).length;
+          if (!confirm(`Delete your whole reading log (${n} ${n === 1 ? 'article' : 'articles'})? This can't be undone.`)) return;
+          ev.target.disabled = true;
+          const r = await fetch('/api/progress?all=1', { method: 'DELETE', credentials: 'same-origin', redirect: 'manual' }).catch(() => null);
+          if (r?.ok) location.reload();
+          else { ev.target.disabled = false; ev.target.textContent = 'Delete my log (failed: sign in again and retry)'; }
+        });
         const button = document.querySelector('.logbook-mark button');
         button?.addEventListener('click', async () => {
           const on = !(location.pathname in read);

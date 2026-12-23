@@ -42,6 +42,7 @@ function fakeDB() {
             },
             async run() {
               if (sql.startsWith('INSERT')) { const k = `${a[0]} ${a[1]}`; if (!rows.has(k)) rows.set(k, { email: a[0], path: a[1], read_at: a[2] }); }
+              else if (sql.startsWith('DELETE') && a.length === 1) { for (const [k, r] of rows) if (r.email === a[0]) rows.delete(k); }
               else if (sql.startsWith('DELETE')) rows.delete(`${a[0]} ${a[1]}`);
               else assert.fail(sql);
             },
@@ -140,6 +141,21 @@ test('login returns to the page, and only to this site', async () => {
   assert.equal(await loc('//evil.example/'), `${ORIGIN}/`);
   assert.equal(await loc('https://evil.example/'), `${ORIGIN}/`);
   assert.equal(await loc('/\\evil.example'), `${ORIGIN}/`);
+});
+
+test('a reader can download and erase their own log, and only theirs', async () => {
+  const e = env();
+  const me = await token(), them = await token({ email: 'other@example.com' });
+  await call(e, '/api/progress?path=/electronics/dc_motors/', { method: 'PUT', jwt: me });
+  await call(e, '/api/progress?path=/electronics/tools/multimeter/', { method: 'PUT', jwt: me });
+  await call(e, '/api/progress?path=/electronics/dc_motors/', { method: 'PUT', jwt: them });
+  const dl = await call(e, '/api/progress?download=1', { jwt: me });
+  assert.match(dl.headers.get('content-disposition'), /attachment/);
+  assert.equal(Object.keys((await dl.json()).read).length, 2);
+  assert.equal((await call(e, '/api/progress?all=1', { method: 'DELETE', jwt: me, origin: 'https://evil.example' })).status, 403);
+  assert.equal((await call(e, '/api/progress?all=1', { method: 'DELETE', jwt: me })).status, 200);
+  assert.deepEqual((await (await call(e, '/api/progress', { jwt: me })).json()).read, {});
+  assert.deepEqual(Object.keys((await (await call(e, '/api/progress', { jwt: them })).json()).read), ['/electronics/dc_motors/']);
 });
 
 test('everything else is the static site', async () => {

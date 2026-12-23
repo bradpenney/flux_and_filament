@@ -1,0 +1,43 @@
+---
+// The privacy notice for the logbook (worker/README.md): what signing in stores, who handles it,
+// and how to see or erase it. Keep it in step with worker/index.js and components/Logbook.astro.
+import Base from '../layouts/Base.astro';
+const CONTACT = 'privacy@fluxandfilament.io';   // Cloudflare Email Routing forwards it to Brad's inbox
+const UPDATED = '23 December 2026';
+---
+<Base title="Privacy | Flux & Filament" description="What Flux & Filament stores when you sign in to keep a reading log, who handles it, and how to download or erase it. Without signing in, nothing.">
+  <div class="voyage-page privacy">
+    <h1>Privacy</h1>
+    <p class="lede">Every page on this site reads the same without signing in, and without signing in this site stores nothing about you. Signing in is only for keeping a reading log across devices. This page says what that stores, who handles it, and how to download or erase it.</p>
+    <p class="privacy-updated">Last updated {UPDATED}.</p>
+
+    <h2>If you don't sign in</h2>
+    <p>No account and no record. The section charts remember which articles you've opened, to fill in their islands, but that list is kept in your own browser's storage and never sent anywhere; the Clear button under a chart erases it. There's no analytics, no advertising, and nothing that follows you to other sites.</p>
+    <p>Like any website, the pages reach you through a hosting company, Cloudflare, which handles your IP address and browser details to deliver them and protect the site from attack. This site doesn't keep them.</p>
+
+    <h2>If you sign in</h2>
+    <p>Signing in is done by Cloudflare Access: you give your email address, Cloudflare emails you a one-time code, and once you enter it, Cloudflare tells this site the address. The site then stores two things:</p>
+    <ul>
+      <li><strong>Your email address</strong>, to keep your log separate from everyone else's.</li>
+      <li><strong>Each article you mark read</strong>: its address on this site, and the date and time you first marked it.</li>
+    </ul>
+    <p>Nothing else: no name, no password, no record of what you open without marking it. The log is used only to show you your own progress. It isn't sold or shared, and nobody will email you, apart from the sign-in codes Cloudflare sends when you ask for one.</p>
+    <p>Signing in sets one cookie, Cloudflare Access's sign-in cookie for this site, which keeps you signed in for up to a month. This site sets no other cookies of its own.</p>
+
+    <h2>Who handles it, and where</h2>
+    <p>Cloudflare, Inc. runs the site's hosting, the sign-in, and the database the log is kept in, as a service provider to this site. Your information may be stored and processed outside Canada, including in the United States. Cloudflare's own handling of it is described in the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>.</p>
+    <p>The site is run by one person, Brad Penney, who can see the log and the list of addresses that have signed in, in Cloudflare's dashboard, and looks at them only to keep the site working.</p>
+
+    <h2>Seeing, keeping and erasing your log</h2>
+    <p>Signed in, the foot of every page has three links:</p>
+    <ul>
+      <li><strong>Download my log</strong> — everything stored about you, as a file.</li>
+      <li><strong>Delete my log</strong> — erases every entry at once. It can't be undone.</li>
+      <li><strong>Sign out</strong> — ends the sign-in on this device.</li>
+    </ul>
+    <p>Your log is kept until you delete it. Deleting it leaves your address in Cloudflare's list of people who have signed in; to have that removed too, or for any other question or request about your information, write to <a href={`mailto:${CONTACT}`}>{CONTACT}</a>.</p>
+
+    <h2>Changes</h2>
+    <p>If what's stored ever changes, this page will say so first, with a new date at the top.</p>
+  </div>
+</Base>

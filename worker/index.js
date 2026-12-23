@@ -11,6 +11,8 @@
 //   GET    /api/progress         { email, read: { "/electronics/dc_motors/": "2026-12-23T…Z", … } }
 //   PUT    /api/progress?path=…  mark a page read
 //   DELETE /api/progress?path=…  unmark it
+//   DELETE /api/progress?all=1   erase this reader's whole log (the privacy notice's self-service delete)
+//   GET    /api/progress?download=1   the same JSON as a file, for keeping a copy
 //
 // Storage: D1, one row per (email, path); worker/schema.sql.
 
@@ -84,11 +86,17 @@ async function api(request, env, url) {
 
   if (request.method === 'GET') {
     const { results } = await env.DB.prepare('SELECT path, read_at FROM progress WHERE email = ?1 ORDER BY path').bind(email).all();
-    return json({ email, read: Object.fromEntries(results.map((r) => [r.path, r.read_at])) });
+    const res = json({ email, read: Object.fromEntries(results.map((r) => [r.path, r.read_at])) });
+    if (url.searchParams.get('download') === '1') res.headers.set('content-disposition', 'attachment; filename="flux-and-filament-reading-log.json"');
+    return res;
   }
 
   if (request.method !== 'PUT' && request.method !== 'DELETE') return json({ error: 'method not allowed' }, 405);
   if (!sameOrigin(request, url)) return json({ error: 'cross-origin write refused' }, 403);
+  if (request.method === 'DELETE' && url.searchParams.get('all') === '1') {
+    await env.DB.prepare('DELETE FROM progress WHERE email = ?1').bind(email).run();
+    return json({ erased: true });
+  }
   const path = url.searchParams.get('path') || '';
   if (path.length > MAX_PATH || !PATH_RE.test(path)) return json({ error: 'bad path' }, 400);
   // only pages that exist: the built site has an index.html for every real page

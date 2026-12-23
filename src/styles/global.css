@@ -558,6 +558,7 @@ details.callout-question details.callout { margin: 0.8rem 0 0; background: var(-
 .logbook-mark button[aria-pressed='true'] { color: var(--read-green); background: transparent; border-color: var(--read-green); }
 .logbook-mark button:focus-visible { outline: 2px solid var(--magenta); outline-offset: 2px; }
 .logbook-mark button:disabled { opacity: 0.6; cursor: progress; }
+.logbook-erase { font: inherit; color: var(--magenta); background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
 .logbook-when { margin: 0; font-size: var(--s-1); color: var(--ink-soft); }
 .read-tick { color: var(--read-green); font-weight: 700; margin-left: 0.35em; }
 .prose .cards li.is-read::before { content: '✓'; background: var(--section); color: var(--on-mark); }
@@ -625,3 +626,5 @@ details.callout-question details.callout { margin: 0.8rem 0 0; background: var(-
 ol.annotations > li { counter-increment: note; position: relative; padding-left: 2rem; }
 ol.annotations > li::before { content: counter(note); position: absolute; left: 0.1rem; top: 0.25em; }
 ol.annotations > li:target { background: color-mix(in srgb, var(--depth) 10%, transparent); }
+
+.privacy-updated { font-family: var(--sans); font-size: var(--s-1); color: var(--ink-soft); }
