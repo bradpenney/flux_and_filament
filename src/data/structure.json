@@ -903,6 +903,27 @@
               ]
             }
           ]
+        },
+        {
+          "name": "Calibration",
+          "overview": null,
+          "pages": [
+            {
+              "title": "Calibration",
+              "slug": "calibration",
+              "url": "/cnc/calibration/"
+            }
+          ],
+          "lede": "",
+          "summary": "GRBL never measures; it counts steps. Set steps per millimetre from the drive, check it with a ruler, then set the speed and travel limits.",
+          "stages": [
+            {
+              "name": "Calibration",
+              "slugs": [
+                "calibration"
+              ]
+            }
+          ]
         }
       ],
       "shelf": null,

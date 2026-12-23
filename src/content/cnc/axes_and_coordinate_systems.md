@@ -157,6 +157,7 @@ The next article, **[Reading G-code](/cnc/reading_gcode_basics/)**, shows how th
 
 - [Reading G-code](/cnc/reading_gcode_basics/) — how `G54` and axis coordinates show up line by line in a generated file
 - [Running a Job](/cnc/running_a_job/) — homing, unlocking and setting work zero from the sender, and why a reset during motion means homing again
+- [Calibration](/cnc/calibration/) — the steps-per-millimetre setting that turns a step count into a distance
 - [Magnetism and Electromagnetism](/electronics/magnetism/) — the electromagnets inside a stepper motor, in Electronics
 
 **Reference Hardware**

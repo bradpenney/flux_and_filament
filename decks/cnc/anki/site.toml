@@ -22,4 +22,5 @@ topics = [
     "Materials and Cutting",
     "CAD/CAM Workflow",
     "Machine Control",
+    "Calibration",
 ]
