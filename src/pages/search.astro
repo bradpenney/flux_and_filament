@@ -18,17 +18,48 @@ import Base from '../layouts/Base.astro';
     let pagefind;
     try { pagefind = await import('/pagefind/pagefind.js'); }
     catch { status.textContent = 'Search works on the built site; run npm run build, then npm run preview.'; }
-    let pending;
+    // The site spells the Canadian way (colour, centre, neighbour) and a reader may not. Pagefind stems words
+    // but knows nothing of spelling, so a query with either spelling also runs with the other, and the
+    // results are merged by score. Pairs go both ways; the site itself uses both "license" and "licence".
+    const PAIRS = [['color', 'colour'], ['gray', 'grey'], ['center', 'centre'], ['fiber', 'fibre'], ['behavior', 'behaviour'],
+      ['neighbor', 'neighbour'], ['modeling', 'modelling'], ['labeled', 'labelled'], ['millimeter', 'millimetre'],
+      ['centimeter', 'centimetre'], ['kilometer', 'kilometre'], ['traveling', 'travelling'], ['honor', 'honour'],
+      ['vapor', 'vapour'], ['defense', 'defence'], ['license', 'licence'], ['aluminium', 'aluminum'], ['liter', 'litre'],
+      ['analog', 'analogue'], ['catalog', 'catalogue'], ['centered', 'centred'], ['colored', 'coloured']];
+    const OTHER = new Map(PAIRS.flatMap(([a, b]) => [[a, b], [b, a]]));
+    function respell(term) {
+      // whole words and plurals only (colors -> colours); Pagefind's own stemming finds the other endings
+      return term.replace(/[a-z]+/gi, (w) => {
+        const lower = w.toLowerCase(), stem = lower.endsWith('s') ? lower.slice(0, -1) : lower;
+        if (OTHER.has(lower)) return OTHER.get(lower);
+        if (OTHER.has(stem)) return OTHER.get(stem) + 's';
+        return w;
+      });
+    }
+    async function searchBoth(term) {
+      const alt = respell(term);
+      const runs = [await pagefind.search(term)];
+      if (alt.toLowerCase() !== term.toLowerCase()) runs.push(await pagefind.search(alt));
+      const best = new Map();
+      for (const { results } of runs) for (const r of results) if (!best.has(r.id) || best.get(r.id).score < r.score) best.set(r.id, r);
+      return { results: [...best.values()].sort((a, b) => b.score - a.score), alt: runs.length > 1 ? alt : null };
+    }
+    let pending, latest = 0;
     q.addEventListener('input', () => {
       clearTimeout(pending);
       pending = setTimeout(async () => {
-        list.replaceChildren();
+        // a slower, older search must not write over a newer one: only the latest may touch the page
+        const mine = ++latest;
         const term = q.value.trim();
-        if (!pagefind || !term) { status.textContent = ''; return; }
-        const { results } = await pagefind.search(term);
-        status.textContent = results.length ? `${results.length} ${results.length === 1 ? 'page' : 'pages'} match “${term}”.` : `No page mentions “${term}”. Try a shorter word.`;
-        for (const r of results.slice(0, 20)) {
-          const d = await r.data();
+        if (!pagefind || !term) { list.replaceChildren(); status.textContent = ''; return; }
+        const { results, alt } = await searchBoth(term);
+        const items = [];
+        for (const r of results.slice(0, 20)) items.push(await r.data());
+        if (mine !== latest) return;
+        list.replaceChildren();
+        const also = alt ? ` or “${alt}”` : '';
+        status.textContent = results.length ? `${results.length} ${results.length === 1 ? 'page' : 'pages'} match “${term}”${also}.` : `No page mentions “${term}”${also}. Try a shorter word.`;
+        for (const d of items) {
           const li = document.createElement('li');
           const a = Object.assign(document.createElement('a'), { href: d.url, textContent: d.meta.title });
           const p = document.createElement('p');

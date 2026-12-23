@@ -165,8 +165,8 @@
       const f = num(calc, 'ant-f');
       if (!(f > 0)) { out.innerHTML = '<span class="calc-note">Enter a frequency in megahertz.</span>'; return; }
       out.innerHTML =
-        `<span class="calc-result">Half-wave dipole: <strong>${metres(143 / f)}</strong> (143 ÷ ${fmt(f)})</span>` +
-        `<span class="calc-result">Quarter-wave vertical: <strong>${metres(71.3 / f)}</strong> (71.3 ÷ ${fmt(f)})</span>` +
+        `<span class="calc-result">Half-wave dipole: <strong>${metres(143 / f)}</strong> (143 ÷ ${fmt(f, 6)})</span>` +
+        `<span class="calc-result">Quarter-wave vertical: <strong>${metres(71.3 / f)}</strong> (71.3 ÷ ${fmt(f, 6)})</span>` +
         `<span class="calc-note">In free space the wavelength is ${metres(300 / f)} and half of it ${metres(150 / f)}; a real wire resonates about 5% shorter.</span>`;
     };
     wire(calc, update);
