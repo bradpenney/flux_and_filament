@@ -47,7 +47,7 @@ Repeaters, simplex channels, satellites, and weak-signal modes (SSB and CW conta
   <figcaption>The band edges are law; the segments inside are a convention everyone follows.</figcaption>
 </figure>
 
-From the [RAC 2 m band plan](https://www.rac.ca/?p=4072), approved in October 2020:
+From the [RAC 2 m band plan](https://www.rac.ca/144-mhz-2m-page/), approved in October 2020:
 
 | Segment | Use | Status |
 |---|---|---|
@@ -179,7 +179,7 @@ Repeaters carry a lot of local talk; the rest of the bands are reached by callin
 
 **Band Plans & Clubs**
 
-- [RAC Canadian Two Metre (2m) Band Plan](https://www.rac.ca/?p=4072) — repeater, simplex, satellite, and digital segments, approved October 2020
+- [RAC Canadian Two Metre (2m) Band Plan](https://www.rac.ca/144-mhz-2m-page/) — repeater, simplex, satellite, and digital segments, approved October 2020
 
 **Related Articles**
 

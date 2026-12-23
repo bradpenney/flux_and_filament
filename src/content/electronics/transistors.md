@@ -269,7 +269,7 @@ Before the transistor, the same jobs were done by glass tubes with the air pumpe
 **Datasheets**
 
 - [onsemi P2N2222A NPN Transistor (PDF)](https://www.onsemi.com/pdf/datasheet/p2n2222a-d.pdf) — gain, saturation voltage, ratings, and the C-B-E pinout
-- [Infineon IRLZ44N Logic-Level MOSFET (PDF)](https://www.infineon.com/dgdl/irlz44npbf.pdf?fileId=5546d462533600a40153567217c32725) — on-resistance at 5 V and 4 V, gate threshold, and thermal resistance
+- [Infineon IRLZ44N Logic-Level MOSFET (PDF)](https://www.infineon.com/assets/row/public/documents/24/49/infineon-irlz44n-datasheet-en.pdf) — on-resistance at 5 V and 4 V, gate threshold, and thermal resistance
 
 **Deep Dives**
 

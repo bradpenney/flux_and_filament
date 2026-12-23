@@ -159,7 +159,7 @@ The deep dives start with the units themselves: **[Metric Prefixes and Units](/e
 **Fundamentals Elsewhere**
 
 - [Voltage, Current, Resistance, and Ohm's Law — SparkFun](https://learn.sparkfun.com/tutorials/voltage-current-resistance-and-ohms-law) — the same ground from a different angle
-- [Ohm's Law — The Physics Classroom](https://www.physicsclassroom.com/class/circuits/Lesson-3/Ohm-s-Law) — worked examples on V = IR
+- [Ohm's Law — The Physics Classroom](https://www.physicsclassroom.com/tutorial/Electric-Circuits/electrical-resistance-delta-vir-relationship/ohms-law) — worked examples on V = IR
 
 **Safety**
 

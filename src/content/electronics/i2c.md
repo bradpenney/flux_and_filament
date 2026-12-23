@@ -54,7 +54,7 @@ I²C pins are different. Each is **open drain**: inside, a transistor can connec
   <figcaption>The line is HIGH only if every device lets go, and LOW if any one pulls.</figcaption>
 </figure>
 
-TI's application note [Understanding the I²C Bus](https://www.ti.com/lit/an/slva704/slva704.pdf) puts it simply: an open-drain output "can either pull the bus down to a voltage (ground, in most cases), or 'release' the bus and let it be pulled up by a pull-up resistor." Two devices pulling LOW at once is harmless: the line is just LOW. Nothing ever fights.
+TI's application note [Understanding the I²C Bus](https://www.ti.com/lit/an/slva704a/slva704a.pdf) puts it simply: an open-drain output "can either pull the bus down to a voltage (ground, in most cases), or 'release' the bus and let it be pulled up by a pull-up resistor." Two devices pulling LOW at once is harmless: the line is just LOW. Nothing ever fights.
 
 :::info[Definition: Open Drain]{open}
 An output that can only connect its pin to ground or let it float. It can make a LOW but never a HIGH; an external pull-up resistor supplies the HIGH. Named after the drain terminal of the [MOSFET](/electronics/transistors/#field-effect-transistors-controlled-by-voltage) that does the pulling (with a bipolar transistor it's called **open collector**).
@@ -84,7 +84,7 @@ Each pin adds up to 10 pF by the same table, and the wires add more, so a short 
 
 ### START, Bits, ACK, STOP
 
-Because SCL marks every bit, SDA has a rule: it may only change while SCL is LOW. A change while SCL is HIGH means something else, and the bus uses exactly that for its two markers (TI's [Understanding the I²C Bus](https://www.ti.com/lit/an/slva704/slva704.pdf) has the details):
+Because SCL marks every bit, SDA has a rule: it may only change while SCL is LOW. A change while SCL is HIGH means something else, and the bus uses exactly that for its two markers (TI's [Understanding the I²C Bus](https://www.ti.com/lit/an/slva704a/slva704a.pdf) has the details):
 
 - **START:** SDA falls while SCL is HIGH. Every target starts listening.
 - **STOP:** SDA rises while SCL is HIGH. The bus is free again.
@@ -301,7 +301,7 @@ I²C trades speed for pins. **[SPI](/electronics/spi/)** makes the opposite trad
 **Datasheets and Application Notes**
 
 - [Microchip MCP9808 Datasheet (PDF)](https://ww1.microchip.com/downloads/en/DeviceDoc/25095A.pdf) — address pins, the temperature register, its format, and the conversion
-- [Texas Instruments: Understanding the I²C Bus (PDF)](https://www.ti.com/lit/an/slva704/slva704.pdf) — open drain, START and STOP, ACK and NACK, and registers
+- [Texas Instruments: Understanding the I²C Bus (PDF)](https://www.ti.com/lit/an/slva704a/slva704a.pdf) — open drain, START and STOP, ACK and NACK, and registers
 - [ATmega328P Datasheet (PDF)](https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/DataSheets/ATmega48A-PA-88A-PA-168A-PA-328-P-DS-DS40002061B.pdf) — the two-wire interface chapter and the pull-up resistor limits
 
 **Official Documentation**

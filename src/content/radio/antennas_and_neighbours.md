@@ -200,7 +200,7 @@ That completes the regulations on the Basic exam. [Getting Licensed](/radio/gett
 
 - [CPC-2-0-03: Radiocommunication and Broadcasting Antenna Systems](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/learn-more/key-documents/procedures/client-procedures-circulars-cpc/cpc-2-0-03-radiocommunication-and-broadcasting-antenna-systems) — Issue 6, July 2022: exclusions (section 6), consultation (section 4), general requirements (section 7)
 - [Safety Code 6 (2015)](https://www.canada.ca/en/health-canada/services/publications/health-risks-safety/limits-human-exposure-radiofrequency-electromagnetic-energy-range-3-300.html) — Health Canada's RF exposure limits
-- [Electromagnetic Compatibility Advisory Bulletins](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/node/405) — ISED's index, including EMCAB-2
+- [Electromagnetic Compatibility Advisory Bulletins](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/safety-and-compliance/electromagnetic-compatibility-advisory-bulletins-emcab) — ISED's index, including EMCAB-2
 - [RBR-4](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/regulations-reference-rbr/rbr-4-standards-operation-radio-stations-amateur-radio-service) — section 12, which makes CPC-2-0-03 binding on amateurs
 
 **Related Articles**

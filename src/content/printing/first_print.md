@@ -181,7 +181,7 @@ This is the last article in Printing Basics. From the [topic overview](/printing
 
 **Plate Care**
 
-- [Original Prusa i3 MK3S+ handbook](https://cdn.prusa3d.com/downloads/manual/prusa3d_manual_mk3s_en.pdf) — Prusa's guidance on cleaning a PEI print surface, in its chapter on preparing the steel sheet
+- [Original Prusa i3 MK3S+ handbook](https://www.prusa3d.com/downloads/manual/prusa3d_manual_mk3s_en.pdf) — Prusa's guidance on cleaning a PEI print surface, in its chapter on preparing the steel sheet
 
 **Related Articles**
 

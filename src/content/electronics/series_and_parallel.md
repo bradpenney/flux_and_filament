@@ -413,8 +413,8 @@ Meanwhile, build both circuits on a [breadboard](/electronics/tools/breadboards/
 **Fundamentals**
 
 - [Series and Parallel Circuits — SparkFun](https://learn.sparkfun.com/tutorials/series-and-parallel-circuits) — clear worked examples covering resistors, capacitors, and inductors
-- [Series Circuits — The Physics Classroom](https://www.physicsclassroom.com/class/circuits/Lesson-4/Series-Circuits) — current, voltage, and resistance rules with practice problems
-- [Parallel Circuits — The Physics Classroom](https://www.physicsclassroom.com/class/circuits/Lesson-4/Parallel-Circuits) — parallel rules in detail with mathematical analysis
+- [Series Circuits — The Physics Classroom](https://www.physicsclassroom.com/tutorial/Electric-Circuits/circuit-connections/series-circuits) — current, voltage, and resistance rules with practice problems
+- [Parallel Circuits — The Physics Classroom](https://www.physicsclassroom.com/tutorial/Electric-Circuits/circuit-connections/parallel-circuits) — parallel rules in detail with mathematical analysis
 
 **Tools**
 

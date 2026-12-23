@@ -34,7 +34,7 @@ The ionosphere forms when solar radiation ionizes the outer atmosphere: extreme 
   <figcaption>The sun builds the lower regions each morning; they fade after sunset.</figcaption>
 </figure>
 
-The ionization forms in regions at different heights, which [UCAR's Center for Science Education](https://scied.ucar.edu/ionosphere) describes as having no sharp boundaries:
+The ionization forms in regions at different heights, which [UCAR's Center for Science Education](https://scied.ucar.edu/learning-zone/atmosphere/ionosphere) describes as having no sharp boundaries:
 
 - **D region,** about 60 to 90 km, the closest to Earth. It doesn't return signals; it **absorbs** low-frequency HF waves during the day, and it's the least useful region for long-distance work. It disappears on most nights.
 - **E region,** about 90 to 150 km, below the F region. It returns signals by day and weakens at night.
@@ -190,7 +190,7 @@ Everything here depends on how much the sun is giving the ionosphere to work wit
 **Deep Dives**
 
 - [The Ionosphere: NOAA Space Weather Prediction Center](https://www.spaceweather.gov/phenomena/ionosphere) — how solar radiation forms it, and its height range
-- [The Ionosphere: UCAR Center for Science Education](https://scied.ucar.edu/ionosphere) — the D, E, and F regions, day and night
+- [The Ionosphere: UCAR Center for Science Education](https://scied.ucar.edu/learning-zone/atmosphere/ionosphere) — the D, E, and F regions, day and night
 
 **Related Articles**
 
