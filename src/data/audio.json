@@ -1,4 +1,12 @@
 {
+  "/radio/amateurs_code/": {
+    "hash": "e13e456014c5923c",
+    "source": "f9b040eb9c12f87d",
+    "voice": "bm_george",
+    "seconds": 447,
+    "bytes": 3574209,
+    "title": "The Amateur's Code"
+  },
   "/radio/beam_antennas/": {
     "hash": "c73237f4bd88c35d",
     "source": "3785af837c1a4b1c",
@@ -15,13 +23,21 @@
     "title": "Dipoles and Verticals",
     "source": "b16d5ab1ea46b1d7"
   },
+  "/radio/emergencies_on_the_air/": {
+    "hash": "512b0dd2c60e4372",
+    "source": "920f86fed25b12a1",
+    "voice": "bm_george",
+    "seconds": 722,
+    "bytes": 5776453,
+    "title": "Emergencies on the Air"
+  },
   "/radio/feedlines/": {
-    "hash": "8beb7f050bb63dc2",
+    "hash": "77e253c4c7c4986e",
+    "source": "5a9d4ec412bbd92d",
     "voice": "bm_george",
     "seconds": 854,
-    "bytes": 6831672,
-    "title": "Feedlines",
-    "source": "5a9d4ec412bbd92d"
+    "bytes": 6836472,
+    "title": "Feedlines"
   },
   "/radio/ground_and_line_of_sight/": {
     "hash": "8d45d89f05de4cc0",
@@ -32,12 +48,44 @@
     "title": "Ground Wave and Line of Sight"
   },
   "/radio/ionosphere_and_skip/": {
-    "hash": "69f88c7b4f46e397",
+    "hash": "092b0cf2646662a7",
     "source": "184b8c6a67097d41",
     "voice": "bm_george",
     "seconds": 814,
-    "bytes": 6512006,
+    "bytes": 6515078,
     "title": "The Ionosphere and Skip"
+  },
+  "/radio/logs_maps_and_time/": {
+    "hash": "6da8482e40537463",
+    "source": "e101a062142196da",
+    "voice": "bm_george",
+    "seconds": 561,
+    "bytes": 4489283,
+    "title": "Logs, Maps, and Time"
+  },
+  "/radio/making_a_voice_contact/": {
+    "hash": "5671c9a8688f1a92",
+    "source": "58a842530b050f45",
+    "voice": "bm_george",
+    "seconds": 671,
+    "bytes": 5368261,
+    "title": "Making a Voice Contact"
+  },
+  "/radio/morse_and_q_codes/": {
+    "hash": "2467d2b60edd3ebb",
+    "source": "c928e9216a308dc8",
+    "voice": "bm_george",
+    "seconds": 665,
+    "bytes": 5323717,
+    "title": "Morse Code and Q Codes"
+  },
+  "/radio/repeaters_and_simplex/": {
+    "hash": "a5380a78f77be1cb",
+    "source": "908272ebaacaa582",
+    "voice": "bm_george",
+    "seconds": 679,
+    "bytes": 5432580,
+    "title": "Repeaters and Simplex"
   },
   "/radio/sun_and_propagation/": {
     "hash": "52b975aa94663858",
@@ -56,11 +104,11 @@
     "source": "7453383ea4099c9c"
   },
   "/radio/vhf_uhf_antennas/": {
-    "hash": "21296db22a4bba39",
+    "hash": "e568786f1e69a3fd",
     "source": "260427ac85a1fa59",
     "voice": "bm_george",
-    "seconds": 952,
-    "bytes": 7613708,
+    "seconds": 953,
+    "bytes": 7625996,
     "title": "VHF and UHF Antennas to Build"
   }
 }

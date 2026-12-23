@@ -97,6 +97,7 @@
         // signed out, or the session ran out: Access answers with a redirect to its sign-in page
         signin.textContent = 'Sign in again';
         if (markSignin) markSignin.textContent = 'Sign in again to mark as read';
+        document.dispatchEvent(new CustomEvent('ff-logbook-out'));  // components/Listen.astro
       });
   })();
 </script>

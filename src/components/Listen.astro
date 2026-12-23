@@ -39,6 +39,9 @@ const show = !isTopic && !!narrated[here];
 const minutes = show ? `${Math.round(narrated[here].seconds / 60)} min` : '';
 ---
 {show && (
+  <p class="listen-out" hidden data-pagefind-ignore><span class="listen-out-icon" aria-hidden="true">▶</span> Read aloud, {minutes}. <a class="listen-signin" href={`/api/login?next=${here}`}>Sign in to listen</a>.</p>
+)}
+{show && (
   <section class="listen" hidden data-pagefind-ignore aria-label="Listen" data-here={here} data-section={SECTIONS[section].name}>
     <button type="button" class="listen-play" aria-pressed="false">
       <span class="listen-icon" aria-hidden="true">▶</span>
@@ -74,7 +77,19 @@ const minutes = show ? `${Math.round(narrated[here].seconds / 60)} min` : '';
     const clock = (t) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
 
     // shown only once the logbook has confirmed a sign-in
-    document.addEventListener('ff-logbook', () => { box.hidden = false; });
+    // signed out, the player gives way to one line asking the reader to sign in (Brad, 2026-12-23)
+    const out = document.querySelector('.listen-out');
+    const signedOut = (again) => {
+      if (!out) return;
+      if (again) out.querySelector('.listen-signin').textContent = 'Sign in again to listen';
+      out.hidden = false;
+    };
+    out?.querySelector('.listen-signin').addEventListener('click', () => { try { localStorage.setItem('ff-logbook', '1'); } catch (e) {} });
+    let wanted = false;
+    try { wanted = localStorage.getItem('ff-logbook') === '1'; } catch (e) {}
+    if (!wanted) signedOut(false);
+    document.addEventListener('ff-logbook-out', () => signedOut(true));
+    document.addEventListener('ff-logbook', () => { if (out) out.hidden = true; box.hidden = false; });
 
     const start = () => queue.findIndex((q) => q.path === here);
     const meta = (q) => {

@@ -555,6 +555,9 @@ details.callout-question details.callout { margin: 0.8rem 0 0; background: var(-
 /* Listen (components/Listen.astro): signed-in readers only */
 .listen { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; margin: 0 0 1.8rem; padding: 0.8rem 1rem; border: 1px solid var(--rule); border-left: 4px solid var(--depth); font-family: var(--sans); font-size: var(--s-1); }
 .listen[hidden] { display: none; }
+.listen-out { margin: 0 0 1.8rem; padding: 0.6rem 1rem; border: 1px solid var(--rule); border-left: 4px solid var(--depth); font-family: var(--sans); font-size: var(--s-1); color: var(--ink-soft); }
+.listen-out[hidden] { display: none; }
+.listen-out-icon { font-size: 0.85em; margin-right: 0.3rem; }
 .listen-play { display: inline-flex; align-items: center; gap: 0.5rem; font: inherit; font-weight: 600; color: var(--paper); background: var(--ink); border: 1px solid var(--ink); border-radius: 2px; padding: 0.5rem 1rem; min-height: 44px; cursor: pointer; }
 .listen-play:hover { background: var(--magenta); border-color: var(--magenta); }
 .listen-play:focus-visible, .listen-bar button:focus-visible, .listen-seek:focus-visible { outline: 2px solid var(--magenta); outline-offset: 2px; }

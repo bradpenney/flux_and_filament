@@ -70,7 +70,22 @@ def say_as(text: str) -> str:
     def swap(m: re.Match) -> str:
         out = SAY_AS[m.group(0).lower()]
         return out[0].upper() + out[1:] if m.group(0)[0].isupper() else out
-    return SAY_RE.sub(swap, text)
+    return ACRONYM_RE.sub(lambda m: ACRONYMS[m.group(0)], SAY_RE.sub(swap, text))
+
+
+# Acronyms with the letter A in them. Spelled with spaces, "A R R L", Kokoro reads that A as the
+# article "a"; "eh" makes it say the letter. Case-sensitive, so the verb "am" is left alone, and
+# a real article before an acronym ("a V H F signal") stays an article. Scripts write these
+# unspaced; in a call sign, a script writes the letter itself as "eh" ("V eh one X Y Z").
+ACRONYMS = {
+    "AC": "eh C",
+    "ACS": "eh C S",
+    "AM": "eh M",
+    "APRS": "eh P R S",
+    "ARRL": "eh R R L",
+    "SMA": "S M eh",
+}
+ACRONYM_RE = re.compile(r"\b(" + "|".join(ACRONYMS) + r")\b")
 
 
 def parse(text: str) -> tuple[dict, list[tuple[str, object]]]:

@@ -79,7 +79,7 @@ The type N connector was designed to resist moisture, with a constant impedance 
 
 The B N C has a quick bayonet lock, and is common on low-power transceivers and test instruments.
 
-And the S M A is small and threaded, and joins most modern handhelds to their antennas.
+And the SMA is small and threaded, and joins most modern handhelds to their antennas.
 
 Clean and tighten connectors regularly, to keep their contact resistance low. Outdoors, water getting into a connector is a common way for a good feedline to go bad.
 
@@ -157,7 +157,7 @@ Signals travel more slowly in a cable, mainly because of the dielectric: about t
 
 Loss is stated in decibels per unit length, so twice the cable loses twice the decibels, and loss rises with frequency. On H F, open-wire line loses least.
 
-And for connectors: the P L two fifty-nine on H F radios, the type N where moisture is a worry, the B N C for low power and test gear, and the S M A on handhelds.
+And for connectors: the P L two fifty-nine on H F radios, the type N where moisture is a worry, the B N C for low power and test gear, and the SMA on handhelds.
 
 [pause 1]
 

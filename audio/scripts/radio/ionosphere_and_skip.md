@@ -29,7 +29,7 @@ Ionization rises as the sun climbs, and falls after it sets. The ionosphere is m
 
 ### Day and night on the low bands.
 
-The D region explains a pattern every operator learns. In daylight, it absorbs the low H F frequencies before they can reach the higher regions. So the hundred and sixty and eighty metre bands are useful mainly for short-distance, ground-wave communication during the day, and they're at their worst in summer daytime, when the sun is highest and the D region strongest. After dark, the D region vanishes, the signals reach the F region, and the same bands open over long distances. It's also why distant A M broadcast stations, around one megahertz, come in at night but not during the day.
+The D region explains a pattern every operator learns. In daylight, it absorbs the low H F frequencies before they can reach the higher regions. So the hundred and sixty and eighty metre bands are useful mainly for short-distance, ground-wave communication during the day, and they're at their worst in summer daytime, when the sun is highest and the D region strongest. After dark, the D region vanishes, the signals reach the F region, and the same bands open over long distances. It's also why distant AM broadcast stations, around one megahertz, come in at night but not during the day.
 
 ## Idea two: frequency, angle, and skip.
 
@@ -81,7 +81,7 @@ And on the low bands, the M U F isn't the problem. It's D region absorption by d
 
 H F signals rarely hold steady. A signal arriving by more than one path, a one-hop and a two-hop path for example, varies in strength as small changes in the ionosphere shift the paths' relative timing. It's the H F version of the multipath fading heard on V H F.
 
-Selective fading happens when different frequencies within one signal fade differently, because of phase differences between the signal's parts at the receiver. It's more pronounced on wide-bandwidth signals, which is one reason H F voice is single sideband, not F M. A M and wideband modes come out garbled as different parts of the signal fade at different moments. The other main reason is space. A single sideband signal needs about three kilohertz, half an A M signal's width and a fraction of F M's, and the H F bands are narrow.
+Selective fading happens when different frequencies within one signal fade differently, because of phase differences between the signal's parts at the receiver. It's more pronounced on wide-bandwidth signals, which is one reason H F voice is single sideband, not F M. AM and wideband modes come out garbled as different parts of the signal fade at different moments. The other main reason is space. A single sideband signal needs about three kilohertz, half an AM signal's width and a fraction of F M's, and the H F bands are narrow.
 
 Polarization rarely survives the trip. Refraction, reflection, and Faraday rotation, a twisting of the wave's polarization by the Earth's magnetic field as it passes through the charged gas, all change a wave's polarization along the way. That's why matching polarization matters on V H F and U H F, but much less on H F.
 

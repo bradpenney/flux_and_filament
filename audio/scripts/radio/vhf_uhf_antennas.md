@@ -7,7 +7,7 @@ Flux and Filament. Radio, Antennas and Feedlines. Article five: V H F and U H F 
 
 [pause 1]
 
-An H F dipole is a project for a weekend and two tall supports. An antenna for the two metre band fits on a workbench. A quarter wave there is under half a metre, so a good one can be built in an evening from a coax connector and some brass rod. This article builds two published designs: the A R R L's quarter-wave ground plane, and a three-element Yagi cut from steel tape measure, designed by the radio amateur W B two H O L. Then it tunes them with an S W R meter.
+An H F dipole is a project for a weekend and two tall supports. An antenna for the two metre band fits on a workbench. A quarter wave there is under half a metre, so a good one can be built in an evening from a coax connector and some brass rod. This article builds two published designs: the ARRL's quarter-wave ground plane, and a three-element Yagi cut from steel tape measure, designed by the radio amateur W B two H O L. Then it tunes them with an S W R meter.
 
 Two ideas sit underneath both builds. First, at V H F and U H F, the antenna is small. V H F runs from thirty to three hundred megahertz, and U H F from three hundred megahertz to three gigahertz. Their wavelengths are a few metres or less, so the length formulas from Dipoles and Verticals give dimensions you can measure with a tape.
 
@@ -21,9 +21,9 @@ A safety note first. Cut steel tape measure has edges sharp enough to cut you ba
 
 A wavelength in metres is three hundred divided by the frequency in megahertz, so the middle of the two metre band, a hundred and forty-six megahertz, has a wavelength of about two point oh five metres. A quarter-wave vertical for it, by the seventy-one point three rule, comes to forty-eight point eight centimetres. The seventy centimetre band, four thirty to four fifty megahertz in Canada, is three times higher, and its antennas are a third the size.
 
-The A R R L's published ground planes land close to that rule. For a hundred and forty-six megahertz, its vertical is forty-nine point one centimetres, and its radials forty-seven point five. For four forty-five megahertz, where the rule gives sixteen centimetres, its vertical is sixteen point two, and its radials fourteen point six.
+The ARRL's published ground planes land close to that rule. For a hundred and forty-six megahertz, its vertical is forty-nine point one centimetres, and its radials forty-seven point five. For four forty-five megahertz, where the rule gives sixteen centimetres, its vertical is sixteen point two, and its radials fourteen point six.
 
-So the formula is a starting point, not a finished length. The A R R L's own lengths differ from it by a few millimetres, and its radials are shorter than its vertical. Treat any formula length as a first cut. The last step of every build here is to measure and trim.
+So the formula is a starting point, not a finished length. The ARRL's own lengths differ from it by a few millimetres, and its radials are shorter than its vertical. Treat any formula length as a first cut. The last step of every build here is to measure and trim.
 
 Small also means quick to change. A two metre beam is light enough to hold in one hand and turn, which is what makes the tape-measure Yagi useful for finding a hidden transmitter.
 
@@ -39,9 +39,9 @@ And turn a beam to match. A Yagi with its elements parallel to the ground is hor
 
 ## Build one: a quarter-wave ground plane.
 
-A quarter-wave ground plane is a vertical element with its own artificial ground: a few radials spreading out from the base. The A R R L's simplest version needs nothing but an S O two thirty-nine coax connector, four screws, and some rod.
+A quarter-wave ground plane is a vertical element with its own artificial ground: a few radials spreading out from the base. The ARRL's simplest version needs nothing but an S O two thirty-nine coax connector, four screws, and some rod.
 
-Step one, cut the rod. The A R R L specifies three thirty-seconds or one sixteenth inch brass welding rod, with three thirty-seconds preferred for two metres. Number ten or number twelve copper wire also works on two metres. Cut the vertical to forty-nine point one centimetres, nineteen and five sixteenths inches, and four radials to forty-seven point five centimetres, eighteen and eleven sixteenths inches.
+Step one, cut the rod. The ARRL specifies three thirty-seconds or one sixteenth inch brass welding rod, with three thirty-seconds preferred for two metres. Number ten or number twelve copper wire also works on two metres. Cut the vertical to forty-nine point one centimetres, nineteen and five sixteenths inches, and four radials to forty-seven point five centimetres, eighteen and eleven sixteenths inches.
 
 Step two, attach the radials. Form a small loop at the inside end of each one, and bolt it to one of the connector's four mounting holes, with number four forty hardware.
 
@@ -49,7 +49,7 @@ Step three, solder. A large soldering iron or a propane torch solders each radia
 
 Step four, bend the radials down forty-five degrees.
 
-Step five, mount and seal. The A R R L mounts it by passing the coax up through a plastic or aluminum mast, three quarters of an inch inside, with a hose clamp holding the coax plug in the end of the mast. Outdoors, put a little R T V sealant around the centre pin, to keep water out of the connector and the coax.
+Step five, mount and seal. The ARRL mounts it by passing the coax up through a plastic or aluminum mast, three quarters of an inch inside, with a hose clamp holding the coax plug in the end of the mast. Outdoors, put a little R T V sealant around the centre pin, to keep water out of the connector and the coax.
 
 The forty-five degree bend is what makes this a fifty ohm antenna. With flat radials, a quarter-wave vertical's feed point is about thirty-six ohms. Sloping the radials down brings it close to fifty ohms, the impedance of ordinary coax.
 
@@ -85,7 +85,7 @@ Five mistakes that are easy to make with a first V H F antenna.
 
 "Polarization doesn't matter." On H F the ionosphere scrambles it. On V H F and U H F, a cross-polarized antenna hears a line-of-sight signal weakly.
 
-"A ground plane needs to be on the ground." Its radials are its ground. The A R R L's version mounts on top of a mast.
+"A ground plane needs to be on the ground." Its radials are its ground. The ARRL's version mounts on top of a mast.
 
 "The formula is the finished length." It's a starting point. Measure and trim.
 
@@ -101,9 +101,9 @@ Question one. About how long is a quarter-wave vertical for a hundred and forty-
 
 [pause 5]
 
-Seventy-one point three divided by a hundred and forty-six: about forty-eight point eight centimetres. The A R R L's design uses forty-nine point one.
+Seventy-one point three divided by a hundred and forty-six: about forty-eight point eight centimetres. The ARRL's design uses forty-nine point one.
 
-Question two. Why are the radials of the A R R L ground plane bent down at forty-five degrees?
+Question two. Why are the radials of the ARRL ground plane bent down at forty-five degrees?
 
 [pause 4]
 
@@ -139,7 +139,7 @@ A two metre wavelength is about two metres, so a quarter-wave vertical is about 
 
 V H F and U H F signals keep their polarization by line of sight, while the ionosphere scrambles it on H F. F M and repeater stations are vertical, so their antennas should be too.
 
-The A R R L's ground plane is an S O two thirty-nine connector, a vertical of forty-nine point one centimetres, and four radials of forty-seven point five bent down forty-five degrees, which brings the feed point close to fifty ohms. Seal the centre pin outdoors.
+The ARRL's ground plane is an S O two thirty-nine connector, a vertical of forty-nine point one centimetres, and four radials of forty-seven point five bent down forty-five degrees, which brings the feed point close to fifty ohms. Seal the centre pin outdoors.
 
 The tape-measure Yagi uses steel tape elements on a P V C boom, with a five inch hairpin cancelling the feed point's capacitive reactance. It was modelled for a deep rear null: seven point three D B d forward, and more than fifty decibels front to back.
 
