@@ -242,6 +242,7 @@ That completes Radio Fundamentals: [the landing page](/radio/radio_fundamentals/
 - [Modulation: How CW, AM, SSB, and FM Carry a Signal](/radio/modulation/) — what each transmitter puts on the carrier
 - [Resonance and Tuned Circuits](/radio/resonance/) — the tuned circuits inside every filter and oscillator
 - [What Is a Radio Wave?](/radio/what_is_a_radio_wave/) — harmonics, which a frequency multiplier puts to use
+- [Software-Defined Radio](/radio/software_defined_radio/) — a receiver that keeps the mixer and does the rest in software
 
 **In Electronics**
 

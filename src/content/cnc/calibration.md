@@ -48,7 +48,7 @@ steps per mm = (steps per revolution × microsteps) ÷ mm per revolution
 Each term is a fact about the machine's hardware:
 
 - **Steps per revolution** is the motor's: the common hybrid stepper turns 1.8° a step, 200 steps a revolution.
-- **Microsteps** is the driver's. A stepper driver can split each full step into smaller ones (typically 1, 2, 4, 8 or 16) by sharing current between the motor's coils, so the motor moves more smoothly. GRBL's documentation notes that high microstep values can reduce the motor's torque, and advises the lowest that gives the resolution you need.
+- **Microsteps** is the driver's. A stepper driver can split each full step into smaller ones (typically 1, 2, 4, 8 or 16) by sharing current between the motor's coils, so the motor moves more smoothly ([Stepper Motors](/electronics/stepper_motors/#microstepping) explains how). GRBL's documentation notes that high microstep values can reduce the motor's torque, and advises the lowest that gives the resolution you need.
 - **Millimetres per revolution** is the drive's: how far the axis moves when the motor turns once. For a toothed belt, that's the number of teeth on the pulley times the distance between the belt's teeth. For a lead screw, it's the screw's **lead**, the distance the nut travels in one turn.
 
 <figure>
@@ -178,4 +178,5 @@ With the machine calibrated, everything in the section can go into one job. **[A
 
 - [Axes and Coordinate Systems](/cnc/axes_and_coordinate_systems/) — stepper motors, limit switches and homing
 - [Running a Job](/cnc/running_a_job/) — the console, alarms, and homing again after a hard limit
+- [Stepper Motors](/electronics/stepper_motors/) — the coils, the driver, and why steps get lost, in Electronics
 - [Magnetism and Electromagnetism](/electronics/magnetism/) — the electromagnets inside a stepper motor, in Electronics

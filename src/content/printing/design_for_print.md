@@ -18,7 +18,7 @@ The last article in **Printing Basics**, for when the models start being your ow
 
 A model downloaded from a library has usually been drawn by someone who knew how it would print. A part you draw yourself hasn't, and the problems show up in predictable places: a rounded edge that sags, a screw that won't go into its hole, two parts drawn to fit exactly that don't fit at all, a wall too thin to print.
 
-Each of these has a design rule that avoids it, and each rule comes from how a printer actually lays plastic, which the earlier articles explain. Four ideas cover most of it:
+Each of these has a design rule that avoids it, and each rule comes from how a printer lays plastic, which the earlier articles explain. Four ideas cover most of it:
 
 1. **Shape the part for the layers.** Edges facing down get chamfers, not fillets, and spans stay short.
 2. **Holes print small.** Draw them knowing that, and correct for it in the slicer.
@@ -91,7 +91,7 @@ Resin changes the rules, because the part hangs upside down from the platform an
   <figcaption>Resin parts are designed around the peel: less area per layer, and no sealed pocket to pull against.</figcaption>
 </figure>
 
-Hollowing also changes curing. Kudo3D's guide says the post-cure under UV mainly hardens the surface, and that a solid part takes much longer to cure through than a hollow one, with curing continuing for weeks.
+Hollowing also helps curing: as [How Resin Printing Works](/printing/how_resin_printing_works/#question-three-what-happens-after-the-print) notes from the same guide, a solid part takes much longer than a hollow one to cure all the way through.
 
 ## Where You Might Have Seen This
 

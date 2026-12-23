@@ -26,7 +26,7 @@ To see how a single path can fill a shape, start with the bit. [Router Bits](/cn
 
 > depth = (width ÷ 2) ÷ tan(angle ÷ 2)
 
-For a 90° bit, tan(45°) = 1, so the depth is simply half the width: a 6 mm stroke needs a cut 3 mm deep. A V-carve applies that at every point along a shape. The tool's path in X and Y runs down the shape's **centre line**, and at each point the depth is set so the groove's edges just reach the shape's edges.
+For a 90° bit, tan(45°) = 1, so the depth is half the width: a 6 mm stroke needs a cut 3 mm deep. A V-carve applies that at every point along a shape. The tool's path in X and Y runs down the shape's **centre line**, and at each point the depth is set so the groove's edges just reach the shape's edges.
 
 FreeCAD's documentation describes exactly that. Its Vcarve operation finds the centre line using a Voronoi diagram. The line it's after is what geometry calls the shape's **medial axis**: the points that have more than one closest point on the shape's edge, which are also the centres of the circles that touch the edge in two places. At each point along it, it finds the **maximum inscribed circle**, "the largest circle that can be drawn at that point and remain entirely inside the clearing area", and from that circle's radius and the cutter's tip angle it calculates the depth.
 
@@ -84,6 +84,8 @@ A V-bit's tip is its thinnest, weakest part, and in a V-carve it does all the wo
 :::
 
 ## Practice
+
+Four questions on depth, width and the bit.
 
 ::::question[1. How Deep for a Stroke?]{collapsed}
 A letter's widest stroke is 8 mm. How deep does a 90° V-bit cut there, and how deep does a 60° bit cut?
@@ -161,3 +163,4 @@ The file is written, and a V-carve depends on the stock sitting flat and still m
 - [CAM Basics](/cnc/cam_basics/) — the Job, Tool Controllers and heights every operation uses
 - [Probing and Tool Changes](/cnc/probing_and_tool_changes/) — finding Z exactly, which a V-carve depends on more than any other cut
 - [Workholding and Surfacing](/cnc/workholding_and_surfacing/) — flat stock on a flat spoilboard, for even line widths
+- [A First Project](/cnc/first_project/) — a V-carved name sign from drawing to finished part

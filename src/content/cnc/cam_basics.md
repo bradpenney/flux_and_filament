@@ -172,4 +172,5 @@ A profile or pocket cuts at a fixed depth. **[V-Carving](/cnc/v_carving/)** turn
 - [Router Bits](/cnc/router_bits/) — the bit whose radius every offset is built from
 - [V-Carving](/cnc/v_carving/) — an operation whose depth changes along the path
 - [Workholding and Surfacing](/cnc/workholding_and_surfacing/) — the clamps the model doesn't know about, and the spoilboard under the stock
+- [A First Project](/cnc/first_project/) — a Profile, a Vcarve and their dressups worked through on one job
 - [Slicing](/printing/slicing/) — the same planning job for a 3D printer, in 3D Printing

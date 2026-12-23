@@ -281,5 +281,6 @@ Before the transistor, the same jobs were done by glass tubes with the air pumpe
 
 - [Diodes and LEDs](/electronics/diodes_and_leds/) — the PN junction, and the flyback diode every switched coil needs
 - [Digital Pins](/electronics/digital_io/) — the pin's 20 mA limit that makes a transistor necessary
+- [PWM and Servos](/electronics/pwm_and_servos/) — switching this MOSFET hundreds of times a second to set a fan's speed
 - [Capacitors](/electronics/capacitors/) — the gate of a MOSFET is one
 - [Package Types](/electronics/package_types/) — TO-92, TO-220, and SOT-23

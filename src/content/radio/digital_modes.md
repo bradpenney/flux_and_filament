@@ -16,7 +16,7 @@ deck:
 The first article in **[Digital Modes & SDR](/radio/digital_modes_and_sdr/)**, the topic after Station & Safety. Covers Basic exam section B-003 (Station Assembly, Practice and Safety), topic B-003-015. Before this: [Modulation](/radio/modulation/) and [Repeaters and Simplex](/radio/repeaters_and_simplex/).
 :::
 
-Amateur packet radio began in Canada. In 1978, after getting authorization from the Canadian government, four members of the Montreal Amateur Radio Club started sending ASCII text over VHF with home-built equipment ([Wikipedia, Packet radio](https://en.wikipedia.org/wiki/Packet_radio)). Today most digital operating needs no special hardware at all: a computer's sound card makes audio tones, and an ordinary SSB (single sideband) transceiver puts them on the air.
+Amateur packet radio began in Canada. In 1978, after getting authorization from the Canadian government, four members of the Montreal Amateur Radio Club started sending ASCII text (the standard computer character code) over VHF with home-built equipment ([Wikipedia, Packet radio](https://en.wikipedia.org/wiki/Packet_radio)). Today most digital operating needs no special hardware at all: a computer's sound card makes audio tones, and an ordinary SSB (single sideband) transceiver puts them on the air.
 
 Three ideas cover it:
 
@@ -30,11 +30,11 @@ The exam's definition of digital data is precise: it's information **encoded as 
 
 Turning one into the other is sampling: measure the analog quantity often enough, and record each measurement as the nearest of the agreed values. An Arduino does exactly this when it reads a sensor, rounding a voltage to one of 1,024 steps; [Reading an Analog Sensor](/electronics/analog_input/) walks through it. Because **any analog information can be converted to digital data** this way, a digital radio system can carry voice and pictures, not just text.
 
-The agreed values are what make digital robust. A receiver doesn't need to reproduce the signal exactly, only to tell which of a few values was sent. A noisy tone that's still clearly closer to "mark" than to "space" decodes perfectly, and extra bits added for checking can catch, or even repair, the values that came through wrong.
+The agreed values are what let digital signals survive noise. A receiver doesn't need to reproduce the signal exactly, only to tell which of a few values was sent. A noisy tone that's still clearly closer to "mark" than to "space" decodes perfectly, and extra bits added for checking can catch, or even repair, the values that came through wrong.
 
 ## Idea Two: Sound-Card Modes Are Audio Through SSB
 
-Most HF digital modes are generated as audio by a program on a computer, fed into a transceiver set to upper sideband (USB). [Modulation](/radio/modulation/) showed what SSB does with audio: on USB, a 1,000 Hz tone goes out 1 kHz above the dial frequency. A digital mode is just a more carefully shaped set of tones, so whatever width its audio has, its RF signal has too.
+Most HF digital modes are generated as audio by a program on a computer, fed into a transceiver set to upper sideband (USB). [Modulation](/radio/modulation/) showed what SSB does with audio: on USB, a 1,000 Hz tone goes out 1 kHz above the dial frequency. A digital mode is a more carefully shaped set of tones, so whatever width its audio has, its radio-frequency (RF) signal has too.
 
 <figure>
   <img src="/images/radio/digital_modes/widths.svg" alt="Four modes drawn to scale on one audio axis from 0 to 3,000 hertz. One SSB voice signal fills 2 to 3 kilohertz. In the same space, an RTTY signal is two tones 170 hertz apart needing about 250 hertz of receiver, with the next RTTY signal 250 to 500 hertz away. PSK31 signals sit under 100 hertz apart, at least twenty in one voice channel. FT8 signals are 50 hertz wide each, and 39 fit here at once." width="900" loading="lazy">

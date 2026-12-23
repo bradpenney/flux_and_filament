@@ -60,13 +60,13 @@ An SDR program usually shows two things above its audio: a **spectrum**, signal 
   <figcaption>Each kind of traffic leaves its own mark: packets as dots, a busy repeater as a long bar, a call as a short dash.</figcaption>
 </figure>
 
-Reading a waterfall is mostly recognizing shapes. A packet station's bursts are short dots; a repeater carrying a conversation draws a bar as long as each transmission; on HF, the [digital modes](/radio/digital_modes/) appear as their own shapes, FT8's narrow 50 Hz signals lined up in their 15-second periods. Clicking a signal tunes the demodulator to it. That's the practical advantage over a hardware receiver: instead of tuning across a band hoping to land on something, you see where the activity is and go straight to it.
+Reading a waterfall is mostly recognizing shapes. A packet station's bursts are short dots; a repeater carrying a conversation draws a bar as long as each transmission; on the high-frequency (HF) bands, the [digital modes](/radio/digital_modes/) appear as their own shapes, FT8's narrow 50 Hz signals lined up in their 15-second periods. Clicking a signal tunes the demodulator to it. That's the practical advantage over a hardware receiver: instead of tuning across a band hoping to land on something, you see where the activity is and go straight to it.
 
 ## A First Receiver
 
 An RTL-SDR is the usual place to start. The common tuner chips, Rafael Micro's R820T, R860 and R828D, cover **24 to 1,766 MHz**; below 24 MHz, the HF bands need a dongle with added hardware for it, such as the RTL-SDR Blog V3 and V4. The input is about 75 ohms, since it was designed for TV; on 50-ohm coax the mismatch loss is under 0.18 dB, rtl-sdr.com notes, small enough to ignore.
 
-Among the uses rtl-sdr.com lists: VHF amateur radio and APRS packets, aircraft positions from ADS-B (Automatic Dependent Surveillance–Broadcast), ships' positions from AIS (Automatic Identification System), FM broadcast, and as a panadapter beside a conventional radio. In Canada, listening needs no certificate; what the law restricts is using or repeating what you hear. Section 9(2) of the Radiocommunication Act, covered in [What You May Say](/radio/what_you_may_say/#privacy-and-penalties), makes it an offence to intercept and divulge or make use of a radiocommunication without the sender's or intended receiver's permission, with broadcasting exempt.
+Among the uses rtl-sdr.com lists: VHF (very high frequency) amateur radio and APRS (Automatic Packet Reporting System) packets, aircraft positions from ADS-B (Automatic Dependent Surveillance–Broadcast), ships' positions from AIS (Automatic Identification System), FM broadcast, and as a panadapter beside a conventional radio. In Canada, listening needs no certificate; what the law restricts is using or repeating what you hear. Section 9(2) of the Radiocommunication Act, covered in [What You May Say](/radio/what_you_may_say/#privacy-and-penalties), makes it an offence to intercept and divulge or make use of a radiocommunication without the sender's or intended receiver's permission, with broadcasting exempt.
 
 ## Common Misconceptions
 

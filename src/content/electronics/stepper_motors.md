@@ -45,7 +45,7 @@ Four wires and two coils means two pairs, and the driver needs each pair on its 
 
 ## Idea Two: A Driver Turns Two Logic Signals Into Coil Current
 
-A coil needs far more current than a microcontroller pin can give, reversed on cue, in the right order. A **stepper driver** does all of it. The Pololu A4988 carrier, a common one on hobby boards, takes its logic supply from 3 to 5.5 V and its motor supply from 8 to 35 V, and the controller speaks to it with just two pins:
+A coil needs far more current than a microcontroller pin can give, reversed on cue, in the right order. A **stepper driver** does all of it. The Pololu A4988 carrier, a common one on hobby boards, takes its logic supply from 3 to 5.5 V and its motor supply from 8 to 35 V, and the controller speaks to it with two pins:
 
 - **STEP** — each pulse moves the motor one step, or one microstep.
 - **DIR** — the level on this pin decides which way.

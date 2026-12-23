@@ -83,6 +83,8 @@ Use pliers or a flat tool, and push or pull supports away from your body and you
 
 ## Practice
 
+Four questions on choosing which way up a part prints.
+
 ::::question[1. What Auto-Orient Can't See]{collapsed}
 A phone stand only has to sit on a desk and look good. A hook will hold a 2 kg bag. For which is Bambu Studio's auto orientation a sound choice, and why not the other?
 
@@ -149,4 +151,5 @@ With the part turned and the supports set, the file is ready to print. **[First 
 
 - [How FDM Printing Works](/printing/how_fdm_printing_works/) — why a part is weakest between layers, and overhang angles
 - [Slicing](/printing/slicing/) — the support threshold, measured from horizontal
+- [Designing for Print](/printing/design_for_print/) — drawing a part so it needs less support: chamfers, short bridges, split parts
 - [Workholding and Surfacing](/cnc/workholding_and_surfacing/) — the CNC router's version of setting a part down: holding stock flat and still

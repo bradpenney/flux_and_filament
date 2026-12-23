@@ -83,6 +83,8 @@ Check the bit's rated speed before using a large surfacing bit: its edge travels
 
 ## Practice
 
+Four questions on holding stock and surfacing the spoilboard.
+
 ::::question[1. Stops or Clamps?]{collapsed}
 A board is held only by two clamps pressing down on it. Why does fixture design prefer adding a stop block, and where should it go?
 
@@ -152,4 +154,5 @@ With the stock held and the surface true, the job is ready to run. **[Running a 
 - [CAM Basics](/cnc/cam_basics/) — Clearance Height and tabs
 - [Running a Job](/cnc/running_a_job/) — tracing the job's outline before cutting
 - [V-Carving](/cnc/v_carving/) — the cut that depends most on a flat surface
+- [A First Project](/cnc/first_project/) — sizing a board around its clamps, and tabs on a real job
 - [Orientation and Supports](/printing/orientation_and_supports/) — the 3D printer's version: setting a part down on the plate

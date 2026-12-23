@@ -18,7 +18,7 @@ Builds on [Running a Job](/cnc/running_a_job/) (homing, work zero and GRBL's ala
 
 A sign takes two bits: a 1/4-inch bit clears the background, then a 1/8-inch bit cuts the fine detail. The first file runs perfectly. After the bit change, the second file cuts every line 1.6 mm deeper than it should, and the detail is ruined.
 
-Nothing in the file was wrong. The work zero for Z was set by touching the first bit to the stock, and the second bit sits a different distance out of the collet. The controller has no way to know: the Z zero it holds is really the position of one particular tip, clamped one particular way. That's the idea this article follows. Finding Z quickly and exactly, with a touch plate, makes it cheap to find it again, and finding it again is what a tool change on a hobby machine comes down to.
+Nothing in the file was wrong. The work zero for Z was set by touching the first bit to the stock, and the second bit sits a different distance out of the collet. The controller has no way to know: the Z zero it holds is the position of one particular tip, clamped one particular way. That's the idea this article follows. Finding Z quickly and exactly, with a touch plate, makes it cheap to find it again, and finding it again is what a tool change on a hobby machine comes down to.
 
 ## Idea One: Z Zero Belongs to the Bit, Not the Stock
 
@@ -96,6 +96,8 @@ Probe only with the spindle switched off at the router, never just stopped by G-
 
 ## Practice
 
+Four questions on touch plates, probing and changing bits.
+
 ::::question[1. A Thicker Plate]{collapsed}
 A touch plate measures 19.05 mm with calipers. After a `G38.2` touch, what `G10 L20` line puts Z zero on the top of the stock in `G54`?
 
@@ -162,4 +164,5 @@ With Z found again for every bit, the machine's accuracy rests on its settings. 
 - [Running a Job](/cnc/running_a_job/) — homing, work zero and GRBL's states
 - [Router Bits](/cnc/router_bits/) — how a bit sits in the DWP611's collet
 - [CAM Basics](/cnc/cam_basics/) — the FreeCAD Job and its Tool Controllers
+- [A First Project](/cnc/first_project/) — a two-bit job run file by file, with Z probed for each
 - [First Print and Calibration](/printing/first_print/) — a 3D printer measuring its plate before every print

@@ -16,7 +16,7 @@ deck:
 Picks up where [Filament Materials](/printing/filament_materials/) stops: "anything hotter than PETG can take needs an enclosed printer and a different plastic." The numbers come from Bambu Lab's datasheets and wiki. The A1 mini used elsewhere on this site is an open-frame printer; these plastics are for an enclosed one, such as the P2S.
 :::
 
-Bambu Lab's own datasheet for its ABS is unusually frank about it. ABS, it says, is known for heat resistance, UV resistance and water resistance; "however, the disadvantage is that it warps easily and stinks when printing." That sentence sums up the whole family Bambu calls engineering materials: ABS, ASA, polycarbonate (PC) and nylon (PA, polyamide), alone or filled with carbon or glass fibre. They do more than PLA and PETG, and they ask more of the printer and the room.
+Bambu Lab's own datasheet for its ABS is unusually frank about it. ABS, it says, is known for heat resistance, ultraviolet (UV) resistance and water resistance; "however, the disadvantage is that it warps easily and stinks when printing." That sentence sums up the whole family Bambu calls engineering materials: ABS, ASA, polycarbonate (PC) and nylon (PA, polyamide), alone or filled with carbon or glass fibre. They do more than PLA and PETG, and they ask more of the printer and the room.
 
 Three questions cover them:
 
