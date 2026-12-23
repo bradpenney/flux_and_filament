@@ -4,6 +4,11 @@ title: "Breadboards: Prototype Circuits Without Soldering"
 description: "How breadboard holes connect internally, how to use the power rails, and the wiring mistakes that kill every beginner's first circuit before it even starts."
 heading: "Breadboards"
 section: electronics
+deck:
+  file: /downloads/electronics/breadboards.apkg
+  cards: 5
+  blurb: "How a breadboard's holes connect, the power rails and their mid-board break, the centre gap, and common mistakes."
+  detail: "5 concept cards. They join your *Flux & Filament* deck under *Electronics*, in *Practical Tools*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/tools/breadboards.md by tools/convert.py. -->
@@ -141,6 +146,8 @@ The power rail break. Many full-size breadboards have a gap midway along each ra
 - **No Commitment**
   Pull everything out and start over. Breadboards are for prototyping. Once a circuit works, move to something permanent.
 :::
+
+::flashcards
 
 ## What's Next
 

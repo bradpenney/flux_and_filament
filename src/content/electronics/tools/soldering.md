@@ -4,6 +4,11 @@ title: "Soldering: Making Joints That Last"
 description: "How soldering works: solder bonds only to clean, hot metal. Heating the parts, flux, choosing solder and temperature, judging a joint, and fume and lead safety."
 heading: "Soldering"
 section: electronics
+deck:
+  file: /downloads/electronics/soldering.apkg
+  cards: 9
+  blurb: "Wetting and flux, reading a joint, choosing solder and temperature, making and undoing a through-hole joint, and safety."
+  detail: "9 concept cards. They join your *Flux & Filament* deck under *Electronics*, in *Practical Tools*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/tools/soldering.md by tools/convert.py. -->
@@ -224,6 +229,8 @@ Not necessarily. The HSE says these units "may not provide adequate control" bec
 - **Heat, fume, lead**
   Iron in its stand, extraction at source, hands washed, glasses on.
 :::
+
+::flashcards
 
 ## What's Next
 

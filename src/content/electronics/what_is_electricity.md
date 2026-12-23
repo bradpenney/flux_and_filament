@@ -5,6 +5,11 @@ description: "The label on your USB charger says 5V ⎓ 2A. Two numbers that exp
 heading: "What Is Electricity?"
 level: Beginner
 section: electronics
+deck:
+  file: /downloads/electronics/what_is_electricity.apkg
+  cards: 6
+  blurb: "Voltage, current, resistance and power from a USB charger's label, and how Ohm's law ties them together."
+  detail: "6 concept cards. They join your *Flux & Filament* deck under *Electronics*, in *Circuit Foundations*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/what_is_electricity.md by tools/convert.py. -->
@@ -142,6 +147,8 @@ Each of the full articles linked above ends with its own set of practice problem
 - **P: Power**
   The rate of energy delivery, in **watts**. $$P = V \times I$$, and $$V = I \times R$$ ties the rest together.
 :::
+
+::flashcards
 
 ## What's Next
 

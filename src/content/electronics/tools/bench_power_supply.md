@@ -4,6 +4,11 @@ title: "Bench Power Supplies: Constant Voltage, Constant Current"
 description: "How a bench power supply works: an adjustable regulator with a current limit. CV and CC modes, the crossover, a safe first power-up, and reading the spec sheet."
 heading: "Bench Power Supplies"
 section: electronics
+deck:
+  file: /downloads/electronics/bench_power_supply.apkg
+  cards: 7
+  blurb: "Constant voltage and constant current, the crossover, a safe first power-up, reading a spec sheet, and lead resistance."
+  detail: "7 concept cards. They join your *Flux & Filament* deck under *Electronics*, in *Practical Tools*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/tools/bench_power_supply.md by tools/convert.py. -->
@@ -213,6 +218,8 @@ A battery's current is limited only by its internal resistance, so a short can d
 - **Leads have resistance**
   At amps, use short thick leads or sense terminals.
 :::
+
+::flashcards
 
 ## What's Next
 

@@ -4,6 +4,11 @@ title: "Using a Multimeter: Dial, Jacks, Fuses, and Safety"
 description: "How a multimeter works: why the jacks matter more than the dial, what the fuse and CAT rating protect, auto-ranging, accuracy, and habits for honest readings."
 heading: "Using a Multimeter"
 section: electronics
+deck:
+  file: /downloads/electronics/multimeter.apkg
+  cards: 9
+  blurb: "The dial and the jacks, why the voltage and current inputs are opposites, fuses and measurement categories, ranges, accuracy and habits."
+  detail: "9 concept cards. They join your *Flux & Filament* deck under *Electronics*, in *Practical Tools*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/tools/multimeter.md by tools/convert.py. -->
@@ -262,6 +267,8 @@ That the meter works: test it on a known live source, then the circuit, then the
 - **Mains needs a rating and training**
   Batteries are CAT 0. Leave mains to someone trained and equipped for it.
 :::
+
+::flashcards
 
 ## What's Next
 

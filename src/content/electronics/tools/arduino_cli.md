@@ -4,6 +4,11 @@ title: "arduino-cli: Program an Arduino From the Command Line"
 description: "Compile and upload Arduino sketches from the terminal with arduino-cli: one command, no IDE. Install it, find your board, and flash code from your own editor."
 heading: "arduino-cli"
 section: electronics
+deck:
+  file: /downloads/electronics/arduino_cli.apkg
+  cards: 6
+  blurb: "Installing arduino-cli and the AVR core, finding the port and FQBN, the one compile-and-upload command, and serial output."
+  detail: "6 concept cards. They join your *Flux & Filament* deck under *Electronics*, in *Practical Tools*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_electronics/docs/tools/arduino_cli.md by tools/convert.py. -->
@@ -240,6 +245,8 @@ The **port**. Replugging the board (or plugging in another) can shift `/dev/ttyA
 - **It's C++**
   Sketches compile as C++, not C. The core calls `setup()` once and `loop()` forever; everything else is an ordinary library function.
 :::
+
+::flashcards
 
 ## What's Next
 
