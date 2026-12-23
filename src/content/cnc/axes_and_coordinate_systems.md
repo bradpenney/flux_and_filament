@@ -5,6 +5,11 @@ description: "Every position a CNC router reaches is three numbers: X, Y, Z. Lea
 heading: "Axes and Coordinate Systems"
 level: Beginner
 section: cnc
+deck:
+  file: /downloads/cnc/axes_and_coordinate_systems.apkg
+  cards: 13
+  blurb: "X, Y and Z and the right-hand rule, machine zero and homing, work zero and G54, setting Z with paper or a touch plate, and why a stale work zero ruins a cut."
+  detail: "11 concept cards and 2 practice problems. They join your *Flux & Filament* deck under *CNC*, in *Machine Foundations*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_cnc/docs/axes_and_coordinate_systems.md by tools/convert.py. -->
@@ -134,6 +139,8 @@ A friend mentions that GRBL also supports `G53`, which moves in machine coordina
 - **The Failure Mode**
   GRBL remembers the old `G54`, so stock that moves or changes without a new work zero runs the same file against the wrong starting point.
 :::
+
+::flashcards
 
 ## What's Next
 

@@ -30,7 +30,7 @@ ROOT = Path(__file__).resolve().parent.parent
 TOOLKIT = ROOT.parent / "exploring_toolkit"
 DECKS = ROOT / "decks"
 CONTENT = ROOT / "src" / "content"
-SECTIONS = ("electronics", "radio")  # sections with per-article decks, each decks/<key>/anki/site.toml
+SECTIONS = ("electronics", "radio", "printing", "cnc")  # sections with per-article decks, each decks/<key>/anki/site.toml
 EXAM = DECKS / "radio_exam" / "build_deck.py"
 TOP = "Flux & Filament"
 

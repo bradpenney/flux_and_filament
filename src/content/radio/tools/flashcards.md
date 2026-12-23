@@ -56,7 +56,7 @@ Flux & Filament
         └── ...
 ```
 
-Studying the *Radio* deck reviews everything due across the section's articles, and the top-level *Flux & Filament* deck takes in the Electronics cards too. You can also click into one topic or one article to drill just that.
+Studying the *Radio* deck reviews everything due across the section's articles, and the top-level *Flux & Filament* deck takes in the Electronics, 3D Printing and CNC cards too. You can also click into one topic or one article to drill just that.
 
 ## Adding an Article's Cards
 
@@ -76,4 +76,4 @@ If a card isn't useful to you, **suspend** it (right-click in the browser, then 
 
 Anki introduces a limited number of new cards each day, 20 by default. That limit controls how fast the deck grows in your reviews, whatever its size. If daily reviews start taking longer than you want, lower the new-card limit in the deck's options. A large collection still means a short daily session, because Anki only shows the cards that are due.
 
-The cards are free for non-commercial use. The [Electronics section's flashcards](/electronics/tools/flashcards/) work the same way and sit beside these under *Flux & Filament*, so one Anki collection holds both.
+The cards are free for non-commercial use. The [Electronics section's flashcards](/electronics/tools/flashcards/) work the same way, and so do the decks at the end of the [3D Printing](/printing/) and [CNC](/cnc/) articles. All of them sit beside these under *Flux & Filament*, so one Anki collection holds every section.

@@ -5,6 +5,11 @@ description: "How a resin printer like the Kudo3D Bean hardens liquid resin with
 heading: "How Resin Printing Works"
 level: Beginner
 section: printing
+deck:
+  file: /downloads/printing/how_resin_printing_works.apkg
+  cards: 17
+  blurb: "How a screen and 405 nm light cure a whole layer at once, why the part grows upside down and the peel rules, washing and curing, and handling resin safely, on the Kudo3D Bean."
+  detail: "14 concept cards and 3 practice problems. They join your *Flux & Filament* deck under *3D Printing*, in *Resin Printing*, beside the cards from any other article you've added."
 ---
 
 :::about
@@ -190,6 +195,8 @@ Kudo3D puts unused resin's life at **around 6 months**, longer if it's kept cool
 - **Gloves until it's cured**
   Resin can cause allergies; work in moving air, and keep IPA away from flames.
 :::
+
+::flashcards
 
 ## What's Next
 

@@ -5,6 +5,11 @@ description: "A generated G-code file looks like a wall of numbers. Learn the ha
 heading: "Reading G-code"
 level: Beginner
 section: cnc
+deck:
+  file: /downloads/cnc/reading_gcode_basics.apkg
+  cards: 15
+  blurb: "Words, comments and modal state, the small vocabulary of G0, G1, G2, G3, G54, M3 and M5, why generated files run to thousands of lines, how to read the skeleton, and previewing before you cut."
+  detail: "13 concept cards and 2 practice problems. They join your *Flux & Filament* deck under *CNC*, in *Reading G-code*, beside the cards from any other article you've added."
 ---
 
 <!-- Converted from exploring_cnc/docs/reading_gcode_basics.md by tools/convert.py. -->
@@ -152,6 +157,8 @@ Explain why a job typically uses `G0` to rapid to `X0 Y0` at the very start, but
 - **Read the skeleton first**
   Scan `M` codes for structure, then treat long runs of `G1` as one continuous cut rather than individual lines.
 :::
+
+::flashcards
 
 ## What's Next
 

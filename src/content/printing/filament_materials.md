@@ -5,6 +5,11 @@ description: "PLA, PETG and TPU from their datasheets: the heat a part survives,
 heading: "Filament Materials"
 level: Beginner
 section: printing
+deck:
+  file: /downloads/printing/filament_materials.apkg
+  cards: 15
+  blurb: "PLA, PETG and TPU through three datasheet questions: heat in the printer and in use, stiffness and toughness, and moisture, then a two-question way to choose."
+  detail: "12 concept cards and 3 practice problems. They join your *Flux & Filament* deck under *3D Printing*, in *Printing Basics*, beside the cards from any other article you've added."
 ---
 
 :::about
@@ -155,6 +160,8 @@ The **desk organizer** doesn't flex and stays at room temperature: **PLA**. The 
 - **Two questions choose**
   Flex? TPU. Above about 50 °C? PETG. Otherwise PLA.
 :::
+
+::flashcards
 
 ## What's Next
 

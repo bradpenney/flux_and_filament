@@ -5,6 +5,11 @@ description: "What the A1 mini checks before it prints, why the first layer's he
 heading: "First Print and Calibration"
 level: Beginner
 section: printing
+deck:
+  file: /downloads/printing/first_print.apkg
+  cards: 15
+  blurb: "What the A1 mini does before it prints, why a tenth of a millimetre makes or breaks the first layer, levelling, reading a first layer by eye, and flow ratio."
+  detail: "12 concept cards and 3 practice problems. They join your *Flux & Filament* deck under *3D Printing*, in *Printing Basics*, beside the cards from any other article you've added."
 ---
 
 :::about
@@ -159,6 +164,8 @@ When the printer measures a textured plate, the nozzle meets the **tops** of the
 - **Leave flow ratio alone at first**
   It's a small correction, recommended between 0.95 and 1.05.
 :::
+
+::flashcards
 
 ## What's Next
 

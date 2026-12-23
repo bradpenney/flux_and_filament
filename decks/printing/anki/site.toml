@@ -1,0 +1,22 @@
+# The 3D Printing section's per-article flashcards, built by the shared builder
+# (source_code/exploring_toolkit) through tools/decks.py:
+#
+#     python3 tools/decks.py            # build the decks, sync each page's deck front matter
+#     python3 tools/decks.py --check    # fail if a deck or a page's front matter is stale
+#
+# Created 2026-12-22. FROZEN once a deck ships, so re-importing updates cards in place:
+# model_id, guid_namespace, tag_prefix, every topic name, and each published article's
+# title in its card source. New topics may be added; existing ones are never renamed.
+name = "Flux & Filament::3D Printing"
+url = "https://fluxandfilament.io/printing"
+model_id = 1765000301
+guid_namespace = "flux-printing"
+tag_prefix = "FluxPrinting"
+docs_dir = "../../src/content/printing"
+downloads_dir = "../../public/downloads/printing"
+snippet_dir = ""   # pages carry their deck in front matter instead, written by tools/decks.py
+guide_page = "../electronics/tools/flashcards.md"   # unused without snippets; the estate's flashcard guide
+topics = [
+    "Printing Basics",
+    "Resin Printing",
+]

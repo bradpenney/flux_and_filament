@@ -5,6 +5,11 @@ description: "What a slicer decides for every layer: walls, solid top and bottom
 heading: "Slicing"
 level: Beginner
 section: printing
+deck:
+  file: /downloads/printing/slicing.apkg
+  cards: 16
+  blurb: "How a slicer turns a model into moves: layers and outlines, walls, shells and sparse infill, the seam, support thresholds measured from horizontal, and the E in a G1 move."
+  detail: "12 concept cards and 4 practice problems. They join your *Flux & Filament* deck under *3D Printing*, in *Printing Basics*, beside the cards from any other article you've added."
 ---
 
 :::about
@@ -161,6 +166,8 @@ Doubling the density doubles the infill: 2.65 + 0.92 ≈ **3.57 cm³**, about 35
 - **G-code adds E**
   G1 moves carry how much filament to push; the A1 mini runs them in relative mode.
 :::
+
+::flashcards
 
 ## What's Next
 

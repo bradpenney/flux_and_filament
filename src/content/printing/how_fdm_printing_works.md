@@ -5,6 +5,11 @@ description: "A 3D printer draws with melted plastic, one line and one layer at 
 heading: "How FDM Printing Works"
 level: Beginner
 section: printing
+deck:
+  file: /downloads/printing/how_fdm_printing_works.apkg
+  cards: 20
+  blurb: "The line, the layer and the bond: how an extruder and hotend lay plastic, why one millimetre of filament becomes 32 of line, why parts are weakest between layers, overhangs, and orienting for the load."
+  detail: "16 concept cards and 4 practice problems. They join your *Flux & Filament* deck under *3D Printing*, in *Printing Basics*, beside the cards from any other article you've added."
 ---
 
 :::about
@@ -180,6 +185,8 @@ At 45° each line hangs about 48 percent off the one below (0.2 × tan 45° ÷ 0
 - **Orient for the load**
   Lay a part so the force runs along its layers, not across them.
 :::
+
+::flashcards
 
 ## What's Next
 
