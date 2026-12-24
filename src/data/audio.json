@@ -71,6 +71,14 @@
     "bytes": 12563676,
     "title": "\"Diodes and LEDs: One-Way Valves for Current\""
   },
+  "/electronics/i2c/": {
+    "hash": "edc3f79de578866b",
+    "source": "183e594a3cba92b4",
+    "voice": "bm_george",
+    "seconds": 1137,
+    "bytes": 9096919,
+    "title": "\"I²C: Many Devices on Two Shared Wires\""
+  },
   "/electronics/inductors/": {
     "hash": "afa57e3617bca4e9",
     "source": "c89713257f2876c1",
