@@ -7,6 +7,14 @@
     "bytes": 5915501,
     "title": "\"Axes and Coordinate Systems: Where a CNC Router Thinks It Is\""
   },
+  "/cnc/calibration/": {
+    "hash": "f127a4e838085873",
+    "source": "8c5692dfa5069c2c",
+    "voice": "bm_george",
+    "seconds": 827,
+    "bytes": 6619939,
+    "title": "\"Calibration: Making a Millimetre Mean a Millimetre\""
+  },
   "/cnc/cam_basics/": {
     "hash": "3277e55ec861eb09",
     "source": "bfc5265e2342b572",
@@ -22,6 +30,14 @@
     "seconds": 834,
     "bytes": 6674671,
     "title": "\"Feeds and Speeds: Chip Load and the Numbers Behind a Clean Cut\""
+  },
+  "/cnc/first_project/": {
+    "hash": "f5aee36941998d26",
+    "source": "8987ce5e5cf245a3",
+    "voice": "bm_george",
+    "seconds": 778,
+    "bytes": 6223668,
+    "title": "\"A First Project: A V-Carved Name Sign From Drawing to Finished Part\""
   },
   "/cnc/gcode_arcs_and_offsets/": {
     "hash": "25374350568c779e",
@@ -39,6 +55,14 @@
     "bytes": 5998840,
     "title": "\"Pockets and Inlays: Clearing an Area, and Fitting One Wood Into Another\""
   },
+  "/cnc/probing_and_tool_changes/": {
+    "hash": "8d53fd8093ab4308",
+    "source": "1d1a9a7d799b189a",
+    "voice": "bm_george",
+    "seconds": 742,
+    "bytes": 5939112,
+    "title": "\"Probing and Tool Changes: Finding Z Again for Every Bit\""
+  },
   "/cnc/reading_gcode_basics/": {
     "hash": "98a809123ffae24e",
     "source": "c3d66e89e06a56f6",
@@ -55,6 +79,14 @@
     "bytes": 6221533,
     "title": "\"Router Bits: Choosing the Cutter for the Cut\""
   },
+  "/cnc/running_a_job/": {
+    "hash": "1f9ded476a3b3b81",
+    "source": "50f64909d1a61ccc",
+    "voice": "bm_george",
+    "seconds": 789,
+    "bytes": 6316775,
+    "title": "\"Running a Job: From Loaded File to Finished Cut in UGS\""
+  },
   "/cnc/v_carving/": {
     "hash": "c4e76552f776df4e",
     "source": "478c2782c7740504",
@@ -70,6 +102,14 @@
     "seconds": 1068,
     "bytes": 8542064,
     "title": "\"Wood and Grain: How Species, Grain and Sheet Goods Change a Cut\""
+  },
+  "/cnc/workholding_and_surfacing/": {
+    "hash": "0a229d204d2333ac",
+    "source": "8a65a435173ef9cb",
+    "voice": "bm_george",
+    "seconds": 622,
+    "bytes": 4978553,
+    "title": "\"Workholding and Surfacing: Keeping the Stock Where the File Thinks It Is\""
   },
   "/electronics/ac_dc/": {
     "hash": "83250818b8547796",
