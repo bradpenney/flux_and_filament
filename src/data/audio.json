@@ -551,6 +551,14 @@
     "bytes": 9070252,
     "title": "\"How FDM Printing Works: Lines, Layers, and the Bond Between\""
   },
+  "/printing/how_resin_printing_works/": {
+    "hash": "994f1807e376dc3a",
+    "source": "75fb6174bcdefa13",
+    "voice": "bm_george",
+    "seconds": 1110,
+    "bytes": 8878838,
+    "title": "\"How Resin Printing Works: Light, Liquid, and a Part Built Upside Down\""
+  },
   "/printing/orientation_and_supports/": {
     "hash": "a444d20551cdc1b8",
     "source": "1a5a2639883c631a",
@@ -558,6 +566,14 @@
     "seconds": 665,
     "bytes": 5318766,
     "title": "\"Orientation and Supports: Choosing Which Way Up a Part Prints\""
+  },
+  "/printing/resin_safety_and_supports/": {
+    "hash": "b925fdfa8653140f",
+    "source": "39ceada82f84446a",
+    "voice": "bm_george",
+    "seconds": 818,
+    "bytes": 6548530,
+    "title": "\"Resin Supports and Safety: Holding the Part, Protecting Your Skin\""
   },
   "/printing/slicing/": {
     "hash": "4d48e26063c5e95e",
