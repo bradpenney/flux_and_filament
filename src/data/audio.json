@@ -15,6 +15,14 @@
     "bytes": 4783267,
     "title": "\"Reading an Analog Sensor: analogRead() and the ADC\""
   },
+  "/electronics/batteries/": {
+    "hash": "039fc8c57792b979",
+    "source": "0b248127d311da53",
+    "voice": "bm_george",
+    "seconds": 1195,
+    "bytes": 9560611,
+    "title": "\"Cells and Batteries: Chemistry, Capacity, and Care\""
+  },
   "/electronics/blink_an_led/": {
     "hash": "9794bf23b802d0c8",
     "source": "629f842a6265fefa",
@@ -87,6 +95,14 @@
     "bytes": 9876052,
     "title": "\"Inductors: Coils That Resist Change\""
   },
+  "/electronics/logic_levels/": {
+    "hash": "70c3515acbe0562d",
+    "source": "0bf256e595750b20",
+    "voice": "bm_george",
+    "seconds": 1235,
+    "bytes": 9880879,
+    "title": "\"3.3 V and 5 V: Connecting Parts That Run at Different Voltages\""
+  },
   "/electronics/magnetism/": {
     "hash": "dc222ddaf5d5ee49",
     "source": "96158dbcdf7badaa",
@@ -134,6 +150,14 @@
     "seconds": 654,
     "bytes": 5236388,
     "title": "\"Package Types: Reading a Component's Physical Shape\""
+  },
+  "/electronics/power_budgets/": {
+    "hash": "866ee01fd039d8b2",
+    "source": "efc1b46a12be7dd3",
+    "voice": "bm_george",
+    "seconds": 846,
+    "bytes": 6765470,
+    "title": "\"Power Budgets: Adding Up What a Project Draws\""
   },
   "/electronics/pull_resistors/": {
     "hash": "d22745f43f0e2e7d",
@@ -207,6 +231,14 @@
     "bytes": 10309579,
     "title": "Series and Parallel Circuits"
   },
+  "/electronics/spi/": {
+    "hash": "6595f36bfd13e049",
+    "source": "ce57eab706209c40",
+    "voice": "bm_george",
+    "seconds": 1031,
+    "bytes": 8247518,
+    "title": "\"SPI: Fast Serial With a Wire for Every Device\""
+  },
   "/electronics/stepper_motors/": {
     "hash": "84ea169fded615b7",
     "source": "2e4b69226dd59155",
@@ -262,6 +294,14 @@
     "seconds": 1277,
     "bytes": 10220902,
     "title": "\"Voltage Dividers: Two Resistors, Any Voltage You Need\""
+  },
+  "/electronics/voltage_regulators/": {
+    "hash": "4894bc14b30d0805",
+    "source": "8540d501773f0f35",
+    "voice": "bm_george",
+    "seconds": 1232,
+    "bytes": 9859370,
+    "title": "\"Voltage Regulators: Linear, Switching, and Power Supplies\""
   },
   "/electronics/what_is_an_arduino/": {
     "hash": "57b2e218d2e8798a",
