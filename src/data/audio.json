@@ -479,6 +479,22 @@
     "bytes": 5042468,
     "title": "What Is Electricity? Voltage, Current, and Resistance"
   },
+  "/printing/ams_multicolour/": {
+    "hash": "e36c6a942b015803",
+    "source": "ea60a35e861ba5ca",
+    "voice": "bm_george",
+    "seconds": 838,
+    "bytes": 6705779,
+    "title": "\"Multi-Colour Printing with an AMS: Flushes, Prime Towers and Waste\""
+  },
+  "/printing/calibration/": {
+    "hash": "fdc940031c0ae351",
+    "source": "aa6837bdec9a5342",
+    "voice": "bm_george",
+    "seconds": 1064,
+    "bytes": 8515568,
+    "title": "\"Calibrating a Filament: Temperature, Flow, and Pressure Advance\""
+  },
   "/printing/design_for_print/": {
     "hash": "7e1564548b38e0ba",
     "source": "5c38a91f506702a0",
@@ -486,6 +502,30 @@
     "seconds": 771,
     "bytes": 6166258,
     "title": "\"Designing for Print: Edges, Holes, Fits and Walls That Print Well\""
+  },
+  "/printing/drying_and_storage/": {
+    "hash": "b4132432bbd841c4",
+    "source": "b26dbce7ef9fce22",
+    "voice": "bm_george",
+    "seconds": 602,
+    "bytes": 4814772,
+    "title": "\"Drying and Storing Filament: Wet Spools, Drying Settings, Dry Boxes\""
+  },
+  "/printing/enclosed_printers/": {
+    "hash": "66688d2a38f6a480",
+    "source": "683143cb0039c89d",
+    "voice": "bm_george",
+    "seconds": 644,
+    "bytes": 5153265,
+    "title": "\"Enclosed Printers: Heat, Airflow and Filters in a Closed Chamber\""
+  },
+  "/printing/engineering_filaments/": {
+    "hash": "926f3fc623eb1db0",
+    "source": "b39bf76b2f43d492",
+    "voice": "bm_george",
+    "seconds": 710,
+    "bytes": 5678000,
+    "title": "\"Engineering Filaments: ABS, ASA, PC and Nylon Need an Enclosure\""
   },
   "/printing/filament_materials/": {
     "hash": "8c19830f7028086e",
@@ -526,6 +566,14 @@
     "seconds": 880,
     "bytes": 7038314,
     "title": "\"Slicing: How a 3D Model Becomes Walls, Infill, and G-code\""
+  },
+  "/printing/troubleshooting/": {
+    "hash": "1762d091802c94d9",
+    "source": "acaf35c672ef6c0b",
+    "voice": "bm_george",
+    "seconds": 754,
+    "bytes": 6031092,
+    "title": "\"Troubleshooting Prints: Working Back From What a Failure Looks Like\""
   },
   "/radio/across_borders/": {
     "hash": "e120c4ffefdb0df4",
