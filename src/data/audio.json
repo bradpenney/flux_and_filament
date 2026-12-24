@@ -23,6 +23,14 @@
     "bytes": 6805598,
     "title": "\"CAM Basics: From a FreeCAD Model to Toolpaths\""
   },
+  "/cnc/dust_and_finishing/": {
+    "hash": "7011ef9e03f61fd9",
+    "source": "771e0df06c762bba",
+    "voice": "bm_george",
+    "seconds": 766,
+    "bytes": 6125541,
+    "title": "\"Dust, Noise and Finishing: The Work Around a CNC Cut\""
+  },
   "/cnc/feeds_and_speeds/": {
     "hash": "edacb7203c448b60",
     "source": "198d5ae95e5de096",
