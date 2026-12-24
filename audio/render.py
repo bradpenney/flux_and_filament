@@ -155,7 +155,7 @@ def article_hash(key: str) -> str:
 
 
 def load_manifest() -> dict:
-    return json.loads(MANIFEST.read_text()) if MANIFEST.exists() else {}
+    return json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {}
 
 
 def key_of(script: Path) -> str:
@@ -256,7 +256,7 @@ def main() -> int:
                 sys.exit(f"{k}: its script isn't rendered as it stands; render it instead of accepting")
             entry["source"] = article_hash(k)
             print(f"  accepted {k}: narration stands for the article as it is now")
-        MANIFEST.write_text(json.dumps(dict(sorted(manifest.items())), indent=2) + "\n")
+        MANIFEST.write_text(json.dumps(dict(sorted(manifest.items())), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         return 0
 
     if args.upload_only:
@@ -279,7 +279,7 @@ def main() -> int:
         else:
             info.pop("file")
         manifest[f"/{key_of(s)}/"] = info
-        MANIFEST.write_text(json.dumps(dict(sorted(manifest.items())), indent=2) + "\n")
+        MANIFEST.write_text(json.dumps(dict(sorted(manifest.items())), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     return 0
 
 
