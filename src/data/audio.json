@@ -183,6 +183,14 @@
     "bytes": 8068008,
     "title": "\"Resistor Types: Fixed, Variable, Tapped, and Wire-Wound\""
   },
+  "/electronics/serial_communication/": {
+    "hash": "873a0658fbaa0942",
+    "source": "6ad106288825d573",
+    "voice": "bm_george",
+    "seconds": 1000,
+    "bytes": 8002535,
+    "title": "\"Serial Communication: How an Arduino Talks, Bit by Bit\""
+  },
   "/electronics/series_and_parallel/": {
     "hash": "d386f1116fc1a28d",
     "source": "65750db3fae56280",
@@ -190,6 +198,14 @@
     "seconds": 1289,
     "bytes": 10309579,
     "title": "Series and Parallel Circuits"
+  },
+  "/electronics/stepper_motors/": {
+    "hash": "84ea169fded615b7",
+    "source": "2e4b69226dd59155",
+    "voice": "bm_george",
+    "seconds": 857,
+    "bytes": 6856882,
+    "title": "\"Stepper Motors: Coils, Drivers, and Why a Machine Loses Its Place\""
   },
   "/electronics/temperature_sensors/": {
     "hash": "5edb30312c292b3e",
