@@ -62,8 +62,21 @@ GAP, HEADING_GAP = 0.55, 1.1           # seconds of silence after a paragraph, a
 SAY_AS = {
     "coax": "co-ax",    # the verb "to coax" rhymes with hoax; the cable is co-axe
     "penticton": "pen-tikton",  # stress on the second syllable, as said in B.C., not PEN-tik-ton
+    "kilohms": "kill-ohms",     # KILL-ohms, not KY-lohms
+    "kilohm": "kill-ohm",
+    "kirchhoff": "kirkoff",     # KUR-koff, not KER-choff
+    "mho": "moe",               # the unit, not M H O
+    "nichrome": "nye-chrome",
+    "alnico": "al-nickoh",      # AL-nih-koh
+    "toroidal": "toe-roydal",   # tor-OY-dal
+    "thévenin": "tayvenan",     # French TAY-vuh-nan, not an English th
     "digipeater": "didgy-peater",  # not dig-EYE-pater
     "digipeaters": "didgy-peaters",
+    "schottky": "shot-key", "zener": "zeener",
+    "mosfet": "moss-fet", "mosfets": "moss-fets",
+    "varactor": "vuh-rack-tor", "varactors": "vuh-rack-tors",
+    "debounce": "dee-bounce", "debouncing": "dee-bouncing",
+    "millis": "mill-iss",
 }
 SAY_RE = re.compile(r"\b(" + "|".join(map(re.escape, SAY_AS)) + r")\b", re.IGNORECASE)
 
@@ -99,6 +112,7 @@ ACRONYMS = {
     "RAC": "R eh C",
     "SAR": "S eh R",
     "SMA": "S M eh",
+    "ATmega328P": "eh T mega three twenty-eight P",
 }
 ACRONYM_RE = re.compile(r"\b(" + "|".join(ACRONYMS) + r")\b")
 

@@ -1,4 +1,84 @@
 {
+  "/electronics/ac_dc/": {
+    "hash": "83250818b8547796",
+    "source": "a96b97709d6711df",
+    "voice": "bm_george",
+    "seconds": 848,
+    "bytes": 6783906,
+    "title": "\"AC vs DC: Alternating Current, Frequency, and RMS\""
+  },
+  "/electronics/conductors_and_insulators/": {
+    "hash": "3565ec543ef9586e",
+    "source": "bdb20131ede1ae4a",
+    "voice": "bm_george",
+    "seconds": 1314,
+    "bytes": 10512537,
+    "title": "Conductors, Insulators, and Semiconductors"
+  },
+  "/electronics/current/": {
+    "hash": "4134eaa5eb5216f3",
+    "source": "951ba9b143886a53",
+    "voice": "bm_george",
+    "seconds": 1010,
+    "bytes": 8082394,
+    "title": "\"Current: Charge per Second, Never Used Up\""
+  },
+  "/electronics/magnetism/": {
+    "hash": "dc222ddaf5d5ee49",
+    "source": "96158dbcdf7badaa",
+    "voice": "bm_george",
+    "seconds": 1152,
+    "bytes": 9216169,
+    "title": "\"Magnetism and Electromagnetism: Fields, Poles, and Coils\""
+  },
+  "/electronics/metric_prefixes/": {
+    "hash": "2101bababa6b66f8",
+    "source": "9190fc677e100a2d",
+    "voice": "bm_george",
+    "seconds": 704,
+    "bytes": 5629992,
+    "title": "\"Metric Prefixes: Milli, Micro, Kilo, Mega, and the Rest\""
+  },
+  "/electronics/ohms_law/": {
+    "hash": "d187ee8f1326c11c",
+    "source": "b62e990e499ec560",
+    "voice": "bm_george",
+    "seconds": 1098,
+    "bytes": 8784358,
+    "title": "\"Ohm's Law and Power: Where It Holds, Where It Doesn't\""
+  },
+  "/electronics/open_short_fuses/": {
+    "hash": "7e96d27622889fcf",
+    "source": "3425327f39fc2b8f",
+    "voice": "bm_george",
+    "seconds": 834,
+    "bytes": 6673687,
+    "title": "Open Circuits, Short Circuits, and Fuses"
+  },
+  "/electronics/resistance/": {
+    "hash": "a9e2aa3342da81dd",
+    "source": "c222a82749eb3d20",
+    "voice": "bm_george",
+    "seconds": 1100,
+    "bytes": 8797218,
+    "title": "\"Resistance and Conductance: What Limits a Current\""
+  },
+  "/electronics/voltage/": {
+    "hash": "c362e75e42a6c511",
+    "source": "cc535352a1c765d8",
+    "voice": "bm_george",
+    "seconds": 1239,
+    "bytes": 9913311,
+    "title": "\"Voltage: Energy per Charge, Between Two Points\""
+  },
+  "/electronics/what_is_electricity/": {
+    "hash": "dde4c4804c82292a",
+    "source": "c401ef3f7c318f66",
+    "voice": "bm_george",
+    "seconds": 630,
+    "bytes": 5042468,
+    "title": "What Is Electricity? Voltage, Current, and Resistance"
+  },
   "/radio/across_borders/": {
     "hash": "e120c4ffefdb0df4",
     "source": "7edeab92855603dd",
