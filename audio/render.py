@@ -62,6 +62,8 @@ GAP, HEADING_GAP = 0.55, 1.1           # seconds of silence after a paragraph, a
 SAY_AS = {
     "coax": "co-ax",    # the verb "to coax" rhymes with hoax; the cable is co-axe
     "penticton": "pen-tikton",  # stress on the second syllable, as said in B.C., not PEN-tik-ton
+    "digipeater": "didgy-peater",  # not dig-EYE-pater
+    "digipeaters": "didgy-peaters",
 }
 SAY_RE = re.compile(r"\b(" + "|".join(map(re.escape, SAY_AS)) + r")\b", re.IGNORECASE)
 
@@ -79,10 +81,23 @@ def say_as(text: str) -> str:
 # unspaced; in a call sign, a script writes the letter itself as "eh" ("V eh one X Y Z").
 ACRONYMS = {
     "AC": "eh C",
+    "AFSK": "eh F S K",
     "ACS": "eh C S",
+    "ADC": "eh D C",
+    "ADS": "eh D S",
+    "AGC": "eh G C",
+    "AIS": "eh I S",
+    "ALC": "eh L C",
     "AM": "eh M",
     "APRS": "eh P R S",
+    "ARQ": "eh R Q",
+    "AX": "eh X",
     "ARRL": "eh R R L",
+    "EMCAB": "E M C eh B",
+    "IARU": "I eh R U",
+    "IARP": "I eh R P",
+    "RAC": "R eh C",
+    "SAR": "S eh R",
     "SMA": "S M eh",
 }
 ACRONYM_RE = re.compile(r"\b(" + "|".join(ACRONYMS) + r")\b")

@@ -1,4 +1,12 @@
 {
+  "/radio/across_borders/": {
+    "hash": "e120c4ffefdb0df4",
+    "source": "7edeab92855603dd",
+    "voice": "bm_george",
+    "seconds": 972,
+    "bytes": 7778237,
+    "title": "Across Borders"
+  },
   "/radio/amateurs_code/": {
     "hash": "e13e456014c5923c",
     "source": "f9b040eb9c12f87d",
@@ -7,6 +15,22 @@
     "bytes": 3574209,
     "title": "The Amateur's Code"
   },
+  "/radio/antennas_and_neighbours/": {
+    "hash": "ecfa4181a78c3f24",
+    "source": "dd8c9a486fc3ff05",
+    "voice": "bm_george",
+    "seconds": 1046,
+    "bytes": 8366726,
+    "title": "Antennas and Neighbours"
+  },
+  "/radio/aprs/": {
+    "hash": "8e09862c070521a7",
+    "source": "ea06102871e17386",
+    "voice": "bm_george",
+    "seconds": 954,
+    "bytes": 7633267,
+    "title": "APRS"
+  },
   "/radio/beam_antennas/": {
     "hash": "c73237f4bd88c35d",
     "source": "3785af837c1a4b1c",
@@ -14,6 +38,30 @@
     "seconds": 648,
     "bytes": 5180860,
     "title": "Beam Antennas"
+  },
+  "/radio/curing_interference/": {
+    "hash": "5bd7a2bd11df010d",
+    "source": "879139ff58a5a31f",
+    "voice": "bm_george",
+    "seconds": 1230,
+    "bytes": 9843202,
+    "title": "Curing Interference"
+  },
+  "/radio/decibels/": {
+    "hash": "d637bcaa8ea8772f",
+    "source": "5711095385d1c396",
+    "voice": "bm_george",
+    "seconds": 721,
+    "bytes": 5768759,
+    "title": "Decibels"
+  },
+  "/radio/digital_modes/": {
+    "hash": "36257c7c73db9ff5",
+    "source": "7bdbe65a562f42ac",
+    "voice": "bm_george",
+    "seconds": 813,
+    "bytes": 6505276,
+    "title": "Digital Modes"
   },
   "/radio/dipoles_and_verticals/": {
     "hash": "a65811a942ed19a2",
@@ -38,6 +86,14 @@
     "seconds": 854,
     "bytes": 6836472,
     "title": "Feedlines"
+  },
+  "/radio/getting_your_certificate/": {
+    "hash": "551d34d4c384d519",
+    "source": "6d1ef29e82ea0651",
+    "voice": "bm_george",
+    "seconds": 1298,
+    "bytes": 10383111,
+    "title": "Getting Your Certificate"
   },
   "/radio/ground_and_line_of_sight/": {
     "hash": "8d45d89f05de4cc0",
@@ -71,6 +127,14 @@
     "bytes": 5368261,
     "title": "Making a Voice Contact"
   },
+  "/radio/modulation/": {
+    "hash": "01f432d7e4d37623",
+    "source": "c77d023d0b1007de",
+    "voice": "bm_george",
+    "seconds": 878,
+    "bytes": 7026361,
+    "title": "Modulation"
+  },
   "/radio/morse_and_q_codes/": {
     "hash": "2467d2b60edd3ebb",
     "source": "c928e9216a308dc8",
@@ -79,6 +143,14 @@
     "bytes": 5323717,
     "title": "Morse Code and Q Codes"
   },
+  "/radio/reactance_and_impedance/": {
+    "hash": "d46b7932de1eeb82",
+    "source": "1f5882350b7d9a4e",
+    "voice": "bm_george",
+    "seconds": 611,
+    "bytes": 4889990,
+    "title": "Reactance and Impedance"
+  },
   "/radio/repeaters_and_simplex/": {
     "hash": "a5380a78f77be1cb",
     "source": "908272ebaacaa582",
@@ -86,6 +158,38 @@
     "seconds": 679,
     "bytes": 5432580,
     "title": "Repeaters and Simplex"
+  },
+  "/radio/resonance/": {
+    "hash": "99c78f796cf438ea",
+    "source": "472e94efa41e75d6",
+    "voice": "bm_george",
+    "seconds": 595,
+    "bytes": 4761547,
+    "title": "Resonance and Tuned Circuits"
+  },
+  "/radio/setting_up_a_station/": {
+    "hash": "e46725f4132575ba",
+    "source": "c90e64a17db1f5cf",
+    "voice": "bm_george",
+    "seconds": 859,
+    "bytes": 6872771,
+    "title": "Setting Up a Station"
+  },
+  "/radio/shack_safety/": {
+    "hash": "99ce3610d50fab5a",
+    "source": "f56c242e2befe59e",
+    "voice": "bm_george",
+    "seconds": 845,
+    "bytes": 6761403,
+    "title": "Shack Safety"
+  },
+  "/radio/software_defined_radio/": {
+    "hash": "8bc9ddc0c1c461f3",
+    "source": "5050ae8fae2c594f",
+    "voice": "bm_george",
+    "seconds": 747,
+    "bytes": 5977093,
+    "title": "Software-Defined Radio"
   },
   "/radio/sun_and_propagation/": {
     "hash": "52b975aa94663858",
@@ -103,6 +207,14 @@
     "title": "SWR and Matching",
     "source": "7453383ea4099c9c"
   },
+  "/radio/transmitters_and_receivers/": {
+    "hash": "02539f6d13198fa5",
+    "source": "06f6dc234701fb39",
+    "voice": "bm_george",
+    "seconds": 1089,
+    "bytes": 8713673,
+    "title": "Transmitters and Receivers"
+  },
   "/radio/vhf_uhf_antennas/": {
     "hash": "e568786f1e69a3fd",
     "source": "260427ac85a1fa59",
@@ -110,5 +222,45 @@
     "seconds": 953,
     "bytes": 7625996,
     "title": "VHF and UHF Antennas to Build"
+  },
+  "/radio/what_is_a_radio_wave/": {
+    "hash": "b7674ef371f8344f",
+    "source": "71da209c2bdcdbcd",
+    "voice": "bm_george",
+    "seconds": 742,
+    "bytes": 5938308,
+    "title": "What Is a Radio Wave?"
+  },
+  "/radio/what_you_may_say/": {
+    "hash": "c97d93a0a13a7d84",
+    "source": "1904fb7b657acf84",
+    "voice": "bm_george",
+    "seconds": 1052,
+    "bytes": 8419903,
+    "title": "What You May Say"
+  },
+  "/radio/what_you_may_transmit/": {
+    "hash": "f579f486d0ccc09b",
+    "source": "dc744893b302e2a6",
+    "voice": "bm_george",
+    "seconds": 1182,
+    "bytes": 9455556,
+    "title": "What You May Transmit"
+  },
+  "/radio/who_enforces_the_rules/": {
+    "hash": "4d3149af0d6351da",
+    "source": "d9b8b55882f95022",
+    "voice": "bm_george",
+    "seconds": 735,
+    "bytes": 5880325,
+    "title": "Who Enforces the Rules"
+  },
+  "/radio/why_interference_happens/": {
+    "hash": "60b519a3788fb3ec",
+    "source": "41ff2a040c689b80",
+    "voice": "bm_george",
+    "seconds": 1348,
+    "bytes": 10787655,
+    "title": "Why Interference Happens"
   }
 }
