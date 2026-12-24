@@ -30,7 +30,8 @@ const outdated = (url: string) => {
   return stale;
 };
 const s = STRUCTURE[section];
-const queue = s.topics.flatMap((t) => t.pages.filter((p) => narrated[p.url]).map((p) => ({
+// The section's tools shelf comes after its last topic (Brad, 2026-12-23: narrate the shelf too).
+const queue = [...s.topics, ...(s.shelf ? [s.shelf] : [])].flatMap((t) => t.pages.filter((p) => narrated[p.url]).map((p) => ({
   path: p.url, title: p.title, topic: t.name, seconds: narrated[p.url].seconds,
   src: `/api/audio${p.url.replace(/\/$/, '')}.mp3`, outdated: outdated(p.url),
 })));

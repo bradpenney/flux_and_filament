@@ -7,6 +7,22 @@
     "bytes": 6783906,
     "title": "\"AC vs DC: Alternating Current, Frequency, and RMS\""
   },
+  "/electronics/blink_an_led/": {
+    "hash": "9794bf23b802d0c8",
+    "source": "629f842a6265fefa",
+    "voice": "bm_george",
+    "seconds": 625,
+    "bytes": 4999462,
+    "title": "\"Blink an LED: Build and Run Your First Arduino Sketch\""
+  },
+  "/electronics/capacitors/": {
+    "hash": "279706fc1896a086",
+    "source": "a3c812ddaa0cb59d",
+    "voice": "bm_george",
+    "seconds": 1381,
+    "bytes": 11048613,
+    "title": "\"Capacitors: Storing Charge, and Releasing It on Time\""
+  },
   "/electronics/conductors_and_insulators/": {
     "hash": "3565ec543ef9586e",
     "source": "bdb20131ede1ae4a",
@@ -22,6 +38,30 @@
     "seconds": 1010,
     "bytes": 8082394,
     "title": "\"Current: Charge per Second, Never Used Up\""
+  },
+  "/electronics/digital_io/": {
+    "hash": "ef7157d48126dae4",
+    "source": "2838195ec8e98f72",
+    "voice": "bm_george",
+    "seconds": 808,
+    "bytes": 6462311,
+    "title": "\"Digital Pins: How a Microcontroller Reads and Switches\""
+  },
+  "/electronics/diodes_and_leds/": {
+    "hash": "29269352aaf05e29",
+    "source": "6d75db507159c0e7",
+    "voice": "bm_george",
+    "seconds": 1570,
+    "bytes": 12563676,
+    "title": "\"Diodes and LEDs: One-Way Valves for Current\""
+  },
+  "/electronics/inductors/": {
+    "hash": "afa57e3617bca4e9",
+    "source": "c89713257f2876c1",
+    "voice": "bm_george",
+    "seconds": 1234,
+    "bytes": 9876052,
+    "title": "\"Inductors: Coils That Resist Change\""
   },
   "/electronics/magnetism/": {
     "hash": "dc222ddaf5d5ee49",
@@ -55,6 +95,38 @@
     "bytes": 6673687,
     "title": "Open Circuits, Short Circuits, and Fuses"
   },
+  "/electronics/package_types/": {
+    "hash": "12ed7a4026f4caf0",
+    "source": "8b099687e308bf43",
+    "voice": "bm_george",
+    "seconds": 654,
+    "bytes": 5236388,
+    "title": "\"Package Types: Reading a Component's Physical Shape\""
+  },
+  "/electronics/pull_resistors/": {
+    "hash": "d22745f43f0e2e7d",
+    "source": "2ef9953a4c559b26",
+    "voice": "bm_george",
+    "seconds": 666,
+    "bytes": 5325479,
+    "title": "\"Pull-up and Pull-down Resistors: A Pin's Resting State\""
+  },
+  "/electronics/reading_schematics/": {
+    "hash": "00450aae8450b82e",
+    "source": "bc84f15f00b74351",
+    "voice": "bm_george",
+    "seconds": 664,
+    "bytes": 5313766,
+    "title": "\"How to Read a Schematic: Symbols and Circuit Diagrams\""
+  },
+  "/electronics/relays/": {
+    "hash": "a36309be7c0011ac",
+    "source": "5295985523edbf8e",
+    "voice": "bm_george",
+    "seconds": 753,
+    "bytes": 6024929,
+    "title": "\"Relays: A Small Current Moving a Separate Switch\""
+  },
   "/electronics/resistance/": {
     "hash": "a9e2aa3342da81dd",
     "source": "c222a82749eb3d20",
@@ -63,6 +135,54 @@
     "bytes": 8797218,
     "title": "\"Resistance and Conductance: What Limits a Current\""
   },
+  "/electronics/resistor_color_codes/": {
+    "hash": "54ed4314c8466fc1",
+    "source": "a15747e779735839",
+    "voice": "bm_george",
+    "seconds": 657,
+    "bytes": 5257698,
+    "title": "\"Resistor Colour Codes: Reading a Resistor's Value\""
+  },
+  "/electronics/resistor_types/": {
+    "hash": "b5f34f39d9cbe626",
+    "source": "a6ad0392821018a6",
+    "voice": "bm_george",
+    "seconds": 1008,
+    "bytes": 8068008,
+    "title": "\"Resistor Types: Fixed, Variable, Tapped, and Wire-Wound\""
+  },
+  "/electronics/series_and_parallel/": {
+    "hash": "d386f1116fc1a28d",
+    "source": "65750db3fae56280",
+    "voice": "bm_george",
+    "seconds": 1289,
+    "bytes": 10309579,
+    "title": "Series and Parallel Circuits"
+  },
+  "/electronics/temperature_sensors/": {
+    "hash": "5edb30312c292b3e",
+    "source": "243bc69cdda46d71",
+    "voice": "bm_george",
+    "seconds": 576,
+    "bytes": 4607006,
+    "title": "\"Temperature Sensors: How Heat Becomes Voltage\""
+  },
+  "/electronics/transistors/": {
+    "hash": "2aec42374fa5475c",
+    "source": "825618a6d52411ee",
+    "voice": "bm_george",
+    "seconds": 1354,
+    "bytes": 10831267,
+    "title": "\"Transistors: Small Currents Controlling Large Ones\""
+  },
+  "/electronics/vacuum_tubes/": {
+    "hash": "f87575ff7a150b2b",
+    "source": "9b3f92711463295a",
+    "voice": "bm_george",
+    "seconds": 919,
+    "bytes": 7348955,
+    "title": "\"Vacuum Tubes: Electrons Across Empty Space\""
+  },
   "/electronics/voltage/": {
     "hash": "c362e75e42a6c511",
     "source": "cc535352a1c765d8",
@@ -70,6 +190,22 @@
     "seconds": 1239,
     "bytes": 9913311,
     "title": "\"Voltage: Energy per Charge, Between Two Points\""
+  },
+  "/electronics/voltage_divider/": {
+    "hash": "4b198ac7195a0594",
+    "source": "9fa2e767a91e5647",
+    "voice": "bm_george",
+    "seconds": 1277,
+    "bytes": 10220902,
+    "title": "\"Voltage Dividers: Two Resistors, Any Voltage You Need\""
+  },
+  "/electronics/what_is_an_arduino/": {
+    "hash": "57b2e218d2e8798a",
+    "source": "1b712ec7db6a172e",
+    "voice": "bm_george",
+    "seconds": 660,
+    "bytes": 5279971,
+    "title": "\"What Is an Arduino? The Board and Its First Sketch\""
   },
   "/electronics/what_is_electricity/": {
     "hash": "dde4c4804c82292a",

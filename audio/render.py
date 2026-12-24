@@ -72,6 +72,8 @@ SAY_AS = {
     "thévenin": "tayvenan",     # French TAY-vuh-nan, not an English th
     "digipeater": "didgy-peater",  # not dig-EYE-pater
     "digipeaters": "didgy-peaters",
+    "janka": "yanka", "basswood": "bas-wood", "niosh": "nye-osh", "vicat": "vee-kah", "kudo": "koo-doh", "whmis": "wiz-miss",  # YANG-ka; the fish, not the voice
+    "desoldering": "dee-soldering", "desoldered": "dee-soldered", "pasty": "pay-stee",
     "schottky": "shot-key", "zener": "zeener",
     "mosfet": "moss-fet", "mosfets": "moss-fets",
     "varactor": "vuh-rack-tor", "varactors": "vuh-rack-tors",
