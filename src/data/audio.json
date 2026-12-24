@@ -479,6 +479,30 @@
     "bytes": 5042468,
     "title": "What Is Electricity? Voltage, Current, and Resistance"
   },
+  "/printing/filament_materials/": {
+    "hash": "8c19830f7028086e",
+    "source": "d5ebaa4a87aaa0f0",
+    "voice": "bm_george",
+    "seconds": 929,
+    "bytes": 7430560,
+    "title": "\"Filament Materials: PLA, PETG, and TPU Compared\""
+  },
+  "/printing/how_fdm_printing_works/": {
+    "hash": "e69969a386bc3e54",
+    "source": "557eb029020a5563",
+    "voice": "bm_george",
+    "seconds": 1134,
+    "bytes": 9070252,
+    "title": "\"How FDM Printing Works: Lines, Layers, and the Bond Between\""
+  },
+  "/printing/slicing/": {
+    "hash": "4d48e26063c5e95e",
+    "source": "624e186bf21f0f75",
+    "voice": "bm_george",
+    "seconds": 880,
+    "bytes": 7038314,
+    "title": "\"Slicing: How a 3D Model Becomes Walls, Infill, and G-code\""
+  },
   "/radio/across_borders/": {
     "hash": "e120c4ffefdb0df4",
     "source": "7edeab92855603dd",
