@@ -479,6 +479,14 @@
     "bytes": 5042468,
     "title": "What Is Electricity? Voltage, Current, and Resistance"
   },
+  "/printing/design_for_print/": {
+    "hash": "7e1564548b38e0ba",
+    "source": "5c38a91f506702a0",
+    "voice": "bm_george",
+    "seconds": 771,
+    "bytes": 6166258,
+    "title": "\"Designing for Print: Edges, Holes, Fits and Walls That Print Well\""
+  },
   "/printing/filament_materials/": {
     "hash": "8c19830f7028086e",
     "source": "d5ebaa4a87aaa0f0",
@@ -487,6 +495,14 @@
     "bytes": 7430560,
     "title": "\"Filament Materials: PLA, PETG, and TPU Compared\""
   },
+  "/printing/first_print/": {
+    "hash": "cffd3a995c567f33",
+    "source": "dc1ad38b19e15027",
+    "voice": "bm_george",
+    "seconds": 981,
+    "bytes": 7849135,
+    "title": "\"First Print and Calibration: The Layer That Decides Everything\""
+  },
   "/printing/how_fdm_printing_works/": {
     "hash": "e69969a386bc3e54",
     "source": "557eb029020a5563",
@@ -494,6 +510,14 @@
     "seconds": 1134,
     "bytes": 9070252,
     "title": "\"How FDM Printing Works: Lines, Layers, and the Bond Between\""
+  },
+  "/printing/orientation_and_supports/": {
+    "hash": "a444d20551cdc1b8",
+    "source": "1a5a2639883c631a",
+    "voice": "bm_george",
+    "seconds": 665,
+    "bytes": 5318766,
+    "title": "\"Orientation and Supports: Choosing Which Way Up a Part Prints\""
   },
   "/printing/slicing/": {
     "hash": "4d48e26063c5e95e",
