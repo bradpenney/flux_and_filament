@@ -7,6 +7,22 @@
     "bytes": 5915501,
     "title": "\"Axes and Coordinate Systems: Where a CNC Router Thinks It Is\""
   },
+  "/cnc/cam_basics/": {
+    "hash": "3277e55ec861eb09",
+    "source": "bfc5265e2342b572",
+    "voice": "bm_george",
+    "seconds": 851,
+    "bytes": 6805598,
+    "title": "\"CAM Basics: From a FreeCAD Model to Toolpaths\""
+  },
+  "/cnc/feeds_and_speeds/": {
+    "hash": "edacb7203c448b60",
+    "source": "198d5ae95e5de096",
+    "voice": "bm_george",
+    "seconds": 834,
+    "bytes": 6674671,
+    "title": "\"Feeds and Speeds: Chip Load and the Numbers Behind a Clean Cut\""
+  },
   "/cnc/gcode_arcs_and_offsets/": {
     "hash": "25374350568c779e",
     "source": "9c0ffcbd76993cd1",
@@ -15,6 +31,14 @@
     "bytes": 7396395,
     "title": "\"G-code Arcs, Modes and Offsets: What the Machine Remembers\""
   },
+  "/cnc/pockets_and_inlays/": {
+    "hash": "be72fe2f1185a30f",
+    "source": "b2581f24c4a22c82",
+    "voice": "bm_george",
+    "seconds": 750,
+    "bytes": 5998840,
+    "title": "\"Pockets and Inlays: Clearing an Area, and Fitting One Wood Into Another\""
+  },
   "/cnc/reading_gcode_basics/": {
     "hash": "98a809123ffae24e",
     "source": "c3d66e89e06a56f6",
@@ -22,6 +46,30 @@
     "seconds": 772,
     "bytes": 6174879,
     "title": "\"Reading G-code: What Those Lines Actually Mean\""
+  },
+  "/cnc/router_bits/": {
+    "hash": "6a05365a3864e4a7",
+    "source": "a2f2d9bd33dd1377",
+    "voice": "bm_george",
+    "seconds": 778,
+    "bytes": 6221533,
+    "title": "\"Router Bits: Choosing the Cutter for the Cut\""
+  },
+  "/cnc/v_carving/": {
+    "hash": "c4e76552f776df4e",
+    "source": "478c2782c7740504",
+    "voice": "bm_george",
+    "seconds": 687,
+    "bytes": 5494431,
+    "title": "\"V-Carving: Letters Cut to Their Width by Depth\""
+  },
+  "/cnc/wood_and_grain/": {
+    "hash": "70c15da02502200a",
+    "source": "3ca7f50b171017bf",
+    "voice": "bm_george",
+    "seconds": 1068,
+    "bytes": 8542064,
+    "title": "\"Wood and Grain: How Species, Grain and Sheet Goods Change a Cut\""
   },
   "/electronics/ac_dc/": {
     "hash": "83250818b8547796",
