@@ -1,4 +1,28 @@
 {
+  "/cnc/axes_and_coordinate_systems/": {
+    "hash": "39f7421a9f50885c",
+    "source": "ec28f16ed63cb4da",
+    "voice": "bm_george",
+    "seconds": 739,
+    "bytes": 5915501,
+    "title": "\"Axes and Coordinate Systems: Where a CNC Router Thinks It Is\""
+  },
+  "/cnc/gcode_arcs_and_offsets/": {
+    "hash": "25374350568c779e",
+    "source": "9c0ffcbd76993cd1",
+    "voice": "bm_george",
+    "seconds": 924,
+    "bytes": 7396395,
+    "title": "\"G-code Arcs, Modes and Offsets: What the Machine Remembers\""
+  },
+  "/cnc/reading_gcode_basics/": {
+    "hash": "98a809123ffae24e",
+    "source": "c3d66e89e06a56f6",
+    "voice": "bm_george",
+    "seconds": 772,
+    "bytes": 6174879,
+    "title": "\"Reading G-code: What Those Lines Actually Mean\""
+  },
   "/electronics/ac_dc/": {
     "hash": "83250818b8547796",
     "source": "a96b97709d6711df",
