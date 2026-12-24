@@ -263,6 +263,46 @@
     "bytes": 5547807,
     "title": "\"Building a Threshold Ladder: Staged LED Output\""
   },
+  "/electronics/tools/arduino_cli/": {
+    "hash": "de77701b10d07016",
+    "source": "025d816f3977fc15",
+    "voice": "bm_george",
+    "seconds": 809,
+    "bytes": 6473062,
+    "title": "\"arduino-cli: Program an Arduino From the Command Line\""
+  },
+  "/electronics/tools/bench_power_supply/": {
+    "hash": "d891c171d76bf564",
+    "source": "ce480774bb7266c8",
+    "voice": "bm_george",
+    "seconds": 999,
+    "bytes": 7995625,
+    "title": "\"Bench Power Supplies: Constant Voltage, Constant Current\""
+  },
+  "/electronics/tools/breadboards/": {
+    "hash": "3cced6ceeb692954",
+    "source": "1c84eb945484413e",
+    "voice": "bm_george",
+    "seconds": 522,
+    "bytes": 4175010,
+    "title": "\"Breadboards: Prototype Circuits Without Soldering\""
+  },
+  "/electronics/tools/multimeter/": {
+    "hash": "abf9e533ea589fd0",
+    "source": "2b74eb8d19ad197f",
+    "voice": "bm_george",
+    "seconds": 1259,
+    "bytes": 10072675,
+    "title": "\"Using a Multimeter: Dial, Jacks, Fuses, and Safety\""
+  },
+  "/electronics/tools/soldering/": {
+    "hash": "7b114ed4f4490ef4",
+    "source": "4a99eaff8ca825a0",
+    "voice": "bm_george",
+    "seconds": 956,
+    "bytes": 7650003,
+    "title": "\"Soldering: Making Joints That Last\""
+  },
   "/electronics/transistors/": {
     "hash": "2aec42374fa5475c",
     "source": "825618a6d52411ee",
