@@ -7,6 +7,14 @@
     "bytes": 6783906,
     "title": "\"AC vs DC: Alternating Current, Frequency, and RMS\""
   },
+  "/electronics/analog_input/": {
+    "hash": "66a113d1e3ff190c",
+    "source": "ff89d42cca0db38e",
+    "voice": "bm_george",
+    "seconds": 598,
+    "bytes": 4783267,
+    "title": "\"Reading an Analog Sensor: analogRead() and the ADC\""
+  },
   "/electronics/blink_an_led/": {
     "hash": "9794bf23b802d0c8",
     "source": "629f842a6265fefa",
@@ -38,6 +46,14 @@
     "seconds": 1010,
     "bytes": 8082394,
     "title": "\"Current: Charge per Second, Never Used Up\""
+  },
+  "/electronics/dc_motors/": {
+    "hash": "fb707c6aacf6f341",
+    "source": "4860a13d1e991589",
+    "voice": "bm_george",
+    "seconds": 716,
+    "bytes": 5724854,
+    "title": "\"DC Motors and H-Bridges: Direction, Speed and Braking From an Arduino\""
   },
   "/electronics/digital_io/": {
     "hash": "ef7157d48126dae4",
@@ -79,6 +95,14 @@
     "bytes": 5629992,
     "title": "\"Metric Prefixes: Milli, Micro, Kilo, Mega, and the Rest\""
   },
+  "/electronics/millis_and_interrupts/": {
+    "hash": "d0e9a18da91df360",
+    "source": "ea4d0b217154e83d",
+    "voice": "bm_george",
+    "seconds": 859,
+    "bytes": 6872800,
+    "title": "\"Timing Without delay(): millis() and Interrupts\""
+  },
   "/electronics/ohms_law/": {
     "hash": "d187ee8f1326c11c",
     "source": "b62e990e499ec560",
@@ -110,6 +134,14 @@
     "seconds": 666,
     "bytes": 5325479,
     "title": "\"Pull-up and Pull-down Resistors: A Pin's Resting State\""
+  },
+  "/electronics/pwm_and_servos/": {
+    "hash": "4b05a8a243568433",
+    "source": "35be801f85616c18",
+    "voice": "bm_george",
+    "seconds": 726,
+    "bytes": 5811826,
+    "title": "\"PWM and Servos: Fast Switching for Brightness, Speed and Position\""
   },
   "/electronics/reading_schematics/": {
     "hash": "00450aae8450b82e",
@@ -166,6 +198,14 @@
     "seconds": 576,
     "bytes": 4607006,
     "title": "\"Temperature Sensors: How Heat Becomes Voltage\""
+  },
+  "/electronics/threshold_output/": {
+    "hash": "1e1fab4057d68041",
+    "source": "4eb87648882c825f",
+    "voice": "bm_george",
+    "seconds": 693,
+    "bytes": 5547807,
+    "title": "\"Building a Threshold Ladder: Staged LED Output\""
   },
   "/electronics/transistors/": {
     "hash": "2aec42374fa5475c",
