@@ -73,7 +73,7 @@
   },
   "/cnc/reading_gcode_basics/": {
     "hash": "98a809123ffae24e",
-    "source": "c3d66e89e06a56f6",
+    "source": "217adcd0ecb1448c",
     "voice": "bm_george",
     "seconds": 772,
     "bytes": 6174879,
@@ -385,7 +385,7 @@
   },
   "/electronics/tools/arduino_cli/": {
     "hash": "de77701b10d07016",
-    "source": "025d816f3977fc15",
+    "source": "108e0b0ffa181e2d",
     "voice": "bm_george",
     "seconds": 809,
     "bytes": 6473062,
@@ -465,7 +465,7 @@
   },
   "/electronics/what_is_an_arduino/": {
     "hash": "57b2e218d2e8798a",
-    "source": "1b712ec7db6a172e",
+    "source": "1bce90686bd89cbd",
     "voice": "bm_george",
     "seconds": 660,
     "bytes": 5279971,

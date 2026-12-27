@@ -47,7 +47,7 @@ M5                ; (7)
 7. `M5`: stop the spindle.
 
 :::info[Definition: Modal Command]{open}
-A **modal** command stays in effect on every line after it, until it's explicitly changed. `F300` on line 5 stays active until something sets a new feed rate, which is what happens on line 6. The controller is keeping state: what a line does depends on the lines before it, the idea behind a [finite state machine](https://cs.bradpenney.io/efficiency/finite_state_machines/).
+A **modal** command stays in effect on every line after it, until it's explicitly changed. `F300` on line 5 stays active until something sets a new feed rate, which is what happens on line 6. The controller is keeping state: what a line does depends on the lines before it, the idea behind a [finite state machine](https://substrate.bradpenney.io/cs/efficiency/finite_state_machines/).
 
 So a line without an `F` doesn't mean "no feed rate"; it means "whatever feed rate was set most recently." The same holds for the **motion mode** (`G0`, `G1`, `G2` or `G3`, whichever was last), the units, and the active work coordinate system.
 :::

@@ -159,14 +159,14 @@ The default speed is 9600 baud; if your sketch's `Serial.begin()` uses another, 
 
 It's tempting to call Arduino code "C": a simple sketch is nearly indistinguishable from it. But the toolchain compiles it as **C++**. ([What Is an Arduino?](/electronics/what_is_an_arduino/) covers what a sketch's `setup()`/`loop()` skeleton means if you haven't seen it before.)
 
-Behind the scenes, `arduino-cli` takes your `.ino` file, adds `#include <Arduino.h>`, generates function prototypes, and hands the result to [a C++ compiler](https://cs.bradpenney.io/efficiency/compilers_vs_interpreters/) (`avr-g++` for AVR boards) that translates it into the binary the chip runs. That's why features that aren't part of C, like the `String` object, `Serial.println()`, and libraries built around classes, work without complaint. Knowing it's C++ matters the moment you reach for a library or read an error message that mentions C++ types.
+Behind the scenes, `arduino-cli` takes your `.ino` file, adds `#include <Arduino.h>`, generates function prototypes, and hands the result to [a C++ compiler](https://substrate.bradpenney.io/cs/efficiency/compilers_vs_interpreters/) (`avr-g++` for AVR boards) that translates it into the binary the chip runs. That's why features that aren't part of C, like the `String` object, `Serial.println()`, and libraries built around classes, work without complaint. Knowing it's C++ matters the moment you reach for a library or read an error message that mentions C++ types.
 
 ## Common Mistakes
 
 These are the errors a first upload most often hits, with the fix for each.
 
 :::warning[`Permission denied` on the serial port]{collapsed}
-On Linux, the serial device (`/dev/ttyACM0`, `/dev/ttyUSB0`) is owned by a system group, usually `dialout`. If your user isn't [a member of that group](https://linux.bradpenney.io/essentials/users_and_groups/), the upload fails with a permission error. Add yourself once:
+On Linux, the serial device (`/dev/ttyACM0`, `/dev/ttyUSB0`) is owned by a system group, usually `dialout`. If your user isn't [a member of that group](https://substrate.bradpenney.io/linux/essentials/users_and_groups/), the upload fails with a permission error. Add yourself once:
 
 ```bash title="Add yourself to the dialout group"
 sudo usermod -aG dialout $USER
