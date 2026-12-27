@@ -60,6 +60,18 @@ const minutes = show ? `${Math.round(narrated[here].seconds / 60)} min` : '';
       </div>
     </div>
     <audio class="listen-audio" preload="none"></audio>
+    {/* once something has played, this stays in the corner while the player itself is scrolled out of sight */}
+    <div class="listen-mini" role="group" aria-label="Narration" hidden>
+      <div class="listen-mini-more" id="listen-mini-more" hidden>
+        <p class="listen-mini-title"></p>
+        <button type="button" class="listen-mini-back" aria-label="Back 15 seconds">−15</button>
+        <button type="button" class="listen-mini-fwd" aria-label="Forward 30 seconds">+30</button>
+        <button type="button" class="listen-mini-top">Full player</button>
+      </div>
+      <button type="button" class="listen-mini-play"><span aria-hidden="true">▶</span></button>
+      <span class="listen-mini-time">0:00</span>
+      <button type="button" class="listen-mini-fold" aria-expanded="false" aria-controls="listen-mini-more" aria-label="More controls"><span aria-hidden="true">▴</span></button>
+    </div>
     <script type="application/json" class="listen-queue" set:html={JSON.stringify(queue)} />
   </section>
 )}
@@ -92,6 +104,23 @@ const minutes = show ? `${Math.round(narrated[here].seconds / 60)} min` : '';
     document.addEventListener('ff-logbook-out', () => signedOut(true));
     document.addEventListener('ff-logbook', () => { if (out) out.hidden = true; box.hidden = false; });
 
+    // the corner player: folded to pause and time, with the rest behind its arrow
+    const mini = $('.listen-mini');
+    let inSight = true;
+    const corner = () => { mini.hidden = inSight || current < 0; };
+    new IntersectionObserver(([e]) => { inSight = e.isIntersecting; corner(); }).observe($('.listen-play'));
+    $('.listen-mini-play').addEventListener('click', () => $('.listen-play').click());
+    $('.listen-mini-back').addEventListener('click', () => skip(-15));
+    $('.listen-mini-fwd').addEventListener('click', () => skip(30));
+    $('.listen-mini-top').addEventListener('click', () => { box.scrollIntoView({ block: 'center' }); $('.listen-play').focus({ preventScroll: true }); });
+    $('.listen-mini-fold').addEventListener('click', () => {
+      const more = $('.listen-mini-more'), fold = $('.listen-mini-fold');
+      more.hidden = !more.hidden;
+      fold.setAttribute('aria-expanded', String(!more.hidden));
+      fold.setAttribute('aria-label', more.hidden ? 'More controls' : 'Fewer controls');
+      fold.firstElementChild.textContent = more.hidden ? '▴' : '▾';
+    });
+
     const start = () => queue.findIndex((q) => q.path === here);
     const meta = (q) => {
       if (!('mediaSession' in navigator)) return;
@@ -109,6 +138,8 @@ const minutes = show ? `${Math.round(narrated[here].seconds / 60)} min` : '';
       a.href = q.path; a.textContent = q.title;
       $('.listen-now').append('Now playing: ', a, ` (${q.topic})`, q.outdated ? '. Recorded before the article\'s latest edit.' : '');
       $('.listen-bar').hidden = false;
+      $('.listen-mini-title').textContent = q.title;
+      corner();
       return audio.play().catch(() => {});
     };
     const markRead = async (q) => {
@@ -127,6 +158,8 @@ const minutes = show ? `${Math.round(narrated[here].seconds / 60)} min` : '';
       $('.listen-play').setAttribute('aria-pressed', on ? 'true' : 'false');
       $('.listen-icon').textContent = on ? '❚❚' : '▶';
       $('.listen-label').textContent = on ? 'Pause' : 'Play';
+      $('.listen-mini-play').firstElementChild.textContent = on ? '❚❚' : '▶';
+      $('.listen-mini-play').setAttribute('aria-label', on ? 'Pause narration' : 'Play narration');
     };
     $('.listen-play').addEventListener('click', () => {
       if (current < 0) {
@@ -151,6 +184,7 @@ const minutes = show ? `${Math.round(narrated[here].seconds / 60)} min` : '';
       const d = audio.duration || queue[current]?.seconds || 0;
       $('.listen-seek').value = d ? String(Math.round((audio.currentTime / d) * 100)) : '0';
       $('.listen-time').textContent = `${clock(audio.currentTime)} / ${clock(d)}`;
+      $('.listen-mini-time').textContent = clock(audio.currentTime);
       if (Date.now() - saveAt > 5000 && current >= 0) {
         saveAt = Date.now();
         try { localStorage.setItem('ff-listen', JSON.stringify({ path: queue[current].path, t: Math.floor(audio.currentTime) })); } catch (e) {}

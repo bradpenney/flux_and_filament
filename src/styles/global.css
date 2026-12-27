@@ -583,6 +583,14 @@ details.callout-question details.callout { margin: 0.8rem 0 0; background: var(-
 .listen-bar button { font: inherit; color: var(--ink); background: transparent; border: 1px solid var(--rule); border-radius: 2px; padding: 0.3rem 0.6rem; min-height: 36px; cursor: pointer; }
 .listen-seek { flex: 1 1 8rem; min-width: 6rem; accent-color: var(--depth); }
 .listen-time { font-variant-numeric: tabular-nums; color: var(--ink-soft); }
+.listen-mini { position: fixed; z-index: 7; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 0.4rem 0.6rem; max-width: min(19rem, calc(100vw - 2rem)); padding: 0.45rem; background: var(--paper); border: 1px solid var(--ink-soft); border-radius: 2px; box-shadow: 0 4px 16px rgb(31 43 49 / 0.3); }
+.listen-mini[hidden], .listen-mini-more[hidden] { display: none; }
+.listen-mini-more { flex: 1 0 100%; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.listen-mini-title { flex: 1 0 100%; margin: 0.2rem 0.3rem; line-height: 1.35; }
+.listen-mini button { font: inherit; font-weight: 600; line-height: 1; color: var(--ink); background: transparent; border: 1px solid var(--ink-soft); border-radius: 2px; min-width: 44px; min-height: 44px; padding: 0 0.7rem; cursor: pointer; }
+.listen-mini .listen-mini-play { color: var(--paper); background: var(--ink); border-color: var(--ink); }
+.listen-mini button:focus-visible { outline: 2px solid var(--magenta); outline-offset: 2px; }
+.listen-mini-time { min-width: 3.2rem; text-align: center; font-variant-numeric: tabular-nums; }
 .logbook-mark { margin: 2.5rem 0 0; padding: 1rem 0 0; border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; font-family: var(--sans); }
 .logbook-mark[hidden] { display: none; }
 .logbook-mark-signin, .logbook-mark button { font: inherit; font-weight: 500; color: var(--paper); background: var(--ink); border: 1px solid var(--ink); border-radius: 2px; padding: 0.45rem 1rem; cursor: pointer; }
