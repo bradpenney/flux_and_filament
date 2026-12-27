@@ -131,3 +131,11 @@ topic for its section chart, and its nav.
 
 The home chart's frame has room to widen west or east if the mouth runs out of
 free islands.
+
+## Licence
+
+[MIT](LICENSE), the articles and figures included, except what belongs to others:
+
+- the coastline (`tools/data/coast.json`): © OpenStreetMap contributors, [ODbL](https://opendatacommons.org/licenses/odbl/)
+- the heights (`tools/data/terrain.json`): Natural Resources Canada, [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada)
+- photographs credited to someone else in the article that shows them, under the licence named there

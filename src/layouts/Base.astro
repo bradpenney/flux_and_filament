@@ -19,7 +19,7 @@ const colour = section ? SECTIONS[section].colour : undefined;
 const first = here.split('/')[1] as keyof typeof SECTIONS;
 const ogKey = first in SECTIONS ? first : 'home';
 const ogImage = new URL(`/og/${ogKey}.png`, Astro.site).href;
-const ogAlt = ogKey === 'home' ? 'Flux & Filament: the mouth of the LaHave River, Nova Scotia, as a layered wooden chart' : `Flux & Filament, ${SECTIONS[ogKey].name}: a nautical chart of the section's islands`;
+const ogAlt = ogKey === 'home' ? 'Flux & Filament: the mouth of the LaHave River, Nova Scotia, as a layered wooden chart' : `Flux & Filament, ${SECTIONS[ogKey].name}: the section's islands as a layered wooden chart`;
 const canonical = new URL(here, Astro.site).href;
 ---
 <!doctype html>
@@ -41,6 +41,7 @@ const canonical = new URL(here, Astro.site).href;
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content={ogAlt} />
     <meta name="twitter:card" content="summary_large_image" />
+    <link rel="alternate" type="application/rss+xml" title="Flux &amp; Filament" href="/feed.xml" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   </head>
   <body style={colour ? `--section: ${colour}` : undefined}>
@@ -66,7 +67,7 @@ const canonical = new URL(here, Astro.site).href;
     <footer class="site-footer">
       <p class="print-only">Printed from {canonical.replace('https://', '')}</p>
       <p>Flux &amp; Filament is written in Canadian English by Brad Penney, an Atlantic-based maker. His professional writing lives at <a href="https://bradpenney.io/">bradpenney.io</a>.</p>
-      <p><a href="/notices/">Notices to Mariners</a>: every article, newest first. <a href="/chart-table/">The Chart Table</a>: every calculator, on one page.</p>
+      <p><a href="/notices/">Notices to Mariners</a>: every article, newest first, or <a href="/feed.xml">by RSS</a>. <a href="/chart-table/">The Chart Table</a>: every calculator, on one page.</p>
       <Logbook />
       <p class="credits">Chart data: coastline © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>; heights contain information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>.</p>
     </footer>

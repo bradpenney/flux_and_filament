@@ -3,16 +3,17 @@
 // and how to see or erase it. Keep it in step with worker/index.js and components/Logbook.astro.
 import Base from '../layouts/Base.astro';
 const CONTACT = 'privacy@fluxandfilament.io';   // Cloudflare Email Routing forwards it to Brad's inbox
-const UPDATED = '23 December 2026';
+const UPDATED = '26 December 2026';
 ---
-<Base title="Privacy | Flux & Filament" description="What Flux & Filament stores when you sign in to keep a reading log, who handles it, and how to download or erase it. Without signing in, nothing.">
+<Base title="Privacy | Flux & Filament" description="What Flux & Filament stores when you sign in to keep a reading log, who handles it, and how to download or erase it. Otherwise, nothing that identifies you.">
   <div class="voyage-page privacy">
     <h1>Privacy</h1>
-    <p class="lede">Every page on this site reads the same without signing in, and without signing in this site stores nothing about you. Signing in is only for keeping a reading log across devices. This page says what that stores, who handles it, and how to download or erase it.</p>
+    <p class="lede">Every page on this site reads the same without signing in, and without signing in this site stores nothing that identifies you. Signing in is only for keeping a reading log across devices. This page says what that stores, who handles it, and how to download or erase it.</p>
     <p class="privacy-updated">Last updated {UPDATED}.</p>
 
     <h2>If you don't sign in</h2>
-    <p>No account and no record. The section charts remember which articles you've opened, to fill in their islands, but that list is kept in your own browser's storage and never sent anywhere; the Clear button under a chart erases it. There's no analytics, no advertising, and nothing that follows you to other sites.</p>
+    <p>No account and no record. The section charts remember which articles you've opened, to fill the ring round each topic's number, but that list is kept in your own browser's storage and never sent anywhere; the Clear button under a chart erases it. There's no advertising, and nothing that follows you to other sites.</p>
+    <p>Visits are counted with Cloudflare Web Analytics: which page was opened, the site that linked to it, the kind of browser and device, the country, and how fast the page loaded. It sets no cookies, and it's used only to see totals, never to follow one reader.</p>
     <p>Like any website, the pages reach you through a hosting company, Cloudflare, which handles your IP address and browser details to deliver them and protect the site from attack. This site doesn't keep them.</p>
 
     <h2>If you sign in</h2>

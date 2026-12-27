@@ -4,7 +4,7 @@ import Base from '../layouts/Base.astro';
 <Base title="Search | Flux & Filament" description="Search every page of Flux & Filament.">
   <div class="search-page">
     <h1>Search</h1>
-    <form class="search-form" role="search" onsubmit="return false">
+    <form class="search-form" role="search">
       <label for="q">Search the pages</label>
       <input id="q" type="search" autocomplete="off" placeholder="decibels, resistor, G-code" />
     </form>
@@ -15,6 +15,7 @@ import Base from '../layouts/Base.astro';
     const q = document.getElementById('q');
     const status = document.querySelector('.search-status');
     const list = document.querySelector('.search-results');
+    q.form.addEventListener('submit', (e) => e.preventDefault());
     let pagefind;
     try { pagefind = await import('/pagefind/pagefind.js'); }
     catch { status.textContent = 'Search works on the built site; run npm run build, then npm run preview.'; }

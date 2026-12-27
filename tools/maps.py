@@ -33,7 +33,7 @@ SEA, BIRCH, BRASS, WALNUT = "#1f586d", "#efe0bd", "#f0cc86", "#4d3120"
 def board(w: int, h: int) -> str:
     """The sea the route is let into. The plain colour shows where a network blocks the picture."""
     return (f'<rect width="{w}" height="{h}" fill="{SEA}"/>'
-            f'<image href="/images/relief/board.webp" width="{w}" height="{h}" preserveAspectRatio="xMidYMid slice" onerror="this.remove()"/>')
+            f'<image href="/images/relief/board.webp" width="{w}" height="{h}" preserveAspectRatio="xMidYMid slice"/>')
 
 
 def frame(w: int, h: int) -> str:
