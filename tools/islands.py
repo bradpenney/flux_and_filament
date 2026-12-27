@@ -19,8 +19,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import math
 
-from bay import FINE, Sea, View, inside, sections  # noqa: E402
-from chart import HOME  # noqa: E402
+from bay import FINE, HOME, Sea, View, inside, sections  # noqa: E402
 
 
 def interior(sea: Sea, view: View, lab: int) -> tuple[float, float]:
@@ -47,10 +46,11 @@ def main() -> int:
               for what, p in [("the section", s["island"]["at"])] + [(f"topic {n + 1}", q) for n, q in enumerate(s["topic_islands"])]]
     clash = []
     # judged at the scale each section chart is drawn: there narrow channels part islands
-    from maps import fit, home_sea  # noqa: E402  (maps imports this module's neighbours)
+    from relief import fit  # noqa: E402
+    whole = Sea(HOME)
     for key, s in sections().items():
         v = fit([tuple(q) for q in s["topic_islands"]] or [tuple(s["island"]["at"])])
-        local = Sea(v, home_sea())
+        local = Sea(v, whole)
         loops = [l for l in local.coast() if math.dist(l[0], l[-1]) < 1e-6]
         seen: dict[int, str] = {}
         for k, what, p in things:
@@ -63,6 +63,8 @@ def main() -> int:
             name = f"{k} {what}"
             if not lab:
                 clash.append(f"{name} at {p} is not on land")
+            elif lab in seen and key not in (k, seen[lab].split()[0]):
+                pass  # two of another section's islands, run together at this chart's scale, which doesn't mark them
             elif lab in seen and seen[lab] != name and not (what == "topic 1" and seen[lab] == f"{k} the section"):
                 clash.append(f"{name} shares an island with {seen[lab]}")
             else:

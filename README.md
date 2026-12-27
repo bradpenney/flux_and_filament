@@ -25,8 +25,8 @@ The generators, each with `--check` to fail if its output is stale:
 
 ```bash
 python3 tools/structure.py    # sections.json navs + overview stages + Radio's Start Here -> src/data/structure.json
-python3 tools/chart.py        # the home page chart -> src/assets/chart.svg
-python3 tools/maps.py         # section charts + topic route maps -> src/assets/maps/
+python3 tools/relief.py       # the carved charts, home and sections -> public/images/relief/ (needs numpy and Pillow)
+python3 tools/maps.py         # topic route maps -> src/assets/maps/
 python3 tools/islands.py      # free islands for a new section; --check: one island per thing
 python3 tools/logo.py         # the compass-rose mark, logo and favicon
 python3 tools/decks.py        # flashcard decks -> public/downloads/<section>/ (runs in exploring_toolkit's environment)
@@ -93,17 +93,18 @@ serves the old hosts reads it.
 
 The home chart is a topographic chart of the mouth of the LaHave River,
 Nova Scotia, up past Riverport: OpenStreetMap's coastline and NRCan's heights
-(both credited in the cartouche and the footer), with nothing named but the
+(both credited under the home chart and in the footer), with nothing named but the
 sections. Electronics is Cape LaHave Island, CNC is Bush Island, Radio is
 Mosher Island at the entrance, and 3D Printing has its own island; a future
 section takes another.
 
 Each section chart is a close-up of real islands near its own: one island per
-topic (`TOPIC_ISLES` in `tools/maps.py`, never one island for two topics),
+topic (`topic_islands` in `src/data/sections.json`, never one island for two topics),
 numbered in reading order, joined by a route through the water. A new topic
 needs a new island there, or the build stops and says so. `tools/bay.py` holds
-the drawing both charts share: the projection, the flood-filled sea, the
-height contours. The neat line is graduated in the frame's true minutes.
+what they share: the projection, the coast and
+the flood-filled sea. `tools/relief.py` draws them as layered wood, each section's
+islands in its own material (`MADE_OF`): a new section needs one there.
 
 The page is warm-grey chart paper, with chart ink, depth-blue contours, and
 chart magenta (charts mark radio beacons in magenta) for links and Radio.

@@ -1,14 +1,11 @@
 ---
-// The top level: the chart and the sections. Topics appear when you open a
+// The top level: the chart, as an object off the bench, and the sections. Topics appear when you open a
 // section, articles when you open a topic.
 import Base from '../layouts/Base.astro';
-import chart from '../assets/chart.svg?raw';
-import chartTall from '../assets/chart-tall.svg?raw'; // a phone shows this one
+import relief from '../data/relief.json'; // where each island's name goes on the picture (tools/relief.py)
 import { SECTIONS, type SectionKey } from '../data/sections';
 import { STRUCTURE, VOYAGES, count } from '../data/structure';
 import { CALC_INFO } from '../plugins/calcs.mjs';
-// each section's thumbnail fallback (tools/maps.py): drawn under the /charts/ image, so a network that blocks it still shows the islands
-const thumbs = import.meta.glob('../assets/maps/*-thumb.svg', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
 // the sections by name, from sections.json, so a new one is named here without an edit
 // in running text: 'amateur radio', '3D printing'; all-capital words (CNC, 3D) keep their capitals
 const prose = (n: string) => (n === 'Radio' ? 'amateur radio' : n.split(' ').map((w) => (/^[A-Z0-9]+$/.test(w) ? w : w.toLowerCase())).join(' '));
@@ -21,10 +18,24 @@ const calcList = `${calcNames.slice(0, -1).join(', ')} and ${calcNames.at(-1)}`;
 ---
 <Base title="Flux & Filament" description={`${List.replace('amateur radio', 'Canadian amateur radio')}, written up at an Atlantic maker's bench and organised to be learned in order.`}>
   <div class="home">
-    <h1 class="visually-hidden">Flux &amp; Filament</h1>
-    <figure class="chart-wrap" set:html={chart + chartTall} />
+    <div class="home-hero">
+      <div class="home-words">
+        <h1>Soundings from an <span>Atlantic-based</span> maker’s bench</h1>
+        <p>{List}, written up as I learn them in Nova Scotia. Pick an island to see its topics; open a topic to see how its articles build on each other.</p>
+      </div>
+      <figure class="relief">
+        <div class="relief-face">
+        <img src="/images/relief/home.webp" width="1920" height="1312" fetchpriority="high" alt="The mouth of the LaHave River as a layered wooden chart in a walnut frame, seen at an angle. The sea is stacked sheets of blue, darker as it deepens, and the land is birch, stepped by height. Four islands are made of what their sections work with: a red circuit board for Electronics, a wound magenta coil sending out rings for Radio, blue wax with a cutter's passes in it for CNC, and lines of green filament for 3D Printing." />
+        <ul>
+          {(Object.keys(SECTIONS) as SectionKey[]).map((key) => (
+            <li style={`--mark: ${SECTIONS[key].colour}; left: ${relief.home.at[key][0]}%; top: ${relief.home.at[key][1]}%`}><a href={`/${key}/`}>{SECTIONS[key].name}</a></li>
+          ))}
+        </ul>
+        </div>
+        <figcaption>Drawn, not carved. Coastline © OpenStreetMap contributors; heights NRCan CDEM.</figcaption>
+      </figure>
+    </div>
     <div class="home-body">
-      <p class="home-intro">{List}, written up as I learn them at the bench in Nova Scotia. Pick a section to see its topics; open a topic to see how its articles build on each other.</p>
 
       <h2 class="rule-title">Sections</h2>
       <!-- a chart's legend: each section's own chart, its name and what it holds -->
@@ -34,7 +45,7 @@ const calcList = `${calcNames.slice(0, -1).join(', ')} and ${calcNames.at(-1)}`;
           const st = STRUCTURE[key];
           return (
             <li class="legend-entry" style={`--mark: ${s.colour}`}>
-              <a class="legend-thumb" href={`/${key}/`} tabindex="-1" aria-hidden="true"><Fragment set:html={thumbs[`../assets/maps/${key}-thumb.svg`]} /><img src={`/charts/${key}.svg`} alt="" loading="lazy" onerror="this.remove()" /></a>
+              <a class="legend-thumb" href={`/${key}/`} tabindex="-1" aria-hidden="true"><img src={`/images/relief/${key}-thumb.webp`} width="640" height="486" alt="" loading="lazy" /></a>
               <h3><a href={`/${key}/`}>{s.name}</a></h3>
               <p class="legend-text">{s.blurb}</p>
               <p class="legend-meta">{st.topics.length} {st.topics.length === 1 ? 'topic' : 'topics'}, {count(st)} articles</p>

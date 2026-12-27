@@ -4,6 +4,7 @@
 import Base from '../../layouts/Base.astro';
 import { SECTIONS, type SectionKey } from '../../data/sections';
 import { STRUCTURE, VOYAGES, count, entry, type Page } from '../../data/structure';
+import relief from '../../data/relief.json';
 import { getCollection } from 'astro:content';
 import { CALCS, CALC_INFO } from '../../plugins/calcs.mjs';
 
@@ -11,11 +12,11 @@ export function getStaticPaths() {
   return Object.keys(SECTIONS).map((section) => ({ params: { section } }));
 }
 
-const charts = import.meta.glob('../../assets/maps/*.svg', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
 const key = Astro.params.section as SectionKey;
 const section = SECTIONS[key];
 const s = STRUCTURE[key];
-const chart = charts[`../../assets/maps/${key}.svg`] + (charts[`../../assets/maps/${key}-tall.svg`] ?? ''); // wide, then the phone's
+const chart = (relief as Record<string, { at: number[][]; side: string[] }>)[key]; // where each topic's label goes on the picture (tools/relief.py)
+const MADE = { electronics: 'red circuit board', radio: 'wound magenta coil', cnc: 'blue machining wax', printing: 'green filament' } as Record<string, string>;
 const voyages = VOYAGES.filter((t) => t.legs.some((l) => l.section === key));
 // this section's calculators, from the articles that use them (the Chart Table holds them all)
 const sectionPages = (await getCollection('pages')).filter((p) => p.data.section === key);
@@ -27,18 +28,31 @@ const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
 const fix = s.topics.map((t) => ({ href: entry(t).url, pages: t.pages.map((p) => p.url) }));
 ---
 <Base title={`${section.name} | Flux & Filament`} description={section.blurb} section={key}>
-  <div class="section-page">
-    <header class="section-head">
-      <h1>{section.name}</h1>
-      <p class="lede">{section.blurb}</p>
-    </header>
-
-    <figure class="map-wrap" set:html={chart} />
-    <p class="fix-note" hidden><span class="fix-text">Position fix: an island fills in as you read its articles, and the ring marks the topic you read last. It's kept in this browser only.</span> <button type="button" class="fix-clear">Clear</button></p>
+  <div class="section-top">
+    <div class="home-hero section-hero">
+      <header class="home-words">
+        <h1>{section.name}</h1>
+        <p>{section.blurb}</p>
+      </header>
+      <figure class="relief">
+        <div class="relief-face">
+          <img src={`/images/relief/${key}.webp`} width="1920" height="1312" fetchpriority="high" alt={`A close-up of the islands at the mouth of the LaHave River as a layered wooden chart. ${s.topics.length} islands, one for each topic, are made of ${MADE[key] ?? 'the section’s own material'}, and a dashed brass line joins them in reading order.`} />
+          <ol class="topic-flags">
+            {s.topics.map((t, i) => (
+              <li class={`to-${chart.side[i]}`} style={`--mark: ${section.colour}; left: ${chart.at[i][0]}%; top: ${chart.at[i][1]}%`}>
+                <a class="isle" href={entry(t).url} aria-label={`${t.name}, topic ${i + 1}`}><span class="flag-n">{i + 1}</span><span class="flag-name">{t.name}</span></a>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </figure>
+    </div>
+    <div class="section-page">
+    <p class="fix-note" hidden><span class="fix-text">Position fix: the ring round a number fills as you read that topic's articles, and the magenta number is the topic you read last. It's kept in this browser only.</span> <button type="button" class="fix-clear">Clear</button></p>
     <script type="application/json" id="fix-data" set:html={JSON.stringify(fix)} />
     <script is:inline>
       // Position fix: reading progress from localStorage (written by each article page); nothing leaves the browser.
-      // Signed in to the logbook (components/Logbook.astro), the islands fill from the logbook instead.
+      // Signed in to the logbook (components/Logbook.astro), the rings fill from the logbook instead.
       (() => {
         const data = JSON.parse(document.getElementById('fix-data').textContent);
         const note = document.querySelector('.fix-note');
@@ -46,28 +60,15 @@ const fix = s.topics.map((t) => ({ href: entry(t).url, pages: t.pages.map((p) =>
           let any = false;
           for (const t of data) {
             const n = t.pages.filter((u) => seen.has(u)).length;
-            for (const a of document.querySelectorAll(`.section-chart a.isle[href="${t.href}"]`)) {
-              a.dataset.label ??= a.getAttribute('aria-label');
-              a.setAttribute('aria-label', a.dataset.label);
-              const shape = a.querySelector('.isle-shape');
-              if (shape) { shape.dataset.opacity ??= shape.getAttribute('fill-opacity') ?? ''; shape.dataset.opacity ? shape.setAttribute('fill-opacity', shape.dataset.opacity) : shape.removeAttribute('fill-opacity'); }
-              for (const c of a.querySelectorAll('.isle-count')) { c.dataset.text ??= c.textContent; c.textContent = c.dataset.text; }
-              for (const r of a.querySelectorAll('.fix-ring')) r.remove();
-              if (!n && !t.pages.includes(last)) continue;
-              any = true;
-              if (shape && n) shape.setAttribute('fill-opacity', n === t.pages.length ? '0.5' : '0.22');
-              for (const c of a.querySelectorAll('.isle-count')) c.textContent = `${n} of ${t.pages.length} read`;
-              a.setAttribute('aria-label', `${a.dataset.label}, ${n} of ${t.pages.length} articles read`);
-              if (t.pages.includes(last)) {
-                const buoy = a.querySelector('circle');
-                const ring = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
-                ring.setAttribute('cx', buoy.getAttribute('cx')); ring.setAttribute('cy', buoy.getAttribute('cy'));
-                ring.setAttribute('r', String(Number(buoy.getAttribute('r')) + 5));
-                ring.setAttribute('class', 'fix-ring');
-                buoy.after(ring);
-                a.setAttribute('aria-label', `${a.getAttribute('aria-label')}; your position, the topic you read last`);
-              }
-            }
+            const a = document.querySelector(`.topic-flags a[href="${t.href}"]`);
+            if (!a) continue;
+            const here = t.pages.includes(last);
+            a.dataset.label ??= a.getAttribute('aria-label');
+            a.style.setProperty('--read', String(n / t.pages.length));
+            a.classList.toggle('is-read', n > 0);
+            a.classList.toggle('is-here', here);
+            a.setAttribute('aria-label', a.dataset.label + (n || here ? `, ${n} of ${t.pages.length} articles read` : '') + (here ? '; your position, the topic you read last' : ''));
+            any ||= n > 0 || here;
           }
           return any;
         };
@@ -80,7 +81,7 @@ const fix = s.topics.map((t) => ({ href: entry(t).url, pages: t.pages.map((p) =>
         });
         document.addEventListener('ff-logbook', (e) => {
           paint(new Set(e.detail.read), last);
-          note.querySelector('.fix-text').textContent = 'Reading log: an island fills in as you mark its articles read, and the ring marks the topic you opened last. The log follows your sign-in.';
+          note.querySelector('.fix-text').textContent = 'Reading log: the ring round a number fills as you mark that topic’s articles read, and the magenta number is the topic you opened last. The log follows your sign-in.';
           note.querySelector('.fix-clear').hidden = true;
           note.hidden = false;
         });
@@ -121,5 +122,6 @@ const fix = s.topics.map((t) => ({ href: entry(t).url, pages: t.pages.map((p) =>
       </section>
     )}
 
+    </div>
   </div>
 </Base>

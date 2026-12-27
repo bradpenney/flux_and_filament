@@ -131,36 +131,61 @@ main { display: block; }
 /* ---------- home ---------- */
 
 .home { max-width: 1200px; margin: 0 auto; padding: 0.5rem 1.5rem 0; }
-.chart-wrap { margin: 0.5rem 0 0; }
 .chart { display: block; width: 100%; height: auto; font-family: var(--serif); }
 .chart.tall { display: none; }  /* shown instead of the wide chart on a phone */
-.chart .buoy-n.big { font-size: 20px; }
-.chart .sounding { font-size: 13px; font-style: italic; fill: var(--depth); }
-.chart .grad { font-size: 11px; fill: var(--ink); font-variant-numeric: tabular-nums; }
-.chart .grad.big { font-size: 17px; }   /* phone charts: drawn 640 wide, shown about 360 */
-.chart .isle-name { font-size: 24px; font-style: italic; fill: var(--ink); }
-.chart .halo { stroke: var(--paper); stroke-width: 5px; stroke-linejoin: round; }
-.chart .c-title { font-size: 34px; font-style: italic; font-weight: 500; fill: var(--ink); }
-.chart .c-sub { font-size: 14px; fill: var(--ink); }
-.chart .c-note { font-size: 12px; font-style: italic; fill: var(--depth); }
-.chart .c-credit { font-size: 10.5px; fill: var(--ink-soft); }
-.chart .isle .land path { transition: fill 160ms ease; }
-.chart .isle:hover .land path, .chart .isle:focus-visible .land path { fill: var(--land-hover); }
-.chart .isle:focus-visible { outline: none; }
-.chart .isle:focus-visible .isle-name { text-decoration: underline; }
 
 /* ---------- home: the chart across the whole width, then a legend of the sections ---------- */
 .home { max-width: none; padding: 0; }
-.home .chart-wrap { margin: 0; border-bottom: 2px solid var(--ink); }
 .home-body { max-width: 1240px; margin: 0 auto; padding: 0 2rem; }
-.home-intro { max-width: 34ch; font-size: clamp(1.35rem, 1rem + 1.2vw, 2rem); line-height: 1.35; margin: 3rem 0 0; }
+/* the chart as an object: lying on the page at the right, running off its edge, with the words at its left */
+.home-hero { position: relative; padding: 0 0 0 max(2rem, calc((100% - 1240px) / 2 + 2rem)); display: grid; grid-template-columns: minmax(0, 26rem) minmax(0, 1fr); align-items: center; overflow: hidden; }
+.home-words { position: relative; z-index: 1; padding: 1.5rem 0 3rem; }
+.home-words h1 { font-style: italic; font-weight: 500; font-size: clamp(2.4rem, 1rem + 2.9vw, 3.7rem); line-height: 1.04; letter-spacing: -0.015em; margin: 0; text-wrap: balance; }
+.home-words p { margin: 1.5rem 0 0; font-size: var(--s1); line-height: 1.5; color: var(--ink-soft); max-width: 21rem; }
+.home-words h1 span { white-space: nowrap; }
+.relief { position: relative; margin: 1rem -5% 1rem -6%; max-width: 1300px; }
+.relief-face { position: relative; }
+.relief img { display: block; width: 100%; height: auto; }
+.relief :is(ul, ol) { list-style: none; margin: 0; padding: 0; }
+.relief li { position: absolute; transform: translate(-50%, -50%); }
+/* a paper label, stuck on */
+.relief ul a { display: block; padding: 0.22rem 0.6rem 0.26rem; background: var(--field); color: var(--ink); font-family: var(--sans); font-weight: 500; font-size: 1.05rem; line-height: 1.2; white-space: nowrap; text-decoration: none; border-bottom: 4px solid var(--mark); box-shadow: 0 2px 5px rgb(20 25 28 / 0.45); transition: transform 140ms ease; }
+.relief ul a:hover, .relief ul a:focus-visible { transform: translateY(-3px); color: var(--mark); }
+.relief figcaption { position: absolute; right: 7%; bottom: 0; font-family: var(--sans); font-size: 0.72rem; color: var(--ink-soft); }
+.home .home-body .rule-title:first-child { margin-top: 2.5rem; }
+@media (max-width: 900px) {
+  .home-hero { display: block; padding: 0; }
+  .home-words { padding: 1.5rem 2rem 0; }
+  .home-words p { max-width: 36rem; margin-top: 1rem; }
+  .relief { margin: 0.5rem 0 0; }
+  .relief figcaption { position: static; margin: 0.25rem 2rem 0; }
+}
+.relief a { color: var(--ink); font-family: var(--sans); font-weight: 500; line-height: 1.5; white-space: nowrap; text-decoration: none; }
+/* a section's own chart: its topics' numbers stand on their islands, each with its name flying from it */
+.section-hero { grid-template-columns: minmax(0, 19rem) minmax(0, 1fr); padding-left: max(2rem, calc((100% - 72rem) / 2 + 1.5rem)); }
+.section-hero h1 { border-bottom: 5px solid var(--section); padding-bottom: 0.5rem; display: inline-block; white-space: nowrap; }
+.topic-flags a { position: relative; display: block; padding: 0; background: none; border: 0; box-shadow: none; }
+.topic-flags a:hover, .topic-flags a:focus-visible { transform: none; }
+.flag-n { position: relative; z-index: 1; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; font-size: 0.95rem; font-weight: 700; color: var(--ink);
+  background: radial-gradient(circle, var(--field) 0 11.5px, transparent 12px), conic-gradient(var(--buoy-green) calc(var(--read, 0) * 1turn), var(--mark) 0); box-shadow: 0 2px 5px rgb(20 25 28 / 0.55); }
+.is-here .flag-n { color: var(--magenta); outline: 2px dashed var(--field); outline-offset: 2px; }
+.flag-name { position: absolute; background: var(--field); padding: 0.1rem 0.5rem 0.14rem; font-size: 0.92rem; box-shadow: 0 2px 5px rgb(20 25 28 / 0.45); }
+.to-r .flag-name { left: 26px; top: 3px; padding-left: 0.85rem; }
+.to-l .flag-name { right: 26px; top: 3px; padding-right: 0.85rem; }
+.to-a .flag-name { bottom: 37px; left: 50%; transform: translateX(-50%); }
+.to-b .flag-name { top: 37px; left: 50%; transform: translateX(-50%); }
+.topic-flags a:hover .flag-name, .topic-flags a:focus-visible .flag-name { color: var(--mark); text-decoration: underline; }
+@media (max-width: 1180px) { .section-hero { display: block; padding: 0; } .section-hero .home-words { padding: 1.5rem 2rem 0; } .section-hero .home-words p { max-width: 36rem; margin-top: 1rem; } .section-hero .relief { margin: 0.5rem 0 0; } }
+@media (max-width: 800px) { .flag-name { display: none; } }  /* numbers alone: the topic cards below are the legend */
+@media (max-width: 560px) { .section-hero .home-words { padding: 1.2rem 1rem 0; } .section-hero .relief { margin: 0.25rem -3% 0 -2%; } .flag-n { scale: 0.82; } }
+.section-top .section-page { padding-top: 1rem; }
+.section-top .fix-note { margin: 0 0 1.5rem; }
 /* a title with a rule running out to the margin, as a chart sets its headings */
 .rule-title { font-style: italic; font-weight: 500; font-size: clamp(2rem, 1.4rem + 2vw, 3rem); line-height: 1.1; margin: 4rem 0 1.5rem; display: flex; align-items: center; gap: 1.2rem; }
 .rule-title::after { content: ''; flex: 1; border-top: 1px solid var(--ink); }
 .legend { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
 .legend-entry { display: flex; flex-direction: column; }
 .legend-thumb { position: relative; display: block; aspect-ratio: 4 / 3; border: 1.5px solid var(--ink); outline: 1px solid var(--ink); outline-offset: 4px; margin: 4px 4px 1.2rem; overflow: hidden; }
-.legend-thumb .thumb-fallback { position: absolute; inset: 0; width: 100%; height: 100%; }
 .legend-thumb img { position: relative; display: block; width: 100%; height: 100%; object-fit: cover; transition: filter 160ms ease; }
 .legend-entry:hover .legend-thumb img { filter: saturate(1.25) contrast(1.05); }
 .legend-entry h3 { font-style: italic; font-weight: 500; font-size: clamp(1.7rem, 1.3rem + 1vw, 2.2rem); line-height: 1.1; margin: 0 0 0.5rem; }
@@ -177,15 +202,14 @@ main { display: block; }
 @media (max-width: 700px) { .voyage-row { grid-template-columns: 1fr; } }
 @media (max-width: 560px) {
   .home-body { padding: 0 1rem; }
+  .home-words { padding: 1.2rem 1rem 0; }
+  .relief { margin: 0.25rem -3% 0 -2%; }
+  .relief ul a { font-size: 0.8rem; padding: 0.12rem 0.4rem 0.16rem; border-bottom-width: 3px; }
+  .relief figcaption { margin: 0.25rem 1.5rem 0; }
   .legend { grid-template-columns: 1fr; gap: 1.6rem; }
   .legend-entry { display: grid; grid-template-columns: 96px 1fr; column-gap: 1rem; align-items: start; }
   .legend-thumb { grid-row: 1 / span 3; aspect-ratio: 1; margin: 4px 0 0 4px; }
   .legend-entry h3 { font-size: 1.6rem; }
-}
-/* the one moment of motion: the voyage line draws itself onto the home chart */
-@keyframes voyage-draw { from { stroke-dasharray: 0 2000; } to { stroke-dasharray: 9 5; } }
-@media (prefers-reduced-motion: no-preference) {
-  .home .chart .voyage path[id] { animation: voyage-draw 2.4s ease-out 0.4s both; }
 }
 
 
@@ -404,8 +428,8 @@ details.callout-question details.callout { margin: 0.8rem 0 0; background: var(-
   .article-grid, .section-page, .search-page, .voyage-page { padding-left: 1rem; padding-right: 1rem; }
   .calc-row label { min-width: 0; width: 100%; }
   /* a phone gets each chart drawn for it, tall and narrow, instead of a wide one panning */
-  .chart-wrap > svg.chart:not(.tall), .map-wrap > svg.chart:not(.tall) { display: none; }
-  .chart-wrap > svg.chart.tall, .map-wrap > svg.chart.tall { display: block !important; width: 100%; max-width: 100%; }
+  .map-wrap > svg.chart:not(.tall) { display: none; }
+  .map-wrap > svg.chart.tall { display: block !important; width: 100%; max-width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
@@ -448,11 +472,7 @@ details.callout-question details.callout { margin: 0.8rem 0 0; background: var(-
   .voyage-page h1 { font-size: var(--s4); }
 }
 
-/* ---------- home: voyages and section outlines ---------- */
 
-.chart .voyage-label { font-size: 14px; font-style: italic; fill: var(--ink); }
-.chart .voyage:hover path[id], .chart .voyage:focus-visible path[id] { stroke: var(--magenta); }
-.chart .voyage:hover .voyage-label { fill: var(--magenta); }
 
 /* ---------- cards: a level's contents, one card each ---------- */
 
@@ -491,17 +511,15 @@ details.callout-question details.callout { margin: 0.8rem 0 0; background: var(-
 /* the diagrams */
 .map-wrap { margin: 1.8rem 0 0.4rem; }
 .map-wrap svg { display: block; width: 100%; height: auto; font-family: var(--serif); }
-.section-chart .isle-name { font-size: 19px; }
-.chart .isle-count { font-size: 13px; fill: var(--ink-soft); }
-.chart .buoy-n { font-size: 14px; font-weight: 700; fill: var(--on-mark); }
-.chart .buoy-n.dark { fill: var(--ink); }
-.chart .stage-name { font-size: 15px; font-style: italic; fill: var(--depth); }
-.chart .stop-title { font-size: 14px; fill: var(--ink); }
-.chart a.stop:hover .stop-title:not(.halo), .chart a.isle:hover .isle-name:not(.halo) { fill: var(--magenta); }
-.chart a.stop:hover circle { fill: var(--land); }
+.chart .buoy-n { font-size: 14px; font-weight: 700; fill: var(--ink); }
+.chart .stage-name { font-size: 15px; font-style: italic; fill: #f0cc86; }
+.chart .stop-title { font-size: 14px; fill: #f3ead6; }
 
 
 
+
+.chart a.stop:hover .stop-title, .chart a.stop:focus-visible .stop-title { fill: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.chart a.stop:hover .buoy { fill: #fff; }
 
 /* alternatives (were content tabs): each under its name, one after another */
 .tabs { margin: 1.4rem 0; border-left: 2px solid var(--rule); padding-left: 1.1rem; }
@@ -530,11 +548,8 @@ details.callout-question details.callout { margin: 0.8rem 0 0; background: var(-
 .prose figcaption, .card-stages, .tab-name,
 .voyage-pager { font-style: normal; }
 .section-nav, .contents, .trail { letter-spacing: 0.005em; }
-.chart .grad, .chart .c-sub, .chart .c-credit, .chart .c-note,
-.chart .isle-count, .chart .stop-title, .chart .buoy-n { font-family: var(--sans); }
-.chart .isle-name { font-family: var(--sans); font-style: normal; font-weight: 500; letter-spacing: 0.01em; }
-.chart .isle-name.halo { font-weight: 500; }
-.chart .c-note { font-style: normal; }
+
+.chart .stop-title, .chart .buoy-n { font-family: var(--sans); }
 
 /* ---------- 404: uncharted waters ---------- */
 .uncharted-chart { margin: 0.5rem 0 2rem; }
@@ -545,7 +560,6 @@ details.callout-question details.callout { margin: 0.8rem 0 0; background: var(-
 .notice-meta { display: block; font-family: var(--sans); font-size: var(--s-1); color: var(--ink-soft); padding-left: 0.6rem; border-left: 3px solid var(--mark, var(--ink)); margin-top: 0.25rem; }
 
 /* ---------- position fix: reading progress on a section chart ---------- */
-.chart .fix-ring { fill: none; stroke: var(--magenta); stroke-width: 2.5; stroke-dasharray: 5 3; }
 .fix-note { font-family: var(--sans); font-size: var(--s-1); color: var(--ink-soft); margin: -0.5rem 0 1.5rem; }
 .fix-clear { font: inherit; color: var(--ink); background: none; border: 1px solid var(--rule); border-radius: 3px; padding: 0.05rem 0.5rem; margin-left: 0.4rem; cursor: pointer; }
 .fix-clear:hover { border-color: var(--ink); }
