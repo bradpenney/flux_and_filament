@@ -48,11 +48,11 @@
     "title": "\"A First Project: A V-Carved Name Sign From Drawing to Finished Part\""
   },
   "/cnc/gcode_arcs_and_offsets/": {
-    "hash": "25374350568c779e",
+    "hash": "077d71ac17bb6b37",
     "source": "9c0ffcbd76993cd1",
     "voice": "bm_george",
     "seconds": 924,
-    "bytes": 7396395,
+    "bytes": 7392555,
     "title": "\"G-code Arcs, Modes and Offsets: What the Machine Remembers\""
   },
   "/cnc/pockets_and_inlays/": {
@@ -64,11 +64,11 @@
     "title": "\"Pockets and Inlays: Clearing an Area, and Fitting One Wood Into Another\""
   },
   "/cnc/probing_and_tool_changes/": {
-    "hash": "8d53fd8093ab4308",
+    "hash": "2e2eb5da67767612",
     "source": "1d1a9a7d799b189a",
     "voice": "bm_george",
     "seconds": 742,
-    "bytes": 5939112,
+    "bytes": 5938728,
     "title": "\"Probing and Tool Changes: Finding Z Again for Every Bit\""
   },
   "/cnc/reading_gcode_basics/": {
@@ -88,11 +88,11 @@
     "title": "\"Router Bits: Choosing the Cutter for the Cut\""
   },
   "/cnc/running_a_job/": {
-    "hash": "1f9ded476a3b3b81",
+    "hash": "e33f83cc365033ae",
     "source": "50f64909d1a61ccc",
     "voice": "bm_george",
-    "seconds": 789,
-    "bytes": 6316775,
+    "seconds": 790,
+    "bytes": 6316967,
     "title": "\"Running a Job: From Loaded File to Finished Cut in UGS\""
   },
   "/cnc/v_carving/": {
@@ -144,11 +144,11 @@
     "title": "\"Cells and Batteries: Chemistry, Capacity, and Care\""
   },
   "/electronics/blink_an_led/": {
-    "hash": "9794bf23b802d0c8",
+    "hash": "53d65a24238ff59c",
     "source": "629f842a6265fefa",
     "voice": "bm_george",
     "seconds": 625,
-    "bytes": 4999462,
+    "bytes": 5000998,
     "title": "\"Blink an LED: Build and Run Your First Arduino Sketch\""
   },
   "/electronics/capacitors/": {
@@ -384,11 +384,11 @@
     "title": "\"Building a Threshold Ladder: Staged LED Output\""
   },
   "/electronics/tools/arduino_cli/": {
-    "hash": "de77701b10d07016",
+    "hash": "41d38a6413c2279d",
     "source": "108e0b0ffa181e2d",
     "voice": "bm_george",
     "seconds": 809,
-    "bytes": 6473062,
+    "bytes": 6471142,
     "title": "\"arduino-cli: Program an Arduino From the Command Line\""
   },
   "/electronics/tools/bench_power_supply/": {

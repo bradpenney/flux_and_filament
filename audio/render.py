@@ -90,6 +90,10 @@ def say_as(text: str) -> str:
     return ACRONYM_RE.sub(lambda m: ACRONYMS[m.group(0)], SAY_RE.sub(swap, text))
 
 
+# Words no spelling fixes: the sounds the dictionary gives, and the right ones. "Linux" came out as
+# "lin-UHKS", its second half as strong as its first (Brad, 2026-12-27).
+SOUNDS = {"linux": ("lˈɪnʌks", "lˈɪnɪks")}
+
 # Acronyms with the letter A in them. Spelled with spaces, "A R R L", Kokoro reads that A as the
 # article "a"; "eh" makes it say the letter. Case-sensitive, so the verb "am" is left alone, and
 # a real article before an acronym ("a V H F signal") stays an article. Scripts write these
@@ -143,7 +147,8 @@ def digest(text: str) -> str:
     """Hash of what is spoken (after SAY_AS) and how: voice, language, speed, and the title in the MP3's tags."""
     meta, items = parse(text)
     spoken = json.dumps([meta.get("title", ""), items], ensure_ascii=False)
-    return hashlib.sha256(f"{VOICE}|{LANG}|{SPEED}|{spoken}".encode()).hexdigest()[:16]
+    sounds = "".join(right for word, (_, right) in SOUNDS.items() if word in spoken.lower())
+    return hashlib.sha256(f"{VOICE}|{LANG}|{SPEED}|{spoken}{sounds}".encode()).hexdigest()[:16]
 
 
 def article_hash(key: str) -> str:
@@ -166,11 +171,17 @@ def key_of(script: Path) -> str:
 def render(script: Path) -> dict:
     import numpy as np  # noqa: PLC0415 - only the render path needs the heavy imports
     import soundfile as sf  # noqa: PLC0415
+    import onnxruntime as rt  # noqa: PLC0415
     from kokoro_onnx import Kokoro  # noqa: PLC0415
 
     text = script.read_text()
     meta, items = parse(text)
-    kokoro = Kokoro(str(MODEL / "kokoro-v1.0.onnx"), str(MODEL / "voices-v1.0.bin"))
+    opts = rt.SessionOptions()
+    opts.intra_op_num_threads = 3
+    opts.enable_cpu_mem_arena = False  # its pool grows with every new sentence length and never shrinks:
+    opts.enable_mem_pattern = False    # it took server1 down (2026-12-26)
+    session = rt.InferenceSession(str(MODEL / "kokoro-v1.0.onnx"), opts, providers=["CPUExecutionProvider"])
+    kokoro = Kokoro.from_session(session, str(MODEL / "voices-v1.0.bin"))
     rate = 24000
     silence = lambda s: np.zeros(int(rate * s), dtype=np.float32)  # noqa: E731
     parts = [silence(0.4)]
@@ -178,7 +189,10 @@ def render(script: Path) -> dict:
         if kind == "pause":
             parts.append(silence(value))
             continue
-        samples, rate = kokoro.create(value, voice=VOICE, speed=SPEED, lang=LANG)
+        said = kokoro.tokenizer.phonemize(value, LANG)
+        for wrong, right in SOUNDS.values():
+            said = said.replace(wrong, right)
+        samples, rate = kokoro.create(said, voice=VOICE, speed=SPEED, lang=LANG, is_phonemes=True)
         if kind == "heading":
             parts += [silence(HEADING_GAP - GAP), samples.astype(np.float32), silence(HEADING_GAP)]
         else:
